@@ -1,13 +1,13 @@
 {
-  "key_insight": "An interpretable AI model predicted 12-month liver cancer risk in people with cirrhosis better than established scores while distinguishing cancer from competing death or transplantation.",
-  "clinical_relevance": "The model could support research into risk-stratified hepatocellular carcinoma surveillance, but clinical benefit has not been established.",
+  "key_insight": "An interpretable AI model predicted 12-month hepatocellular carcinoma risk in cirrhosis better than established scores while accounting for competing death or liver transplantation.",
+  "clinical_relevance": "The model could inform research on risk-stratified liver cancer surveillance using routine health data; it does not evaluate cancer drugs.",
   "method": [
-    "Trained an Explainable Boosting Machine on 17,177 adults with cirrhosis using demographics, diagnosis codes and eight routine laboratory tests.",
-    "Predicted three outcomes: hepatocellular carcinoma, death or liver transplantation without cancer, and event-free survival.",
-    "Used repeated cross-validation and routine-encounter comparisons with aMAP and the Toronto HCC Risk Index."
+    "Trained an Explainable Boosting Machine on 17,177 adults with cirrhosis in Andalusia.",
+    "Used one year of demographics, diagnostic codes and eight routine laboratory tests to predict HCC, competing events or neither.",
+    "Compared performance with aMAP and the Toronto HCC Risk Index at routine encounters."
   ],
-  "evidence_signal": "Cross-validation HCC AUROC was 0.734; routine-encounter 12-month AUC was 0.790 versus 0.688 for aMAP and 0.761 versus 0.703 for the Toronto score in their respective comparisons.",
-  "watch_item": "The supplied abstract is truncated; reported validation is within Andalusia, leaving generalizability and prospective clinical utility uncertain.",
+  "evidence_signal": "Across 20 repeats of 5-fold cross-validation, HCC AUROC was 0.734; at routine encounters, time-dependent AUC exceeded aMAP (0.790 vs 0.688) and Toronto (0.761 vs 0.703) in their respective comparisons.",
+  "watch_item": "The supplied abstract is truncated, and validation beyond Andalusia and evidence of improved clinical outcomes remain needed.",
   "hashtags": [
     "#HepatocellularCarcinoma",
     "#Cirrhosis",
@@ -21,6 +21,6 @@
   "paper_title": "Interpretable competing-risk prediction of hepatocellular carcinoma in cirrhosis from region-wide routine health data",
   "paper_date": "2026-11-23",
   "paper_category": "Precision Oncology",
-  "generated_at": "2026-11-28T15:56:14",
+  "generated_at": "2026-11-29T15:58:25",
   "generator": "openai"
 }
