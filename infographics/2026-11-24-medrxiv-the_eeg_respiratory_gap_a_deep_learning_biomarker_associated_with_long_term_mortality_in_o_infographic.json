@@ -1,19 +1,19 @@
 {
-  "key_insight": "In obstructive sleep apnea, the EEG-Respiratory Gap captures differences between EEG-derived and measured respiratory-event burden that are associated with long-term mortality.",
-  "clinical_relevance": "These EEG-derived measures may provide prognostic information beyond the apnea-hypopnea index (AHI), but clinical utility remains unproven.",
+  "key_insight": "In obstructive sleep apnea, the EEG–Respiratory Gap captures differences between EEG-estimated and measured respiratory event burden and is associated with long-term mortality beyond AHI.",
+  "clinical_relevance": "These EEG-derived measures may offer prognostic information beyond respiratory event frequency, but their clinical utility remains unproven.",
   "method": [
-    "Developed a deep-learning model using 22,044 polysomnography recordings to estimate AHI from a single EEG channel.",
-    "Derived two gap metrics: EEG-estimated AHI relative to expectations for measured AHI, and EEG-estimated AHI during event-free epochs.",
-    "Evaluated associations with EEG features and mortality after adjustment for AHI and clinical risk factors."
+    "Trained a deep-learning model to estimate AHI from a single EEG channel.",
+    "Derived ΔAHIbrain to capture higher- or lower-than-expected EEG-estimated AHI relative to measured AHI.",
+    "Estimated AHIbrain,event-free from epochs without scored respiratory events."
   ],
-  "evidence_signal": "EEG-estimated AHI correlated with measured AHI internally (r = 0.88) and externally (r = 0.50–0.62); both gap metrics were associated with all-cause and non-CVD mortality among participants initially free of cardiovascular disease.",
-  "watch_item": "Lower external correlations raise generalizability concerns, and observational mortality associations do not establish causality or clinical benefit.",
+  "evidence_signal": "Model development used 22,044 polysomnography recordings, with correlations of r = 0.88 internally and r = 0.50–0.62 across three external test sets; both gap metrics were associated with all-cause and non-CVD mortality in participants free of cardiovascular disease after adjustment for AHI and clinical risk factors.",
+  "watch_item": "Lower external correlations raise generalizability concerns, and mortality associations do not establish causality or clinical benefit.",
   "hashtags": [
-    "#SleepApnea",
+    "#ObstructiveSleepApnea",
     "#EEG",
     "#DeepLearning",
     "#DigitalBiomarkers",
-    "#MortalityRisk"
+    "#SleepResearch"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "The EEG-Respiratory Gap: a deep learning biomarker associated with long-term mortality in obstructive sleep apnea",
   "paper_date": "2026-11-24",
   "paper_category": "Target Biology",
-  "generated_at": "2026-11-29T15:58:29",
+  "generated_at": "2026-11-30T19:52:07",
   "generator": "openai"
 }
