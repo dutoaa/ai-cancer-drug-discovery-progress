@@ -1,0 +1,84 @@
+{
+  "repo_title": "AI Medicine",
+  "period": "month",
+  "label": "2026-11",
+  "author": "William Sun with help from OpenAI",
+  "paper_count": 79,
+  "analysis": {
+    "author": "William Sun with help from OpenAI",
+    "period": "2026-11",
+    "executive_summary": "November’s supplied papers point toward AI medicine becoming more clinically contextual: models increasingly address treatment-effect estimation, interpretable tissue biology, longitudinal monitoring, and evidence-generation workflows rather than isolated classification tasks. Particularly informative examples include temporally evaluated melanoma pathology, externally tested pediatric brain-tumor diagnosis with abstention, cross-device Parkinson’s detection using wearables, and prospectively recorded clinical-trial forecasts. Oncology remains prominent, but neurological, renal, respiratory, and obstetric applications broaden the portfolio. The evidence remains uneven: many studies are retrospective or small, and most supplied abstracts are truncated, limiting assessment of results and validation quality. This review therefore distinguishes methodological advances from demonstrated clinical benefit, treats the two near-identical immunotherapy target-trial entries as one apparent study, and excludes the explicitly withdrawn melanoma-metastasis paper from positive evidence.",
+    "major_themes": [
+      "From prognosis to treatment choice: EHR foundation models and target-trial emulations address counterfactual treatment questions, although observational assumptions remain decisive.",
+      "Biologically grounded multimodal AI: pathology, gene expression, spatial transcriptomics, and multiplex imaging increasingly connect predictions with tissue-level mechanisms.",
+      "Translation through stronger evaluation: temporal holdouts, independent cohorts, abstention, distribution-shift testing, and leakage-controlled comparisons receive greater attention.",
+      "LLMs as research infrastructure: literature extraction, safety-event identification, registry auditing, trial forecasting, and analysis-dataset construction expand beyond conversational use.",
+      "Passive and longitudinal measurement: wearables and time-aware models target disease progression, exertion, sleep physiology, and changing clinical risk.",
+      "Screening and triage remain active frontiers: imaging and cell-free DNA approaches seek better risk stratification, but downstream clinical utility is largely unresolved.",
+      "Model complexity faces practical scrutiny: interpretable architectures and controlled comparisons emphasize whether additional complexity improves useful performance."
+    ],
+    "notable_papers": [
+      {
+        "title": "Integrating Histopathology Foundation Models and PRAME Immunohistochemistry in Melanoma Diagnosis",
+        "why_it_matters": "Combines foundation-model slide analysis, predicted morphological features, and manually assessed PRAME staining in a clinically recognizable diagnostic framework. In a retrospective cohort of 1,000 lesions, the malignancy classifier achieved AUROC 0.970 and AUPRC 0.984 on a 200-case temporal holdout. The available excerpt does not establish the incremental benefit of combining AI with PRAME or performance outside the study setting."
+      },
+      {
+        "title": "PedDx: An End-to-End Deep Learning Framework for Pediatric Posterior Fossa Tumor Diagnosis with Agentic AI-Enabled Independent External Evaluation",
+        "why_it_matters": "Evaluates calibration, abstention, external performance, and robustness rather than accuracy alone. Accuracy was 81.4% in external validation and 88.7% among non-abstained cases, although the excerpt does not provide coverage. Confident errors under distribution shift and sensitivity to acquisition and alignment show why selective prediction is not itself a complete safety solution."
+      },
+      {
+        "title": "CB-COMIL: interpretable prediction of melanoma immunotherapyresponse from multiplex immunofluorescence whole-slide images",
+        "why_it_matters": "Routes predictions through four supervised biological concepts and decomposes their contributions. On 42 independently acquired test slides, macro-F1 was 0.69 versus 0.67 for an opaque comparator; the difference’s confidence interval crossed zero. Correlations between learned concepts and tissue measurements support interpretability, without establishing predictive superiority."
+      },
+      {
+        "title": "The ITE-Transformer: A pre-trained foundation model for predicting individualized treatment effects from electronic health records",
+        "why_it_matters": "Combines longitudinal EHR representation learning with doubly robust causal machine learning, shifting the objective from predicting outcomes to estimating differences between treatment strategies. The supplied excerpt provides no performance results, and causal interpretation still requires assumptions about confounding, treatment overlap, and measurement."
+      },
+      {
+        "title": "Prospective prediction of clinical trial outcomes from public evidence",
+        "why_it_matters": "TrialDossier and TrialOutlook test forecasts recorded before outcome disclosure, reducing a central weakness of retrospective trial-prediction evaluations. Among 69 adjudicated outcomes from 694 enrolled ongoing trials, reported AUROC was 0.819 with a 95% confidence interval of 0.708–0.914. The limited resolved subset leaves calibration and generalizability important questions."
+      },
+      {
+        "title": "Variantscape: Retrospective Study of Large Language Model-Based Extraction of Variant-Treatment-Cancer Associations from Published Oncology Abstracts",
+        "why_it_matters": "Integrates conventional NLP and LLMs into an automated pipeline and open-access tool for standardizing oncology literature associations. This could reduce manual evidence-retrieval burden, but extracted co-associations are not equivalent to validated treatment recommendations. Extraction accuracy and evidence-quality handling cannot be assessed from the truncated abstract."
+      },
+      {
+        "title": "Identifying interstitial lung disease with large language models on clinical notes and claims",
+        "why_it_matters": "Uses pulmonologist adjudication in 309 oncology patients to compare 12 open-access LLMs with 20 claims algorithms. Its focus on positive predictive value, yield, and projected epidemiological bias connects model evaluation to pharmacovigilance. The supplied excerpt does not report comparative results, and a cohort selected for ILD codes cannot establish sensitivity across all oncology patients."
+      },
+      {
+        "title": "Wearable-based sleep and activity tracking detects Parkinson's disease and associated pathological hallmarks",
+        "why_it_matters": "Reports cross-cohort and cross-device transfer without retraining: AUROC was 0.93 in the U.S. cohort and 0.95 in an independent European cohort of 40 participants. This supports portability of passive sleep and activity features, while small cohorts and case-control sampling limit conclusions about population screening."
+      },
+      {
+        "title": "Virtual spatial transcriptomics links kidney histopathology to disease-associated molecular programs",
+        "why_it_matters": "Adapts a multimodal foundation model using paired histology and spatial transcriptomics from 209 participants, with evaluation in held-out human biopsies and analyses involving 567 rats. The approach could extend molecular characterization to existing tissue archives, but predicted expression remains an inference rather than a direct molecular measurement."
+      },
+      {
+        "title": "ClinDataBench: Benchmarking Large Language Model Agents in Clinical Trial Analysis Dataset Construction",
+        "why_it_matters": "Targets a consequential regulatory workflow: deriving reproducible CDISC ADaM analysis datasets from trial inputs and specifications. It distinguishes structural conformance from correctness of derived values, an important benchmark-design principle. The available abstract does not establish agent performance or readiness for unsupervised regulatory use."
+      }
+    ],
+    "field_progress": [
+      "Evaluation is becoming more clinically realistic. Temporal validation, independent testing, distribution-shift analysis, and slide-level leakage control provide stronger evidence than random-split accuracy alone, although these practices are not universal.",
+      "Interpretability is moving toward measurable biological grounding. Concept bottlenecks and virtual molecular profiling create testable links between model representations and tissue measurements, rather than relying only on visual explanations.",
+      "Clinical research workflows are emerging as substantial AI applications. Registry-change detection, evidence synthesis, trial forecasting, and dataset construction offer measurable intermediate tasks without requiring autonomous bedside decision-making.",
+      "Longitudinal modeling better matches clinical use. Fetal-monitoring time-to-event models avoid assuming delivery timing is known, while interval-aware nodule models and repeated wearable measurements address changing risk and progression.",
+      "Demonstrated clinical impact remains behind technical progress. The supplied evidence does not establish that AI-guided deployment improves patient outcomes; several listed protocols and conventional biomarker studies also lack a clear AI-specific contribution."
+    ],
+    "open_questions": [
+      "Do AI-assisted diagnostic and treatment workflows improve patient outcomes, resource use, or decision quality compared with usual care in prospective studies?",
+      "Can individualized treatment-effect models remain reliable under unmeasured confounding, limited treatment overlap, missing data, and changes in clinical practice?",
+      "How should abstention thresholds be selected and monitored so that higher accuracy does not conceal low coverage, subgroup disparities, or confidently wrong out-of-distribution predictions?",
+      "Do biologically interpretable concepts and inferred molecular profiles remain valid across laboratories, staining protocols, populations, and disease stages?",
+      "Can LLM pipelines reliably distinguish association from actionable evidence, preserve provenance, and detect clinically consequential extraction or derivation errors?",
+      "Will wearable, imaging, and liquid-biopsy models retain calibration and useful positive predictive value in low-prevalence populations, with acceptable downstream testing burdens?"
+    ],
+    "outlook": "The next step is to connect stronger model evaluation with prospective workflow evidence. Priorities include multicenter testing, subgroup calibration, explicit reporting of abstention coverage, human-review requirements, and endpoints that capture patient benefit rather than discrimination alone. Research-support applications may offer nearer-term opportunities because their outputs can be audited, while treatment-effect estimation and molecular inference require additional causal and biological validation. Complete reports are needed before ranking many of this month’s approaches, particularly where the supplied abstracts omit results.",
+    "model": "gpt-6.1-sol",
+    "service_tier": "ultrafast",
+    "generator": "openai"
+  },
+  "markdown_file": "2026-11.md",
+  "generated_at": "2026-12-02T20:57:26"
+}
