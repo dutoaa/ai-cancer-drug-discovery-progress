@@ -24,17 +24,17 @@
         "url": "https://www.medrxiv.org/content/10.64898/2026.11.20.26368610v3.full.pdf"
       }
     ],
-    "score": 112,
+    "score": 107,
     "infographic": {
-      "key_insight": "Poorer baseline prognosis was associated with greater survival benefit from chemotherapy-containing regimens versus pembrolizumab alone in some advanced cancers, most clearly head and neck cancer.",
-      "clinical_relevance": "These findings challenge the assumption that immunotherapy alone offers the best benefit–risk balance for patients with poor prognosis, but do not establish individual treatment recommendations.",
+      "key_insight": "Poorer baseline prognosis was associated with greater survival benefit from chemotherapy-containing regimens versus pembrolizumab alone in some, but not all, advanced cancer cohorts.",
+      "clinical_relevance": "The findings challenge the assumption that immunotherapy alone is preferable for poor-prognosis patients, but do not establish individual treatment recommendations.",
       "method": [
         "Emulated five first-line treatment trials using US Flatiron Health records from 8,688 patients treated during 2011–2023.",
         "Used machine learning to predict baseline 6-month survival.",
-        "Applied overlap-weighted regression to assess treatment differences in 2-year restricted mean survival time across prognosis levels."
+        "Applied overlap-weighted regression to assess variation in 2-year restricted mean survival benefit by prognosis."
       ],
-      "evidence_signal": "The chemotherapy benefit gradient between poorer- and better-prognosis patients was 102.4 days in head and neck cancer (95% CI, 40.5–164.3), while colorectal cancer and melanoma showed overall immunotherapy benefit without clear prognosis-related variation.",
-      "watch_item": "This observational treatment-effect study—not an AI drug-discovery study—may retain residual confounding despite adjustment.",
+      "evidence_signal": "Benefit gradients favoring chemotherapy-containing regimens were statistically supported in head and neck and urothelial cancers, uncertain in lung cancer, and not evident for immunotherapy comparisons in colorectal cancer or melanoma.",
+      "watch_item": "This observational treatment-effect study—not drug discovery—may retain unmeasured confounding despite target trial emulation.",
       "hashtags": [
         "#PrecisionOncology",
         "#Immunotherapy",
@@ -48,7 +48,7 @@
       "paper_title": "Baseline Prognosis and Treatment Benefit From First-Line Immunotherapy Strategies in Advanced Solid Tumors: A Multicohort Target Trial Emulation",
       "paper_date": "2026-11-29",
       "paper_category": "Precision Oncology",
-      "generated_at": "2026-12-02T03:46:54",
+      "generated_at": "2026-12-03T08:30:24",
       "generator": "openai"
     }
   },
@@ -58,7 +58,7 @@
     "date": "2026-11-29",
     "title": "SputNet: expert-level deep learning differential cell counts across whole respiratory cytospins expose the limits of manual counting",
     "authors": "Rasaratnam, S.; Yildirim, G.; Karpievitch, Y. V.; Simpson, J. L.; Garratt, L. W.",
-    "abstract": "Background: Although differential cell counts provide clinically actionable biomarkers of airway inflammation, labour intensity limits routine clinical use. We developed SputNet, a deep learning approach to the problem. We tested whether SputNet could count with agreement comparable to that between expert cytologists. Using whole cytospin analysis by SputNet, we also investigated how often human subset counts may disagree with the whole slide result. Methods: We trained a dual step deep learning pipeline (object detection then classification) on 59,974 cells from 3,678 development images of asthma, COPD or cystic fibrosis cytospins. Model performance was evaluated on a locked test set of 600 images independently annotated by four cytologists, using an agreement score based on the F1 metric. SputNet was applied to 191 whole cytospins to map spatial heterogeneity and simulate conventional human subset counts. Results: Inter-cytologist agreement was 0.71 for immune cells, but poor for eosinophils (0.51) and lymphocytes (0.26). SputNet's overall agreement was 0.74 (cytologists 0.70 to 0.72) and met or exceeded the human mean for every class. SputNet counted a mean of 22,372 cells per whole cytospin in a mean time of 16 minutes. When whole slide results were near eosinophilia or neutrophilia cutoffs, simulated human subset counts often gave a different determination, even for counts of up to 1000 cells. Conclusions: SputNet delivers human-level sputum cell classification and whole slide cytology that avoids the sampling variability of human subset counts. Multicentre external validation is needed before integration into respiratory clinical care.",
+    "abstract": "BackgroundAlthough differential cell counts provide clinically actionable biomarkers of airway inflammation, labour intensity limits routine clinical use. We developed SputNet, a deep learning approach to the problem. We tested whether SputNet could count with agreement comparable to that between expert cytologists. Using whole cytospin analysis by SputNet, we also investigated how often human subset counts may disagree with the whole-slide result. MethodsWe trained a dual-step deep learning pipeline (object detection then classification) on 59,974 cells from 3,678 development images of asthma, COPD or cystic fibrosis cytospins. Model performance was evaluated on a locked test set of 600 images independently annotated by four cytologists, using an agreement score based on the F1 metric. SputNet was applied to 191 whole cytospins to map spatial heterogeneity and simulate conventional human subset counts. ResultsInter-cytologist agreement was 0.71 for immune cells, but poor for eosinophils (0.51) and lymphocytes (0.26). SputNets overall agreement was 0.74 (cytologists 0.70-0.72) and met or exceeded the human mean for every class. SputNet counted a mean of 22,372 cells per whole cytospin in a mean time of 16 minutes. When whole-slide results were near eosinophilia or neutrophilia cut-offs, simulated human subset counts often gave a different determination, even for counts of up to 1000 cells. ConclusionsSputNet delivers human-level sputum cell classification and whole-slide cytology that avoids the sampling variability of human subset counts. Multicentre external validation is needed before integration into respiratory clinical care.",
     "category": "Target Biology",
     "source": "medRxiv",
     "published": "2026-11-29",
@@ -77,17 +77,17 @@
         "url": "https://www.medrxiv.org/content/10.64898/2026.11.26.26369019v1.full.pdf"
       }
     ],
-    "score": 56,
+    "score": 51,
     "infographic": {
-      "key_insight": "SputNet achieved expert-level respiratory cytospin cell classification while showing how subset counting can disagree with whole-slide inflammatory profiles.",
-      "clinical_relevance": "Whole-slide differential cell counts could support airway inflammation assessment in asthma, COPD and cystic fibrosis; this study does not address cancer drug discovery.",
+      "key_insight": "SputNet matched expert cytologists in respiratory cell classification and showed how limited manual counts can disagree with whole-slide inflammation assessments.",
+      "clinical_relevance": "This respiratory cytology study—not cancer drug discovery—could support airway inflammation assessment, pending external validation.",
       "method": [
-        "Two-step deep learning pipeline detects and classifies cells.",
-        "Trained on 59,974 cells from 3,678 development images.",
-        "Analyzed 191 whole cytospins to map heterogeneity and simulate human subset counts."
+        "Trained a two-stage cell detection and classification pipeline on 59,974 cells from 3,678 images.",
+        "Evaluated agreement on 600 locked test images independently annotated by four cytologists.",
+        "Analyzed 191 whole cytospins to map cell heterogeneity and simulate manual subset counts."
       ],
-      "evidence_signal": "On 600 locked test images annotated independently by four cytologists, SputNet achieved F1-based agreement of 0.74 versus 0.70–0.72 for cytologists.",
-      "watch_item": "Multicentre external validation is needed before clinical integration, especially given subset-count disagreements near inflammatory cutoffs.",
+      "evidence_signal": "SputNet achieved overall F1-based agreement of 0.74 versus cytologists’ 0.70–0.72, counting a mean of 22,372 cells per whole cytospin in 16 minutes.",
+      "watch_item": "Multicentre external validation is needed before clinical integration; subset counts sometimes disagreed with whole-slide results near inflammation cut-offs even at 1,000 cells.",
       "hashtags": [
         "#SputNet",
         "#RespiratoryResearch",
@@ -101,60 +101,7 @@
       "paper_title": "SputNet: expert-level deep learning differential cell counts across whole respiratory cytospins expose the limits of manual counting",
       "paper_date": "2026-11-29",
       "paper_category": "Target Biology",
-      "generated_at": "2026-12-02T03:46:56",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-11-26-medrxiv-circulating_protein_profiling_identifies_prognostic_biomarkers_in_amyotrophic_lateral_scle",
-    "doi": "10.64898/2026.07.20.26354798",
-    "date": "2026-11-26",
-    "title": "Circulating protein profiling identifies prognostic biomarkers in amyotrophic lateral Sclerosis",
-    "authors": "Klimovski, H.; Weinreich, M.; Strange, A.; Magen, I.; Yacovzada, N. - S.; Cohen, Y.; Melamed-Kadosh, D.; Lester, D. G.; Taylor, A.; Zhou, Y.; Holdom, C.; Ziv, T.; Abramovich, B.; Subramaniam, A. G.; Perlson, E.; Drory, V.; Admon, A.; Shaw, P. J.; Malaspina, A.; Turner, M. R.; Talbot, K.; Thompson, A. G.; Cooper-Knock, J.; Hornstein, E.",
-    "abstract": "Amyotrophic lateral sclerosis (ALS) is a fatal neurodegenerative disease characterized by progressive motor neuron loss and marked clinical variability. Blood-based biomarkers offer a scalable approach to stratify patients and support therapeutic development. In a large-scale serum proteomic survival study of 730 patients with ALS from independent cohorts in Israel and the UK, we used complementary proteomic technologies, mass spectrometry and the Olink proximity extension assay (PEA), enabling cross-cohort and cross-platform evaluation of concordant protein effects. We identified serum proteins associated with survival in both cohorts. GSN, IGFBP2 and MEGF10 added prognostic information beyond clinical variables and neurofilament light chain (NfL). These circulating proteins are therefore candidate biomarkers for improved prognostic assessment that may lead to improved precision-medicine approaches in ALS.",
-    "category": "Target Biology",
-    "source": "medRxiv",
-    "published": "2026-11-26",
-    "updated": "2026-11-26",
-    "primary_category": "neurology",
-    "categories": [
-      "neurology"
-    ],
-    "links": [
-      {
-        "title": "medRxiv",
-        "url": "https://www.medrxiv.org/content/10.64898/2026.07.20.26354798v4"
-      },
-      {
-        "title": "PDF",
-        "url": "https://www.medrxiv.org/content/10.64898/2026.07.20.26354798v4.full.pdf"
-      }
-    ],
-    "score": 36,
-    "infographic": {
-      "key_insight": "In ALS, serum GSN, IGFBP2 and MEGF10 emerged as candidate survival biomarkers that added prognostic information beyond clinical variables and neurofilament light chain (NfL).",
-      "clinical_relevance": "These proteins may support future ALS prognostic assessment and patient stratification, but are not established clinical tests.",
-      "method": [
-        "Profiled serum proteins in 730 patients with ALS from independent Israeli and UK cohorts.",
-        "Used mass spectrometry and Olink proximity extension assays.",
-        "Evaluated survival associations across cohorts and platforms."
-      ],
-      "evidence_signal": "The study identified serum proteins associated with survival in both cohorts, with GSN, IGFBP2 and MEGF10 providing additional prognostic information beyond clinical variables and NfL.",
-      "watch_item": "Prospective validation and standardized assays are needed before clinical implementation; this study concerns ALS biomarkers, not AI-driven cancer drug discovery.",
-      "hashtags": [
-        "#ALS",
-        "#Proteomics",
-        "#PrognosticBiomarkers",
-        "#Neurodegeneration",
-        "#PrecisionMedicine"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-11-26-medrxiv-circulating_protein_profiling_identifies_prognostic_biomarkers_in_amyotrophic_lateral_scle",
-      "paper_title": "Circulating protein profiling identifies prognostic biomarkers in amyotrophic lateral Sclerosis",
-      "paper_date": "2026-11-26",
-      "paper_category": "Target Biology",
-      "generated_at": "2026-12-02T03:47:01",
+      "generated_at": "2026-12-03T08:30:27",
       "generator": "openai"
     }
   }

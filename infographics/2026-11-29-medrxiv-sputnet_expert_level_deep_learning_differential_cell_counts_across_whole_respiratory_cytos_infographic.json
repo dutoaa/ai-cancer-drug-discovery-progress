@@ -1,13 +1,13 @@
 {
-  "key_insight": "SputNet achieved expert-level respiratory cytospin cell classification while showing how subset counting can disagree with whole-slide inflammatory profiles.",
-  "clinical_relevance": "Whole-slide differential cell counts could support airway inflammation assessment in asthma, COPD and cystic fibrosis; this study does not address cancer drug discovery.",
+  "key_insight": "SputNet matched expert cytologists in respiratory cell classification and showed how limited manual counts can disagree with whole-slide inflammation assessments.",
+  "clinical_relevance": "This respiratory cytology study—not cancer drug discovery—could support airway inflammation assessment, pending external validation.",
   "method": [
-    "Two-step deep learning pipeline detects and classifies cells.",
-    "Trained on 59,974 cells from 3,678 development images.",
-    "Analyzed 191 whole cytospins to map heterogeneity and simulate human subset counts."
+    "Trained a two-stage cell detection and classification pipeline on 59,974 cells from 3,678 images.",
+    "Evaluated agreement on 600 locked test images independently annotated by four cytologists.",
+    "Analyzed 191 whole cytospins to map cell heterogeneity and simulate manual subset counts."
   ],
-  "evidence_signal": "On 600 locked test images annotated independently by four cytologists, SputNet achieved F1-based agreement of 0.74 versus 0.70–0.72 for cytologists.",
-  "watch_item": "Multicentre external validation is needed before clinical integration, especially given subset-count disagreements near inflammatory cutoffs.",
+  "evidence_signal": "SputNet achieved overall F1-based agreement of 0.74 versus cytologists’ 0.70–0.72, counting a mean of 22,372 cells per whole cytospin in 16 minutes.",
+  "watch_item": "Multicentre external validation is needed before clinical integration; subset counts sometimes disagreed with whole-slide results near inflammation cut-offs even at 1,000 cells.",
   "hashtags": [
     "#SputNet",
     "#RespiratoryResearch",
@@ -21,6 +21,6 @@
   "paper_title": "SputNet: expert-level deep learning differential cell counts across whole respiratory cytospins expose the limits of manual counting",
   "paper_date": "2026-11-29",
   "paper_category": "Target Biology",
-  "generated_at": "2026-12-02T03:46:56",
+  "generated_at": "2026-12-03T08:30:27",
   "generator": "openai"
 }
