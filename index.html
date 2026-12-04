@@ -22,7 +22,7 @@
     <header>
       <div>
         <h1>AI Cancer Drug Discovery Research Papers - Daily Top 20</h1>
-        <p class="sub">Collected 2026-12-03. Ranked from recent arXiv and medRxiv AI cancer drug discovery papers, with OpenAI infographic summaries where credentials are available.</p>
+        <p class="sub">Collected 2026-12-04. Ranked from recent arXiv and medRxiv AI cancer drug discovery papers, with OpenAI infographic summaries where credentials are available.</p>
       </div>
       <nav class="actions">
         <a href="papers.json">Data JSON</a>
@@ -31,7 +31,7 @@
     </header>
     <section class="grid">
       <article class="paper">
-        <div class="meta"><span>Precision Oncology</span><span>medRxiv</span><strong>107</strong></div>
+        <div class="meta"><span>Precision Oncology</span><span>medRxiv</span><strong>102</strong></div>
         <p class="date">2026-11-29</p>
         <h2>Baseline Prognosis and Treatment Benefit From First-Line Immunotherapy Strategies in Advanced Solid Tumors: A Multicohort Target Trial Emulation</h2>
         <p class="authors">Orcutt, X.; Nimgaonkar, V.; Chen, K.; Riaz, I.; Cohen, A.; Mamtani, R.; Gomes, M.; Long, Q.; Parikh, R. B.</p>
@@ -39,18 +39,94 @@
         <div class="links"><a href="https://www.medrxiv.org/content/10.64898/2026.11.20.26368610v3" target="_blank" rel="noreferrer">medRxiv</a> <a href="https://www.medrxiv.org/content/10.64898/2026.11.20.26368610v3.full.pdf" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> Poorer baseline prognosis was associated with greater survival benefit from chemotherapy-containing regimens versus pembrolizumab alone in some, but not all, advanced cancer cohorts.</p>
-          <p><b>Clinical relevance:</b> The findings challenge the assumption that immunotherapy alone is preferable for poor-prognosis patients, but do not establish individual treatment recommendations.</p>
-          <ul><li>Emulated five first-line treatment trials using US Flatiron Health records from 8,688 patients treated during 2011–2023.</li><li>Used machine learning to predict baseline 6-month survival.</li><li>Applied overlap-weighted regression to assess variation in 2-year restricted mean survival benefit by prognosis.</li></ul>
-          <p><b>Evidence signal:</b> Benefit gradients favoring chemotherapy-containing regimens were statistically supported in head and neck and urothelial cancers, uncertain in lung cancer, and not evident for immunotherapy comparisons in colorectal cancer or melanoma.</p>
-          <p><b>Watch item:</b> This observational treatment-effect study—not drug discovery—may retain unmeasured confounding despite target trial emulation.</p>
+          <p><b>Key insight:</b> Poorer baseline prognosis was associated with greater relative survival benefit from chemotherapy-containing regimens versus pembrolizumab alone in some advanced cancers, most clearly in head and neck cancer.</p>
+          <p><b>Clinical relevance:</b> These findings challenge the assumption that immunotherapy alone offers the best benefit–risk balance for patients with poor prognosis, but do not establish individual treatment recommendations.</p>
+          <ul><li>Emulated five first-line treatment trials using US electronic health records from 8,688 patients treated during 2011–2023.</li><li>Used machine learning to predict baseline 6-month survival.</li><li>Applied overlap-weighted regression to assess treatment differences in 2-year restricted mean survival time across predicted prognosis.</li></ul>
+          <p><b>Evidence signal:</b> The chemotherapy-containing regimen&#x27;s relative benefit at the 10th versus 90th percentile of predicted survival was 102.4 days greater in head and neck cancer and 51.4 days greater in urothelial cancer; the NSCLC gradient was less certain, while colorectal cancer and melanoma showed no clear prognosis-related variation.</p>
+          <p><b>Watch item:</b> Observational target trial emulation remains vulnerable to residual confounding, so prognosis-based treatment selection requires prospective validation.</p>
           <div class="tags"><span>#PrecisionOncology</span> <span>#Immunotherapy</span> <span>#MachineLearning</span> <span>#RealWorldEvidence</span> <span>#TargetTrialEmulation</span></div>
         </section>
       </article>
     
 
       <article class="paper">
+        <div class="meta"><span>Precision Oncology</span><span>medRxiv</span><strong>67</strong></div>
+        <p class="date">2026-11-30</p>
+        <h2>Multimodal Classification of Primary Liver Tumors on Multiphase CT: Internal Performance, Acquisition Artifacts, and Limited External Transportability</h2>
+        <p class="authors">Wen, X.; El Massaoudy, H.</p>
+        <p class="abstract">Differentiating hepatocellular carcinoma (HCC), intrahepatic cholangiocarcinoma (ICC), and combined hepatocellular-cholangiocarcinoma (cHCC-CCA) on multiphase contrast-enhanced computed tomography (CT) remains difficult, and internal performance may not transfer across cohorts. On the public Primary Liver Cancer Contrast-Enhanced CT Imaging Dataset (PLC-CECT; 94 HCC, 99 ICC, and 85 cHCC-CCA; 56 patients held out, whose results also guided the choice of CNN), we evaluated a multiphase three-dimensional convolutional neural network (CNN) trained with phase dropout, a radiomics-Light Gradient Boosting Machine model, and their late fusion with and without age and sex. CNN + radiomics reached a held-out macro-average area under the receiver operating characteristic curve (macro-AUC) of 0.952 (95% confidence interval, 0.906-0.985; 0.947 {+/-} 0.003 over six CNN training seeds), but no fusion gain survived multiplicity adjustment, and age and sex added no discrimination. An audit of all 1,112 scans showed that acquisition is confounded with class: slice counts alone predicted the class (post hoc; held-out macro-AUC 0.85), and cHCC-CCA non-contrast scans had about 3.5 times fewer slices than the same patients portal-venous scans. Simulating a thick non-contrast reconstruction raised the CNNs cHCC-CCA probability by 0.28 (0.24-0.33), and models retrained with slice density equalized still responded to it. On an external cohort with 5 mm slices (MCT-LTDiag: 103 HCC, 100 ICC), CNN + radiomics reached an HCC-versus-ICC AUC of 0.578 (0.500-0.657), at most marginally better than chance, and recognized 2 of 100 ICC patients; cHCC-CCA could not be validated externally. Giving the internal scans this slice spacing, estimated anatomically, lowered the internal HCC-versus-ICC AUC from 0.947 to 0.795 (a drop equal to 41% of the external loss; post hoc 95% CI 12-88%) and removed most ICC predictions; models retrained at this spacing were not better externally (0.627; p = 0.30) and called 191 of 203 patients cHCC-CCA. Internal performance on PLC-CECT partly reflects class-dependent acquisition, which plausibly contributes to the failed transfer by an amount these tests cannot determine; the models are not suitable for clinical use.</p>
+        <div class="links"><a href="https://www.medrxiv.org/content/10.64898/2026.11.28.26369195v1" target="_blank" rel="noreferrer">medRxiv</a> <a href="https://www.medrxiv.org/content/10.64898/2026.11.28.26369195v1.full.pdf" target="_blank" rel="noreferrer">PDF</a></div>
+        <section class="info">
+          <h3>OpenAI Infographic Summary</h3>
+          <p><b>Key insight:</b> High internal accuracy in AI classification of liver tumors partly reflected acquisition artifacts and did not transfer reliably to an external CT cohort.</p>
+          <p><b>Clinical relevance:</b> These findings caution against using strong internal results alone to justify clinical deployment of CT-based liver tumor classifiers.</p>
+          <ul><li>Compared a multiphase 3D CNN, radiomics–LightGBM, and late fusion with or without age and sex.</li><li>Audited slice-count differences and tested simulated reconstruction changes.</li><li>Evaluated external HCC-versus-ICC discrimination on a separate cohort.</li></ul>
+          <p><b>Evidence signal:</b> CNN–radiomics fusion achieved a three-class macro-AUC of 0.952 in 56 internal held-out patients, but HCC-versus-ICC AUC was 0.578 externally in 203 patients, with only 2 of 100 ICC cases correctly classified.</p>
+          <p><b>Watch item:</b> Internal held-out results also guided CNN selection; external validation excluded combined tumors, and acquisition artifacts could not fully explain the transfer failure.</p>
+          <div class="tags"><span>#MedicalImagingAI</span> <span>#LiverCancer</span> <span>#Radiomics</span> <span>#ExternalValidation</span> <span>#DatasetBias</span></div>
+        </section>
+      </article>
+    
+
+      <article class="paper">
+        <div class="meta"><span>Precision Oncology</span><span>medRxiv</span><strong>57</strong></div>
+        <p class="date">2026-11-30</p>
+        <h2>EMULATE: an evidence-grounded, human-in-the-loop tool for designing, auditing, and executing target trial emulation protocols</h2>
+        <p class="authors">Dai, H.; He, X.; Chang, T.-Y.; Jiang, Y.; Zhang, J.; Chen, H.; Lee, Y. A.; Radwan, R. M.; Zheng, Y.; Guo, J.; Bian, J.</p>
+        <p class="abstract">BackgroundStudies of similar real-world evidence (RWE) questions often reach conflicting conclusions, partly because of how their protocols are designed. A complete target trial emulation (TTE) protocol requires many interdependent decisions, and errors in eligibility, time zero, or treatment assignment introduce avoidable bias. Few tools support investigators while they design such protocols. ObjectiveTo develop and evaluate EMULATE, a tool that helps investigators turn a clinical question into a complete, bias-audited, and executable TTE protocol. MethodsEMULATE is a locally run, human-in-the-loop tool in which large language model (LLM) agents propose options for each protocol decision from a citation-linked knowledge graph of published TTE studies; the investigator makes every decision. The tool audits the protocol against a 19-rule bias rulebook, data model feasibility rules, and the TARGET checklist, then compiles it into an analysis that runs on local data and returns only aggregate results. We re-specified a published analysis of glucagon-like peptide-1 receptor agonists (GLP-1 RA) and cancer in adults with obesity and executed it in a multi-site electronic health record network, tested the audit on 20 GLP-1 RA protocols (15 seeded with one known flaw), and assessed the defensibility of 575 options proposed for four GLP-1 RA questions. ResultsThe protocol specified with EMULATE met all 32 applicable TARGET items and, executed in the Indiana Network for Patient Care, yielded a hazard ratio for overall cancer of 0.82 (95% CI, 0.76-0.90), similar to the published OneFlorida+ estimate (0.83; 0.76-0.91). The audit detected 8 of 9 flaws in three structural categories (immortal time, selection at time zero, prevalent-user bias) without false positives, but none of 6 flaws requiring clinical knowledge (positivity, confounding by indication). An LLM judge rated 91.3% of options defensible; a 20-option human audit ({kappa} = 0.80) found the judge lenient. ConclusionsEMULATE supported TTE protocol design by grounding decisions in published precedent, flagging structural flaws before analysis, and compiling protocols into executable analyses. It missed flaws that require clinical knowledge, and the evaluations were small and limited to GLP-1 RA questions. It addresses protocol completeness and auditability, not the validity of causal estimates.</p>
+        <div class="links"><a href="https://www.medrxiv.org/content/10.64898/2026.11.28.26369192v1" target="_blank" rel="noreferrer">medRxiv</a> <a href="https://www.medrxiv.org/content/10.64898/2026.11.28.26369192v1.full.pdf" target="_blank" rel="noreferrer">PDF</a></div>
+        <section class="info">
+          <h3>OpenAI Infographic Summary</h3>
+          <p><b>Key insight:</b> EMULATE uses evidence-grounded AI and investigator decisions to design, audit, and execute target trial emulations—not discover cancer drugs.</p>
+          <p><b>Clinical relevance:</b> The tool could strengthen observational studies of medication–cancer associations, but its results do not establish cancer prevention benefits.</p>
+          <ul><li>LLM agents propose protocol options from a citation-linked knowledge graph of published studies.</li><li>Investigators make every decision; audits check bias rules, data feasibility, and TARGET reporting items.</li><li>Protocols compile into analyses on local data, returning only aggregate results.</li></ul>
+          <p><b>Evidence signal:</b> A GLP-1 receptor agonist–cancer analysis yielded an HR of 0.82 (95% CI, 0.76–0.90), similar to a published estimate; auditing detected 8/9 seeded structural flaws but 0/6 flaws requiring clinical knowledge.</p>
+          <p><b>Watch item:</b> Expert review remains essential: the audit missed clinically informed biases, and a small human audit found the LLM evaluator lenient.</p>
+          <div class="tags"><span>#TargetTrialEmulation</span> <span>#RealWorldEvidence</span> <span>#CancerResearch</span> <span>#HumanInTheLoop</span> <span>#ResponsibleAI</span></div>
+        </section>
+      </article>
+    
+
+      <article class="paper">
         <div class="meta"><span>Target Biology</span><span>medRxiv</span><strong>51</strong></div>
+        <p class="date">2026-11-30</p>
+        <h2>Identification of Adverse Childhood Experiences Predictors, using Machine Learning techniques.</h2>
+        <p class="authors">ARTIGAS, R.; KRAUSE, B.; HAMILTON, J. G.; DE LA CRUZ, R.</p>
+        <p class="abstract">IntroductionAdverse Childhood Experiences (ACEs), such as abuse and neglect, increase the risk of chronic diseases, reduce life expectancy, and impact gene expression. Victims often delay help-seeking, and current tools may re-traumatize them, highlighting the need for non-invasive methods for early detection and intervention. ObjectiveTo train machine learning models, able to identify biomarkers of ACE exposure, using data from blood samples and clinical evaluations. MethodsA data search was conducted using 26 Gene Expression Omnibus databases, focusing on studies having the keywords &quot;Childhood Adverse Events&quot; and &quot;epigenetics.&quot; Databases with known ACE exposure and methylome data, including abuse intensity, were prioritized. The dataset &quot;DNA Methylation of African Americans from the Grady Trauma Project&quot; (2019) was selected. Three classifiers: Logistic Regression, GLM, Decision Trees, DT, and Random Forest, RF, were trained to predict sexual abuse, followed by four models to assess abuse intensity (Multivariate Linear Regression, LM, xgBoost, DT, and RF). ResultsThe study included 406 participants, with 188 ACE cases. ACE exposure was confirmed using the three mentioned classifiers, with GLM and RF achieving the highest accuracy (0.67 and 0.68). RF also showed the best sensitivity (0.65) and specificity (0.69). High PTSD scores were key in identifying ACE exposure. ACE intensity was assessed by training four different fitting models, as mentioned above, with Depression and GLM probabilities as the strongest predictors. ConclusionThe sequential use of these models helps identify individuals needing urgent mental health support, offering an efficient approach to addressing ACEs and encouraging early intervention. By prioritizing high-risk individuals, it aims to improve outcomes and reduce long-term harm. These models enable early ACE detection, provide insights into biological factors, and support the development of targeted therapies to mitigate long-term health impacts. Registrationhttps://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE72680</p>
+        <div class="links"><a href="https://www.medrxiv.org/content/10.64898/2026.11.27.26369095v1" target="_blank" rel="noreferrer">medRxiv</a> <a href="https://www.medrxiv.org/content/10.64898/2026.11.27.26369095v1.full.pdf" target="_blank" rel="noreferrer">PDF</a></div>
+        <section class="info">
+          <h3>OpenAI Infographic Summary</h3>
+          <p><b>Key insight:</b> Machine learning models combined DNA methylation and clinical data to predict childhood sexual abuse exposure, not cancer or drug discovery outcomes.</p>
+          <p><b>Clinical relevance:</b> The findings suggest a potential research pathway for identifying ACE-related support needs, but do not establish a clinically validated screening tool.</p>
+          <ul><li>Reviewed 26 GEO datasets and selected Grady Trauma Project dataset GSE72680.</li><li>Trained logistic regression, decision tree, and random forest classifiers to predict sexual abuse exposure.</li><li>Used linear regression, XGBoost, decision tree, and random forest models to estimate abuse intensity.</li></ul>
+          <p><b>Evidence signal:</b> Among 406 participants, including 188 ACE cases, random forest achieved 0.68 accuracy, 0.65 sensitivity, and 0.69 specificity; PTSD scores were key predictors.</p>
+          <p><b>Watch item:</b> Modest predictive performance and no external validation reported in the abstract limit clinical readiness; methylation-specific predictive value remains unclear.</p>
+          <div class="tags"><span>#AdverseChildhoodExperiences</span> <span>#MachineLearning</span> <span>#DNAMethylation</span> <span>#MentalHealthResearch</span> <span>#BiomarkerResearch</span></div>
+        </section>
+      </article>
+    
+
+      <article class="paper">
+        <div class="meta"><span>Target Biology</span><span>medRxiv</span><strong>51</strong></div>
+        <p class="date">2026-11-30</p>
+        <h2>Longitudinal fixel-based analysis reveals degeneration of speech motor white matter networks in nonfluent primary progressive aphasia</h2>
+        <p class="authors">Hazelton, J. L.; Chuang, T.-C.; Matis, S.; Quang, H.; Monroe, P.; Piguet, O.; Ballard, K.; Landin-Romero, R.</p>
+        <p class="abstract">Speech production depends on distributed white matter networks. How degeneration of these networks, however, relates to progressive motor speech impairment in primary progressive aphasia (PPA) remains unclear. Previous characterisations of white matter integrity in PPAs have largely used diffusion tensor imaging analyses. Single-orientation tensor metrics, however, cannot accurately model crossing fibres and offer limited biological specificity. Fixel-based analysis (FBA) addresses these limitations by resolving individual fibre populations within each voxel. We applied whole-brain FBA, with a two-stage longitudinal slope approach, to characterise fibre-specific degeneration in the nonfluent (nfvPPA) and logopenic (lvPPA) variants of PPA, and the relationship with acoustic measures of motor speech over time. One hundred and eight people (36 nfvPPA, 36 lvPPA, and 36 healthy controls) participated. People with PPA were followed annually. Longitudinal diffusion MRI scans were available for 41 people with PPA (19 nfvPPA, 22 lvPPA; 104 scans in total), and speech assessments(64 nfvPPA, 78 lvPPA; 142 assessments in total) were followed for up to 3.3 years. Word duration and the pairwise variability index (PVI), a measure of stress contrast, were derived from a word repetition task. Speech timing deteriorated in nfvPPA only. At baseline, fibre density and cross-section (FDC) was reduced in callosal and left fronto-subcortical motor pathways in nfvPPA and in left temporoparietal pathways in lvPPA. Over time, more extensive white matter degeneration was observed than previously reported. In nfvPPA, the pattern of decline followed association, commissural, and subcortical-cortical pathways bilaterally. Whereas, in lvPPA, the pattern of decline was extensive and spread from temporoparietal pathways to include association, commissural, limbic, projection, subcortical, and cerebellar pathways bilaterally. In nfvPPA only, speech timing measures at baseline was associated with FDC of corticospinal, cortico-pontine, cerebellar, and thalamo- and striato-cortical projections. Significant associations between FDC and speech measures over time were observed, with right-lateralised striato-cortical regions associated with worse PVI, in line with disease progression in nfvPPA. Together, acoustic speech measures and fixel-based metrics of speech-motor pathways represent promising, clinically feasible markers for tracking disease progression in nfvPPA. This work advances the development of diffusion MRI biomarkers for disease monitoring and therapeutic trials in PPA and may be applied to other neurodegenerative diseases.</p>
+        <div class="links"><a href="https://www.medrxiv.org/content/10.64898/2026.11.29.26369220v1" target="_blank" rel="noreferrer">medRxiv</a> <a href="https://www.medrxiv.org/content/10.64898/2026.11.29.26369220v1.full.pdf" target="_blank" rel="noreferrer">PDF</a></div>
+        <section class="info">
+          <h3>OpenAI Infographic Summary</h3>
+          <p><b>Key insight:</b> Fibre-specific white matter degeneration progressed in both studied variants of primary progressive aphasia, but speech timing deteriorated only in the nonfluent variant.</p>
+          <p><b>Clinical relevance:</b> These findings may help clarify the brain networks underlying progressive motor speech impairment; this study does not concern AI, cancer, or drug discovery.</p>
+          <ul><li>Whole-brain fixel-based analysis of diffusion MRI to resolve individual fibre populations.</li><li>Two-stage longitudinal slope analysis of fibre density and cross-section.</li><li>Word repetition assessments measuring word duration and stress contrast.</li></ul>
+          <p><b>Evidence signal:</b> The cohort included 108 participants; longitudinal data comprised 104 MRI scans from 41 people with PPA and 142 speech assessments over up to 3.3 years.</p>
+          <p><b>Watch item:</b> The supplied abstract is truncated, limiting interpretation of the reported longitudinal brain–speech associations.</p>
+          <div class="tags"><span>#PrimaryProgressiveAphasia</span> <span>#FixelBasedAnalysis</span> <span>#WhiteMatter</span> <span>#SpeechMotorNetworks</span> <span>#LongitudinalNeuroimaging</span></div>
+        </section>
+      </article>
+    
+
+      <article class="paper">
+        <div class="meta"><span>Target Biology</span><span>medRxiv</span><strong>46</strong></div>
         <p class="date">2026-11-29</p>
         <h2>SputNet: expert-level deep learning differential cell counts across whole respiratory cytospins expose the limits of manual counting</h2>
         <p class="authors">Rasaratnam, S.; Yildirim, G.; Karpievitch, Y. V.; Simpson, J. L.; Garratt, L. W.</p>
@@ -58,12 +134,12 @@
         <div class="links"><a href="https://www.medrxiv.org/content/10.64898/2026.11.26.26369019v1" target="_blank" rel="noreferrer">medRxiv</a> <a href="https://www.medrxiv.org/content/10.64898/2026.11.26.26369019v1.full.pdf" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> SputNet matched expert cytologists in respiratory cell classification and showed how limited manual counts can disagree with whole-slide inflammation assessments.</p>
-          <p><b>Clinical relevance:</b> This respiratory cytology study—not cancer drug discovery—could support airway inflammation assessment, pending external validation.</p>
-          <ul><li>Trained a two-stage cell detection and classification pipeline on 59,974 cells from 3,678 images.</li><li>Evaluated agreement on 600 locked test images independently annotated by four cytologists.</li><li>Analyzed 191 whole cytospins to map cell heterogeneity and simulate manual subset counts.</li></ul>
+          <p><b>Key insight:</b> SputNet matched expert-level respiratory cytospin cell classification and showed how subset counting can disagree with whole-slide inflammatory profiles.</p>
+          <p><b>Clinical relevance:</b> This respiratory cytology study—not cancer drug discovery—suggests potential for more comprehensive airway inflammation assessment, pending external validation.</p>
+          <ul><li>Trained a two-step cell detection and classification pipeline on 59,974 cells from asthma, COPD and cystic fibrosis cytospins.</li><li>Evaluated agreement on 600 locked test images independently annotated by four cytologists.</li><li>Analyzed 191 whole cytospins to map spatial heterogeneity and simulate manual subset counts.</li></ul>
           <p><b>Evidence signal:</b> SputNet achieved overall F1-based agreement of 0.74 versus cytologists’ 0.70–0.72, counting a mean of 22,372 cells per whole cytospin in 16 minutes.</p>
-          <p><b>Watch item:</b> Multicentre external validation is needed before clinical integration; subset counts sometimes disagreed with whole-slide results near inflammation cut-offs even at 1,000 cells.</p>
-          <div class="tags"><span>#SputNet</span> <span>#RespiratoryResearch</span> <span>#DigitalCytology</span> <span>#DeepLearning</span> <span>#AirwayInflammation</span></div>
+          <p><b>Watch item:</b> Multicentre external validation is needed before clinical integration; near inflammatory cut-offs, simulated subset counts could disagree with whole-slide results even at 1,000 cells.</p>
+          <div class="tags"><span>#SputNet</span> <span>#DeepLearning</span> <span>#RespiratoryResearch</span> <span>#DigitalCytology</span> <span>#AirwayInflammation</span></div>
         </section>
       </article>
     </section>
