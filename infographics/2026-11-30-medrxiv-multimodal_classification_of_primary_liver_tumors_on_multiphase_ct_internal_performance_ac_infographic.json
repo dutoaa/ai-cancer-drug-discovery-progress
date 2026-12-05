@@ -1,16 +1,16 @@
 {
-  "key_insight": "High internal accuracy in AI classification of liver tumors partly reflected acquisition artifacts and did not transfer reliably to an external CT cohort.",
-  "clinical_relevance": "These findings caution against using strong internal results alone to justify clinical deployment of CT-based liver tumor classifiers.",
+  "key_insight": "High internal accuracy for CT-based liver tumor classification partly reflected acquisition artifacts and did not transfer reliably to an external cohort.",
+  "clinical_relevance": "These findings caution against using internally strong imaging AI for clinical tumor classification without independent validation across acquisition protocols.",
   "method": [
-    "Compared a multiphase 3D CNN, radiomics–LightGBM, and late fusion with or without age and sex.",
-    "Audited slice-count differences and tested simulated reconstruction changes.",
-    "Evaluated external HCC-versus-ICC discrimination on a separate cohort."
+    "Combined a multiphase 3D CNN with radiomics–LightGBM predictions.",
+    "Tested late fusion with and without age and sex.",
+    "Audited slice-count confounding and simulated changes in CT slice spacing."
   ],
-  "evidence_signal": "CNN–radiomics fusion achieved a three-class macro-AUC of 0.952 in 56 internal held-out patients, but HCC-versus-ICC AUC was 0.578 externally in 203 patients, with only 2 of 100 ICC cases correctly classified.",
-  "watch_item": "Internal held-out results also guided CNN selection; external validation excluded combined tumors, and acquisition artifacts could not fully explain the transfer failure.",
+  "evidence_signal": "CNN–radiomics fusion achieved internal three-class macro-AUC 0.952 in 56 held-out patients, but external HCC-versus-ICC AUC was 0.578 in 203 patients, with only 2 of 100 ICC cases recognized.",
+  "watch_item": "The internal holdout also guided CNN selection, and external validation excluded combined HCC–CCA, limiting confidence in generalizability.",
   "hashtags": [
-    "#MedicalImagingAI",
     "#LiverCancer",
+    "#MedicalImagingAI",
     "#Radiomics",
     "#ExternalValidation",
     "#DatasetBias"
@@ -21,6 +21,6 @@
   "paper_title": "Multimodal Classification of Primary Liver Tumors on Multiphase CT: Internal Performance, Acquisition Artifacts, and Limited External Transportability",
   "paper_date": "2026-11-30",
   "paper_category": "Precision Oncology",
-  "generated_at": "2026-12-04T15:33:47",
+  "generated_at": "2026-12-05T16:03:06",
   "generator": "openai"
 }
