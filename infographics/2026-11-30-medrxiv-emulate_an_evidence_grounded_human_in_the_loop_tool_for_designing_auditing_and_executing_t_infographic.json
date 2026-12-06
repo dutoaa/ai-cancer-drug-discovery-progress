@@ -1,13 +1,13 @@
 {
-  "key_insight": "EMULATE uses evidence-grounded AI and investigator oversight to design and execute target trial emulations, detecting structural bias but missing flaws requiring clinical knowledge.",
-  "clinical_relevance": "The tool could strengthen observational studies of cancer outcomes associated with medications, but it does not establish drug efficacy or support treatment recommendations.",
+  "key_insight": "EMULATE uses evidence-grounded AI and investigator oversight to design, audit, and execute target trial emulations of real-world treatment outcomes—not to discover cancer drugs.",
+  "clinical_relevance": "The tool could strengthen observational studies of treatment-associated cancer risk by flagging structural protocol biases before analysis.",
   "method": [
-    "LLM agents suggest protocol options from a citation-linked knowledge graph; investigators make every decision.",
-    "Protocols are audited against 19 bias rules, data feasibility checks, and the TARGET checklist.",
-    "Approved protocols run on local data and return only aggregate results."
+    "LLM agents propose protocol options grounded in citation-linked published studies; investigators make every decision.",
+    "Audits check 19 bias rules, data feasibility, and TARGET reporting requirements.",
+    "Protocols compile into locally executed analyses that return only aggregate results."
   ],
-  "evidence_signal": "A GLP-1 receptor agonist–cancer analysis met all 32 applicable TARGET items and yielded an HR of 0.82 (95% CI, 0.76–0.90), similar to a published estimate; audits detected 8/9 structural flaws but 0/6 clinically dependent flaws.",
-  "watch_item": "Expert review remains essential: clinically dependent biases were missed, and a small human audit found the LLM evaluator lenient.",
+  "evidence_signal": "A GLP-1 receptor agonist–cancer analysis met all 32 applicable TARGET items and yielded HR 0.82 (95% CI 0.76–0.90), similar to a published estimate; auditing detected 8/9 seeded structural flaws but 0/6 clinically dependent flaws.",
+  "watch_item": "Expert clinical review remains essential: the audit missed positivity and confounding-by-indication flaws, and a small human audit found the LLM evaluator lenient.",
   "hashtags": [
     "#TargetTrialEmulation",
     "#RealWorldEvidence",
@@ -21,6 +21,6 @@
   "paper_title": "EMULATE: an evidence-grounded, human-in-the-loop tool for designing, auditing, and executing target trial emulation protocols",
   "paper_date": "2026-11-30",
   "paper_category": "Precision Oncology",
-  "generated_at": "2026-12-05T16:03:09",
+  "generated_at": "2026-12-06T16:03:45",
   "generator": "openai"
 }

@@ -1,13 +1,13 @@
 {
-  "key_insight": "High internal accuracy for CT-based liver tumor classification partly reflected acquisition artifacts and did not transfer reliably to an external cohort.",
-  "clinical_relevance": "These findings caution against using internally strong imaging AI for clinical tumor classification without independent validation across acquisition protocols.",
+  "key_insight": "AI distinguished primary liver tumor types well internally, but class-linked CT acquisition artifacts and poor external performance undermine generalizability.",
+  "clinical_relevance": "This imaging-classification study—not drug discovery—does not establish readiness for clinical diagnosis or treatment selection.",
   "method": [
     "Combined a multiphase 3D CNN with radiomics–LightGBM predictions.",
     "Tested late fusion with and without age and sex.",
-    "Audited slice-count confounding and simulated changes in CT slice spacing."
+    "Audited acquisition artifacts and evaluated slice-spacing changes and external transfer."
   ],
-  "evidence_signal": "CNN–radiomics fusion achieved internal three-class macro-AUC 0.952 in 56 held-out patients, but external HCC-versus-ICC AUC was 0.578 in 203 patients, with only 2 of 100 ICC cases recognized.",
-  "watch_item": "The internal holdout also guided CNN selection, and external validation excluded combined HCC–CCA, limiting confidence in generalizability.",
+  "evidence_signal": "CNN–radiomics fusion achieved internal three-class macro-AUC 0.952 in 56 held-out patients, versus external HCC-versus-ICC AUC 0.578 in 203 patients; these metrics reflect different classification tasks.",
+  "watch_item": "The internal holdout also guided CNN selection, acquisition was confounded with tumor class, and combined HCC–cholangiocarcinoma lacked external validation.",
   "hashtags": [
     "#LiverCancer",
     "#MedicalImagingAI",
@@ -21,6 +21,6 @@
   "paper_title": "Multimodal Classification of Primary Liver Tumors on Multiphase CT: Internal Performance, Acquisition Artifacts, and Limited External Transportability",
   "paper_date": "2026-11-30",
   "paper_category": "Precision Oncology",
-  "generated_at": "2026-12-05T16:03:06",
+  "generated_at": "2026-12-06T16:03:43",
   "generator": "openai"
 }
