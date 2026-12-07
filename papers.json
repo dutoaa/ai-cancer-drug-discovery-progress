@@ -1,5 +1,58 @@
 [
   {
+    "id": "2026-12-01-medrxiv-scaling_integrated_spatial_proteomics_through_histological_mapping_reveals_prognostic_immu",
+    "doi": "10.64898/2026.11.30.26369340",
+    "date": "2026-12-01",
+    "title": "Scaling integrated spatial proteomics through histological mapping reveals prognostic immune ecosystems in colorectal cancer",
+    "authors": "Cai, L.; Huang, Y.; Fu, Y.; Pei, Q.; Wang, X.; Jiang, S.; Yan, Y.; Hu, Z.; Liu, F.; Long, Q.; Wu, F.; Zhang, J.; Liu, J.; Wang, T.; Zhao, W.; Feng, Z.; Tu, X.; Zhu, W.; Yi, X.; Wang, Z.",
+    "abstract": "Clinicopathological staging incompletely captures prognostic heterogeneity in colorectal cancer, particularly in stage III disease. Molecularly defined tissue niches could offer prognostic insights, but heterogeneous protein panels and small cohorts limit large-scale analysis; although scalable, virtual staining requires error-prone, multistep processing to infer tissue characteristics. Here we present CIPHER, a framework that integrates heterogeneous spatial proteomics datasets across platforms and directly infers molecularly defined tissue niches from routine histology. CIPHER-SP integrated two spatial proteomics datasets with distinct antibody panels, identifying 40 tissue niches and establishing 2.3 million paired histology-proteomics patches for cross-modal learning, while outperforming comparator methods in data integration and protein imputation. Building on this reference, CIPHER-HE aligned histological and proteomic representations through contrastive learning, enabling direct niche inference without intermediate protein prediction or cell pheno-typing. Applied to 4,285 hematoxylin-and-eosin-stained whole-slide images from 4,013 patients, CIPHER-HE outperformed pathology foundation models in niche retrieval and survival prediction. In 1,320 patients with stage III colorectal cancer from two independent cohorts, CIPHER identified NK-cell-associated and B-cell-associated niches linked to shorter and longer overall survival, respectively. Spatial analyses revealed tumor-cell enrichment around NK-cell-associated niches in tumor cores and stromal enrichment around B-cell-associated niches at invasive fronts, with both spatial ecosystems replicated across cohorts. Incorporating CIPHER-derived spatial features increased the concordance indices of clinicopathological models from 0.608 to 0.719 in the discovery cohort and from 0.621 to 0.699 in the validation cohort. CIPHER bridges spatial proteomics and routine histology for scalable spatial biomarker discovery and refined risk stratification.",
+    "category": "Precision Oncology",
+    "source": "medRxiv",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "primary_category": "pathology",
+    "categories": [
+      "pathology"
+    ],
+    "links": [
+      {
+        "title": "medRxiv",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.11.30.26369340v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.11.30.26369340v1.full.pdf"
+      }
+    ],
+    "score": 65,
+    "infographic": {
+      "key_insight": "CIPHER links spatial proteomics with routine histology to identify immune tissue ecosystems associated with colorectal cancer survival.",
+      "clinical_relevance": "CIPHER-derived spatial features improved prognostic discrimination beyond clinicopathological models in stage III colorectal cancer, supporting further evaluation for risk stratification rather than drug discovery.",
+      "method": [
+        "CIPHER-SP integrates spatial proteomics datasets with different antibody panels to define 40 tissue niches.",
+        "CIPHER-HE learns from 2.3 million paired histology–proteomics patches using contrastive learning.",
+        "The model infers niches directly from routine H&E images without intermediate protein prediction or cell phenotyping."
+      ],
+      "evidence_signal": "Across 1,320 stage III patients in two independent cohorts, NK-cell-associated and B-cell-associated niches correlated with shorter and longer overall survival, respectively; adding spatial features increased model concordance indices from 0.608 to 0.719 and from 0.621 to 0.699.",
+      "watch_item": "These prognostic associations do not establish causality or treatment benefit; prospective validation is needed before clinical implementation.",
+      "hashtags": [
+        "#ColorectalCancer",
+        "#SpatialProteomics",
+        "#ComputationalPathology",
+        "#PrecisionOncology",
+        "#CancerPrognosis"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-01-medrxiv-scaling_integrated_spatial_proteomics_through_histological_mapping_reveals_prognostic_immu",
+      "paper_title": "Scaling integrated spatial proteomics through histological mapping reveals prognostic immune ecosystems in colorectal cancer",
+      "paper_date": "2026-12-01",
+      "paper_category": "Precision Oncology",
+      "generated_at": "2026-12-07T20:24:20",
+      "generator": "openai"
+    }
+  },
+  {
     "id": "2026-12-01-medrxiv-machine_learning_inference_of_alternative_lengthening_of_telomeres_alt_from_tumor_sequenci",
     "doi": "10.64898/2026.11.30.26369337",
     "date": "2026-12-01",
@@ -24,23 +77,23 @@
         "url": "https://www.medrxiv.org/content/10.64898/2026.11.30.26369337v1.full.pdf"
       }
     ],
-    "score": 59,
+    "score": 54,
     "infographic": {
-      "key_insight": "Machine learning inferred alternative lengthening of telomeres (ALT) from tumor sequencing, revealing a diverse pan-cancer landscape that ATRX/DAXX genotype alone did not reliably capture.",
-      "clinical_relevance": "Sequencing-based ALT inference could support research stratification for future ALT-targeted therapies, but does not establish treatment benefit.",
+      "key_insight": "Machine learning inferred alternative lengthening of telomeres (ALT) from routine tumor sequencing, revealing wide variation across cancers and subsets missed by ATRX/DAXX genetic surrogates.",
+      "clinical_relevance": "Sequencing-based ALT identification could support research stratification for ALT-targeted therapies, but clinical utility remains to be established.",
       "method": [
         "Used off-target reads from the MSK-IMPACT tumor sequencing panel.",
         "Trained an ALT classifier against C-circle measurements.",
-        "Mapped predicted ALT across cancer types and examined genomic and clinical associations."
+        "Mapped predicted ALT status across 81 cancer types."
       ],
-      "evidence_signal": "Across 78,709 tumors representing 81 cancer types, predicted ALT prevalence varied more than 40-fold across lineages, while ATRX/DAXX genotype misclassified ALT in both directions.",
-      "watch_item": "The abstract does not report classifier performance metrics or external validation, limiting assessment of readiness for broader clinical implementation.",
+      "evidence_signal": "Across 78,709 tumors, predicted ALT prevalence varied more than 40-fold across lineages, while ATRX/DAXX genotype misclassified ALT in both directions.",
+      "watch_item": "The abstract does not report classifier performance metrics or external validation, limiting assessment of reliability beyond this sequencing setting.",
       "hashtags": [
         "#MachineLearning",
         "#CancerResearch",
         "#TelomereBiology",
         "#ALT",
-        "#PrecisionOncology"
+        "#TargetBiology"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -48,7 +101,7 @@
       "paper_title": "Machine-learning inference of alternative lengthening of telomeres (ALT) from tumor sequencing defines the pan-cancer ALT landscape",
       "paper_date": "2026-12-01",
       "paper_category": "Target Biology",
-      "generated_at": "2026-12-06T16:03:39",
+      "generated_at": "2026-12-07T20:24:21",
       "generator": "openai"
     }
   },
@@ -77,17 +130,17 @@
         "url": "https://www.medrxiv.org/content/10.64898/2026.06.17.26355882v2.full.pdf"
       }
     ],
-    "score": 58,
+    "score": 53,
     "infographic": {
-      "key_insight": "GA-SeqNet used longitudinal retinal OCT scans to predict geographic atrophy onset and progression to central involvement, outperforming single-visit baselines across 2–6-year prediction horizons.",
-      "clinical_relevance": "With further validation, this AMD-focused model could support risk stratification for geographic atrophy; it is not cancer drug discovery research.",
+      "key_insight": "GA-SeqNet used longitudinal OCT scans to predict geographic atrophy onset and progression to central involvement, outperforming single-visit baselines across 2–6-year prediction horizons.",
+      "clinical_relevance": "With further validation, this AMD research—not cancer drug discovery—could support risk stratification for geographic atrophy progression.",
       "method": [
-        "Compared pretrained OCT feature extractors and RNN, LSTM, and Transformer temporal architectures.",
-        "Evaluated imaging-history length and irregular intervisit timing.",
-        "Benchmarked against single-visit OCT-based logistic regression."
+        "Combined pretrained OCT feature extractors with RNN, LSTM, or Transformer temporal models.",
+        "Compared imaging-history lengths and incorporation of irregular intervisit timing.",
+        "Evaluated two prediction tasks against single-visit OCT logistic regression."
       ],
-      "evidence_signal": "In a retrospective single-center study of 91 patients, including prognostic cohorts of 32 and 35 patients, repeated patient-level five-fold cross-validation yielded peak mean AUCs of 0.923 for onset and 0.885 for central progression.",
-      "watch_item": "Small task-specific cohorts and internal-only validation limit generalizability; independent validation is needed before clinical use.",
+      "evidence_signal": "In a retrospective, single-center study of 91 patients, prognostic cohorts included 32 patients for onset and 35 for central progression; repeated patient-level five-fold cross-validation yielded peak mean AUCs of 0.923 ± 0.127 and 0.885 ± 0.136, respectively.",
+      "watch_item": "Small prognostic cohorts and internal-only validation limit generalizability; external and prospective evaluation is needed before clinical use.",
       "hashtags": [
         "#GeographicAtrophy",
         "#MacularDegeneration",
@@ -101,113 +154,60 @@
       "paper_title": "GA-SeqNet: Sequential Deep Learning for Predicting Geographic Atrophy Onset and Progression to Central Involvement",
       "paper_date": "2026-12-01",
       "paper_category": "Clinical Translation",
-      "generated_at": "2026-12-06T16:03:41",
+      "generated_at": "2026-12-07T20:24:24",
       "generator": "openai"
     }
   },
   {
-    "id": "2026-11-30-medrxiv-multimodal_classification_of_primary_liver_tumors_on_multiphase_ct_internal_performance_ac",
-    "doi": "10.64898/2026.11.28.26369195",
-    "date": "2026-11-30",
-    "title": "Multimodal Classification of Primary Liver Tumors on Multiphase CT: Internal Performance, Acquisition Artifacts, and Limited External Transportability",
-    "authors": "Wen, X.; El Massaoudy, H.",
-    "abstract": "Differentiating hepatocellular carcinoma (HCC), intrahepatic cholangiocarcinoma (ICC), and combined hepatocellular-cholangiocarcinoma (cHCC-CCA) on multiphase contrast-enhanced computed tomography (CT) remains difficult, and internal performance may not transfer across cohorts. On the public Primary Liver Cancer Contrast-Enhanced CT Imaging Dataset (PLC-CECT; 94 HCC, 99 ICC, and 85 cHCC-CCA; 56 patients held out, whose results also guided the choice of CNN), we evaluated a multiphase three-dimensional convolutional neural network (CNN) trained with phase dropout, a radiomics-Light Gradient Boosting Machine model, and their late fusion with and without age and sex. CNN + radiomics reached a held-out macro-average area under the receiver operating characteristic curve (macro-AUC) of 0.952 (95% confidence interval, 0.906-0.985; 0.947 {+/-} 0.003 over six CNN training seeds), but no fusion gain survived multiplicity adjustment, and age and sex added no discrimination. An audit of all 1,112 scans showed that acquisition is confounded with class: slice counts alone predicted the class (post hoc; held-out macro-AUC 0.85), and cHCC-CCA non-contrast scans had about 3.5 times fewer slices than the same patients portal-venous scans. Simulating a thick non-contrast reconstruction raised the CNNs cHCC-CCA probability by 0.28 (0.24-0.33), and models retrained with slice density equalized still responded to it. On an external cohort with 5 mm slices (MCT-LTDiag: 103 HCC, 100 ICC), CNN + radiomics reached an HCC-versus-ICC AUC of 0.578 (0.500-0.657), at most marginally better than chance, and recognized 2 of 100 ICC patients; cHCC-CCA could not be validated externally. Giving the internal scans this slice spacing, estimated anatomically, lowered the internal HCC-versus-ICC AUC from 0.947 to 0.795 (a drop equal to 41% of the external loss; post hoc 95% CI 12-88%) and removed most ICC predictions; models retrained at this spacing were not better externally (0.627; p = 0.30) and called 191 of 203 patients cHCC-CCA. Internal performance on PLC-CECT partly reflects class-dependent acquisition, which plausibly contributes to the failed transfer by an amount these tests cannot determine; the models are not suitable for clinical use.",
-    "category": "Precision Oncology",
+    "id": "2026-12-01-medrxiv-multi_omics_integration_identifies_a_plasma_biomarker_panel_for_distinguishing_benign_and",
+    "doi": "10.64898/2026.11.27.26368971",
+    "date": "2026-12-01",
+    "title": "Multi-omics integration identifies a plasma biomarker panel for distinguishing benign and malignant pulmonary nodules with machine learning model development",
+    "authors": "mu, w.; Li, x.; Mu, w.; Bao, X.; Zhou, J.; Fan, H.; Chen, Q.; Chen, B.; Zhang, L.; Li, J.",
+    "abstract": "BackgroundAccurate classification of pulmonary nodules according to their malignant potential is essential for early lung cancer detection and clinical management. Although low-dose computed tomography (LDCT) has substantially improved pulmonary nodule detection, its relatively high false-positive rate remains a major obstacle to accurately distinguishing benign lesions from malignant nodules. In the National Lung Screening Trial (NLST), 96.4% of positive LDCT screening results were ultimately confirmed as false positives[1], potentially leading to additional follow-up examinations and unnecessary invasive procedures. Since malignant pulmonary nodules may represent an early stage of lung cancer, and lung cancer continues to account for a substantial proportion of cancer-related mortality worldwide [2][3], the identification of reliable and minimally invasive biomarkers is important for improving the accuracy of pulmonary nodule assessment. By integrating plasma proteomic and metabolomic profiling with Mendelian randomization analysis, this study identified ADMA (NG,NG-dimethyl-L-arginine), CPB2, KLK11, SERPIND1, and BTD as potential biomarkers and further developed predictive models to provide new evidence for more accurate differential diagnosis of benign and malignant pulmonary nodules. MethodsThis study was based on blood samples from 89 patients with confirmed pulmonary nodules, using real clinical data. First, through proteomic and metabolomic differential analysis, differentially expressed proteins (p < 0.05, FC > 2 or FC < 0.5) and differentially expressed metabolites (p < 0.05, VIP > 1) were screened. Subsequently, publicly available GWAS data were combined with Mendelian randomization methods to intersect genetically supported candidate molecules with differential proteins and metabolites, obtaining more robust and reliable biomarkers. Thereafter, to further improve the reliability of candidate marker screening, this study used the GeneCards database to retrieve candidate metabolite-related genes and performed intersection analysis with candidate proteins, identifying candidate molecules. Subsequently, external transcriptomic validation of this candidate molecule was conducted through two independent GEO transcriptomic datasets. In addition, the study further explored the potential biological mechanisms of all the above candidate markers through KEGG pathway enrichment and Pearson correlation analysis, as well as construction of protein-protein interaction networks. Finally, candidate markers were integrated into six machine learning algorithms including random forest, XGBoost, and decision tree to construct pulmonary nodule diagnostic models, and model performance was evaluated after Z-score standardization. ResultsComprehensive multi-omics differential analysis and Mendelian randomization analysis jointly identified four plasma proteins (CPB2, KLK11, SERPIND1, BTD) and one metabolite (NG,NG-dimethyl-L-arginine, ADMA) that can be used for the differentiation of benign and malignant pulmonary nodules. Functional annotation suggests that these candidate molecules are mainly involved in biological processes such as complement and coagulation cascades, amino acid metabolism, and nitric oxide pathways. The PPI network further showed that CPB2 and SERPIND1 cluster in the same functional module and participate in complement activation or coagulation regulation. Pearson correlation analysis further suggests a coordinated relationship between proteomics and metabolomics. Gene intersection analysis subsequently identified CPB2 as the key candidate molecule. External validation results showed that CPB2 expression was slightly higher in benign pulmonary nodules than in malignant pulmonary nodules in the peripheral blood dataset (GSE135304; P = 0.003, AUC = 0.575).Machine learning models constructed based on candidate markers all showed good performance; among them, logistic regression performed optimally, with a validation set AUC reaching 0.995 and a training set AUC of 1.000; random forest, XGBoost, SVM, and other models also achieved validation set AUC values > 0.98. ConclusionsThis study, based on multi-omics integration combined with Mendelian randomization and machine learning, identified candidate blood biomarkers with both genetic support and differential expression, and constructed high-performing diagnostic models for pulmonary nodule differentiation. This study not only provides new potential blood markers for precise diagnosis of benign and malignant pulmonary nodules, but also offers new research ideas for multi-omics data-driven early screening and precision diagnosis of lung cancer.",
+    "category": "Target Biology",
     "source": "medRxiv",
-    "published": "2026-11-30",
-    "updated": "2026-11-30",
-    "primary_category": "radiology and imaging",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "primary_category": "respiratory medicine",
     "categories": [
-      "radiology and imaging"
+      "respiratory medicine"
     ],
     "links": [
       {
         "title": "medRxiv",
-        "url": "https://www.medrxiv.org/content/10.64898/2026.11.28.26369195v1"
+        "url": "https://www.medrxiv.org/content/10.64898/2026.11.27.26368971v1"
       },
       {
         "title": "PDF",
-        "url": "https://www.medrxiv.org/content/10.64898/2026.11.28.26369195v1.full.pdf"
+        "url": "https://www.medrxiv.org/content/10.64898/2026.11.27.26368971v1.full.pdf"
       }
     ],
-    "score": 57,
+    "score": 49,
     "infographic": {
-      "key_insight": "AI distinguished primary liver tumor types well internally, but class-linked CT acquisition artifacts and poor external performance undermine generalizability.",
-      "clinical_relevance": "This imaging-classification study—not drug discovery—does not establish readiness for clinical diagnosis or treatment selection.",
+      "key_insight": "Integrated plasma proteomics, metabolomics and genetic evidence identified ADMA, CPB2, KLK11, SERPIND1 and BTD as candidate biomarkers for distinguishing benign from malignant pulmonary nodules.",
+      "clinical_relevance": "The candidate panel could support more accurate assessment of LDCT-detected nodules, but the supplied abstract does not establish clinical utility or a drug-discovery application.",
       "method": [
-        "Combined a multiphase 3D CNN with radiomics–LightGBM predictions.",
-        "Tested late fusion with and without age and sex.",
-        "Audited acquisition artifacts and evaluated slice-spacing changes and external transfer."
+        "Screen plasma proteins and metabolites for differential abundance.",
+        "Integrate GWAS-based Mendelian randomization and GeneCards analyses to prioritize candidates.",
+        "Develop machine-learning models for nodule classification."
       ],
-      "evidence_signal": "CNN–radiomics fusion achieved internal three-class macro-AUC 0.952 in 56 held-out patients, versus external HCC-versus-ICC AUC 0.578 in 203 patients; these metrics reflect different classification tasks.",
-      "watch_item": "The internal holdout also guided CNN selection, acquisition was confounded with tumor class, and combined HCC–cholangiocarcinoma lacked external validation.",
+      "evidence_signal": "The study used blood samples from 89 patients with confirmed pulmonary nodules; the supplied abstract is truncated and reports no model-performance metrics.",
+      "watch_item": "The small cohort and unreported validation results leave generalizability and clinical readiness uncertain.",
       "hashtags": [
-        "#LiverCancer",
-        "#MedicalImagingAI",
-        "#Radiomics",
-        "#ExternalValidation",
-        "#DatasetBias"
+        "#PulmonaryNodules",
+        "#BiomarkerDiscovery",
+        "#MultiOmics",
+        "#MachineLearning",
+        "#LungCancerResearch"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
-      "paper_id": "2026-11-30-medrxiv-multimodal_classification_of_primary_liver_tumors_on_multiphase_ct_internal_performance_ac",
-      "paper_title": "Multimodal Classification of Primary Liver Tumors on Multiphase CT: Internal Performance, Acquisition Artifacts, and Limited External Transportability",
-      "paper_date": "2026-11-30",
-      "paper_category": "Precision Oncology",
-      "generated_at": "2026-12-06T16:03:43",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-11-30-medrxiv-emulate_an_evidence_grounded_human_in_the_loop_tool_for_designing_auditing_and_executing_t",
-    "doi": "10.64898/2026.11.28.26369192",
-    "date": "2026-11-30",
-    "title": "EMULATE: an evidence-grounded, human-in-the-loop tool for designing, auditing, and executing target trial emulation protocols",
-    "authors": "Dai, H.; He, X.; Chang, T.-Y.; Jiang, Y.; Zhang, J.; Chen, H.; Lee, Y. A.; Radwan, R. M.; Zheng, Y.; Guo, J.; Bian, J.",
-    "abstract": "BackgroundStudies of similar real-world evidence (RWE) questions often reach conflicting conclusions, partly because of how their protocols are designed. A complete target trial emulation (TTE) protocol requires many interdependent decisions, and errors in eligibility, time zero, or treatment assignment introduce avoidable bias. Few tools support investigators while they design such protocols. ObjectiveTo develop and evaluate EMULATE, a tool that helps investigators turn a clinical question into a complete, bias-audited, and executable TTE protocol. MethodsEMULATE is a locally run, human-in-the-loop tool in which large language model (LLM) agents propose options for each protocol decision from a citation-linked knowledge graph of published TTE studies; the investigator makes every decision. The tool audits the protocol against a 19-rule bias rulebook, data model feasibility rules, and the TARGET checklist, then compiles it into an analysis that runs on local data and returns only aggregate results. We re-specified a published analysis of glucagon-like peptide-1 receptor agonists (GLP-1 RA) and cancer in adults with obesity and executed it in a multi-site electronic health record network, tested the audit on 20 GLP-1 RA protocols (15 seeded with one known flaw), and assessed the defensibility of 575 options proposed for four GLP-1 RA questions. ResultsThe protocol specified with EMULATE met all 32 applicable TARGET items and, executed in the Indiana Network for Patient Care, yielded a hazard ratio for overall cancer of 0.82 (95% CI, 0.76-0.90), similar to the published OneFlorida+ estimate (0.83; 0.76-0.91). The audit detected 8 of 9 flaws in three structural categories (immortal time, selection at time zero, prevalent-user bias) without false positives, but none of 6 flaws requiring clinical knowledge (positivity, confounding by indication). An LLM judge rated 91.3% of options defensible; a 20-option human audit ({kappa} = 0.80) found the judge lenient. ConclusionsEMULATE supported TTE protocol design by grounding decisions in published precedent, flagging structural flaws before analysis, and compiling protocols into executable analyses. It missed flaws that require clinical knowledge, and the evaluations were small and limited to GLP-1 RA questions. It addresses protocol completeness and auditability, not the validity of causal estimates.",
-    "category": "Precision Oncology",
-    "source": "medRxiv",
-    "published": "2026-11-30",
-    "updated": "2026-11-30",
-    "primary_category": "epidemiology",
-    "categories": [
-      "epidemiology"
-    ],
-    "links": [
-      {
-        "title": "medRxiv",
-        "url": "https://www.medrxiv.org/content/10.64898/2026.11.28.26369192v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://www.medrxiv.org/content/10.64898/2026.11.28.26369192v1.full.pdf"
-      }
-    ],
-    "score": 47,
-    "infographic": {
-      "key_insight": "EMULATE uses evidence-grounded AI and investigator oversight to design, audit, and execute target trial emulations of real-world treatment outcomes—not to discover cancer drugs.",
-      "clinical_relevance": "The tool could strengthen observational studies of treatment-associated cancer risk by flagging structural protocol biases before analysis.",
-      "method": [
-        "LLM agents propose protocol options grounded in citation-linked published studies; investigators make every decision.",
-        "Audits check 19 bias rules, data feasibility, and TARGET reporting requirements.",
-        "Protocols compile into locally executed analyses that return only aggregate results."
-      ],
-      "evidence_signal": "A GLP-1 receptor agonist–cancer analysis met all 32 applicable TARGET items and yielded HR 0.82 (95% CI 0.76–0.90), similar to a published estimate; auditing detected 8/9 seeded structural flaws but 0/6 clinically dependent flaws.",
-      "watch_item": "Expert clinical review remains essential: the audit missed positivity and confounding-by-indication flaws, and a small human audit found the LLM evaluator lenient.",
-      "hashtags": [
-        "#TargetTrialEmulation",
-        "#RealWorldEvidence",
-        "#CancerResearch",
-        "#HumanInTheLoop",
-        "#ResponsibleAI"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-11-30-medrxiv-emulate_an_evidence_grounded_human_in_the_loop_tool_for_designing_auditing_and_executing_t",
-      "paper_title": "EMULATE: an evidence-grounded, human-in-the-loop tool for designing, auditing, and executing target trial emulation protocols",
-      "paper_date": "2026-11-30",
-      "paper_category": "Precision Oncology",
-      "generated_at": "2026-12-06T16:03:45",
+      "paper_id": "2026-12-01-medrxiv-multi_omics_integration_identifies_a_plasma_biomarker_panel_for_distinguishing_benign_and",
+      "paper_title": "Multi-omics integration identifies a plasma biomarker panel for distinguishing benign and malignant pulmonary nodules with machine learning model development",
+      "paper_date": "2026-12-01",
+      "paper_category": "Target Biology",
+      "generated_at": "2026-12-07T20:24:26",
       "generator": "openai"
     }
   },
@@ -236,23 +236,23 @@
         "url": "https://www.medrxiv.org/content/10.64898/2026.06.16.26355800v2.full.pdf"
       }
     ],
-    "score": 46,
+    "score": 41,
     "infographic": {
       "key_insight": "AI-quantified breast arterial calcification (BAC) was associated with cardiovascular events but added little predictive value beyond PREVENT risk estimates.",
-      "clinical_relevance": "Screening mammograms may offer opportunistic cardiovascular risk information; this study did not evaluate cancer drug discovery.",
+      "clinical_relevance": "Screening mammograms may provide opportunistic cardiovascular risk information; this study concerns imaging biomarkers, not cancer drug discovery.",
       "method": [
-        "Retrospective analysis of 202,006 women without prior major adverse cardiovascular events (MACE).",
-        "A separately developed deep-learning model quantified BAC area on screening mammograms.",
-        "Cox models assessed BAC–MACE associations and incremental prediction beyond PREVENT."
+        "Retrospective study of 202,006 women undergoing screening mammography without prior major adverse cardiovascular events (MACE).",
+        "A separately developed deep-learning model quantified BAC area, with BAC burden grouped into tertiles.",
+        "Cox models assessed BAC associations with MACE and incremental prediction beyond PREVENT."
       ],
-      "evidence_signal": "Over median 7.4-year follow-up, 7,278 women developed MACE; high BAC remained associated with MACE after PREVENT adjustment (HR 1.39, 95% CI 1.26–1.54).",
-      "watch_item": "Retrospective associations do not establish clinical utility, and adding BAC produced little observed improvement in discrimination or decision-curve net benefit.",
+      "evidence_signal": "Over median 7.4-year follow-up, 7,278 women developed MACE; high BAC remained associated after PREVENT adjustment (HR 1.39, 95% CI 1.26–1.54), but adding BAC yielded little observed improvement in discrimination or decision-curve net benefit.",
+      "watch_item": "Retrospective associations do not establish that using BAC to guide preventive care improves outcomes.",
       "hashtags": [
         "#MedicalAI",
-        "#BreastArterialCalcification",
         "#Mammography",
+        "#BreastArterialCalcification",
         "#CardiovascularRisk",
-        "#RiskPrediction"
+        "#ImagingBiomarkers"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -260,7 +260,7 @@
       "paper_title": "Evaluating Deep Learning-Based Quantification of Breast Arterial Calcification on Mammography for Cardiovascular Risk Assessment",
       "paper_date": "2026-12-01",
       "paper_category": "Target Biology",
-      "generated_at": "2026-12-06T16:03:47",
+      "generated_at": "2026-12-07T20:24:28",
       "generator": "openai"
     }
   },
@@ -289,23 +289,23 @@
         "url": "https://www.medrxiv.org/content/10.64898/2026.11.29.26369245v1.full.pdf"
       }
     ],
-    "score": 46,
+    "score": 41,
     "infographic": {
-      "key_insight": "Cell-level foundation-model features with multiple-instance learning outperformed a whole-field neural network for leukemia subtyping, but performance dropped substantially at an external site.",
-      "clinical_relevance": "This diagnostic AI approach could support blood-smear review and leukemia subtyping; it does not address cancer drug discovery.",
+      "key_insight": "Cell-level foundation-model features with multiple-instance learning classified leukemia subtypes more accurately than a whole-field neural network in internal validation.",
+      "clinical_relevance": "This diagnostic AI approach could support blood-smear review and leukemia subtyping, but performance at a new site required local adaptation.",
       "method": [
-        "Compared whole-field DenseNet-121 classification with frozen DinoBloom white-cell features aggregated by attention-based multiple-instance learning (MIL).",
-        "Evaluated both models using identical five-fold internal cross-validation and unchanged external testing.",
-        "Assessed external adaptation by retraining only the MIL component on local cases."
+        "Compared whole-field DenseNet-121 with frozen DinoBloom white-cell features aggregated by attention-based multiple-instance learning (MIL).",
+        "Used identical five-fold cross-validation and tested unchanged models on an external dataset.",
+        "Adapted the cell-level model by retraining only its MIL component on local cases."
       ],
-      "evidence_signal": "Across 184 patients, internal five-class macro-F1 favored cell-level MIL (0.821 vs 0.636; difference 0.185, 95% CI 0.074–0.301), while unchanged external models achieved only 19–49% patient-level accuracy.",
-      "watch_item": "External testing included only 47 leukemia patients and showed limited transferability; the 81–87% accuracy after MIL retraining reflects local adaptation, not unchanged-model generalization.",
+      "evidence_signal": "Across 184 patients, internal five-class macro-F1 favored the cell-level model (0.821 vs 0.636); unchanged models achieved 19–49% external accuracy, versus 81–87% after MIL retraining.",
+      "watch_item": "Low unchanged-model performance across external imaging settings highlights limited generalizability; the external cohort also contained no non-leukemia controls.",
       "hashtags": [
         "#Leukemia",
-        "#DiagnosticAI",
         "#DigitalHematology",
         "#FoundationModels",
-        "#MultipleInstanceLearning"
+        "#MultipleInstanceLearning",
+        "#ExternalValidation"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -313,113 +313,7 @@
       "paper_title": "Foundation-model cell features with multiple instance learning versus a whole-field neural network for leukemia subtyping from microscope-captured blood smear images: internal and external validation",
       "paper_date": "2026-12-01",
       "paper_category": "Precision Oncology",
-      "generated_at": "2026-12-06T16:03:49",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-11-30-medrxiv-identification_of_adverse_childhood_experiences_predictors_using_machine_learning_techniqu",
-    "doi": "10.64898/2026.11.27.26369095",
-    "date": "2026-11-30",
-    "title": "Identification of Adverse Childhood Experiences Predictors, using Machine Learning techniques.",
-    "authors": "ARTIGAS, R.; KRAUSE, B.; HAMILTON, J. G.; DE LA CRUZ, R.",
-    "abstract": "IntroductionAdverse Childhood Experiences (ACEs), such as abuse and neglect, increase the risk of chronic diseases, reduce life expectancy, and impact gene expression. Victims often delay help-seeking, and current tools may re-traumatize them, highlighting the need for non-invasive methods for early detection and intervention. ObjectiveTo train machine learning models, able to identify biomarkers of ACE exposure, using data from blood samples and clinical evaluations. MethodsA data search was conducted using 26 Gene Expression Omnibus databases, focusing on studies having the keywords \"Childhood Adverse Events\" and \"epigenetics.\" Databases with known ACE exposure and methylome data, including abuse intensity, were prioritized. The dataset \"DNA Methylation of African Americans from the Grady Trauma Project\" (2019) was selected. Three classifiers: Logistic Regression, GLM, Decision Trees, DT, and Random Forest, RF, were trained to predict sexual abuse, followed by four models to assess abuse intensity (Multivariate Linear Regression, LM, xgBoost, DT, and RF). ResultsThe study included 406 participants, with 188 ACE cases. ACE exposure was confirmed using the three mentioned classifiers, with GLM and RF achieving the highest accuracy (0.67 and 0.68). RF also showed the best sensitivity (0.65) and specificity (0.69). High PTSD scores were key in identifying ACE exposure. ACE intensity was assessed by training four different fitting models, as mentioned above, with Depression and GLM probabilities as the strongest predictors. ConclusionThe sequential use of these models helps identify individuals needing urgent mental health support, offering an efficient approach to addressing ACEs and encouraging early intervention. By prioritizing high-risk individuals, it aims to improve outcomes and reduce long-term harm. These models enable early ACE detection, provide insights into biological factors, and support the development of targeted therapies to mitigate long-term health impacts. Registrationhttps://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE72680",
-    "category": "Target Biology",
-    "source": "medRxiv",
-    "published": "2026-11-30",
-    "updated": "2026-11-30",
-    "primary_category": "psychiatry and clinical psychology",
-    "categories": [
-      "psychiatry and clinical psychology"
-    ],
-    "links": [
-      {
-        "title": "medRxiv",
-        "url": "https://www.medrxiv.org/content/10.64898/2026.11.27.26369095v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://www.medrxiv.org/content/10.64898/2026.11.27.26369095v1.full.pdf"
-      }
-    ],
-    "score": 41,
-    "infographic": {
-      "key_insight": "Machine learning models showed modest ability to predict childhood sexual abuse exposure using methylome and clinical data; this study did not address cancer drug discovery.",
-      "clinical_relevance": "The findings may inform research on trauma-related risk assessment, but do not establish a clinically validated screening tool or treatment.",
-      "method": [
-        "Selected Grady Trauma Project dataset GSE72680 after searching 26 GEO datasets.",
-        "Trained logistic regression, decision tree, and random forest classifiers to predict sexual abuse exposure.",
-        "Compared linear regression, XGBoost, decision tree, and random forest models for abuse intensity."
-      ],
-      "evidence_signal": "Among 406 participants, including 188 ACE cases, random forest achieved 0.68 accuracy, 0.65 sensitivity, and 0.69 specificity; PTSD scores were key predictors.",
-      "watch_item": "The abstract reports no external validation or methylation-only performance, leaving generalizability and the added value of biological markers uncertain.",
-      "hashtags": [
-        "#AdverseChildhoodExperiences",
-        "#MachineLearning",
-        "#DNAMethylation",
-        "#TraumaResearch",
-        "#BiomarkerResearch"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-11-30-medrxiv-identification_of_adverse_childhood_experiences_predictors_using_machine_learning_techniqu",
-      "paper_title": "Identification of Adverse Childhood Experiences Predictors, using Machine Learning techniques.",
-      "paper_date": "2026-11-30",
-      "paper_category": "Target Biology",
-      "generated_at": "2026-12-06T16:03:51",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-11-30-medrxiv-longitudinal_fixel_based_analysis_reveals_degeneration_of_speech_motor_white_matter_networ",
-    "doi": "10.64898/2026.11.29.26369220",
-    "date": "2026-11-30",
-    "title": "Longitudinal fixel-based analysis reveals degeneration of speech motor white matter networks in nonfluent primary progressive aphasia",
-    "authors": "Hazelton, J. L.; Chuang, T.-C.; Matis, S.; Quang, H.; Monroe, P.; Piguet, O.; Ballard, K.; Landin-Romero, R.",
-    "abstract": "Speech production depends on distributed white matter networks. How degeneration of these networks, however, relates to progressive motor speech impairment in primary progressive aphasia (PPA) remains unclear. Previous characterisations of white matter integrity in PPAs have largely used diffusion tensor imaging analyses. Single-orientation tensor metrics, however, cannot accurately model crossing fibres and offer limited biological specificity. Fixel-based analysis (FBA) addresses these limitations by resolving individual fibre populations within each voxel. We applied whole-brain FBA, with a two-stage longitudinal slope approach, to characterise fibre-specific degeneration in the nonfluent (nfvPPA) and logopenic (lvPPA) variants of PPA, and the relationship with acoustic measures of motor speech over time. One hundred and eight people (36 nfvPPA, 36 lvPPA, and 36 healthy controls) participated. People with PPA were followed annually. Longitudinal diffusion MRI scans were available for 41 people with PPA (19 nfvPPA, 22 lvPPA; 104 scans in total), and speech assessments(64 nfvPPA, 78 lvPPA; 142 assessments in total) were followed for up to 3.3 years. Word duration and the pairwise variability index (PVI), a measure of stress contrast, were derived from a word repetition task. Speech timing deteriorated in nfvPPA only. At baseline, fibre density and cross-section (FDC) was reduced in callosal and left fronto-subcortical motor pathways in nfvPPA and in left temporoparietal pathways in lvPPA. Over time, more extensive white matter degeneration was observed than previously reported. In nfvPPA, the pattern of decline followed association, commissural, and subcortical-cortical pathways bilaterally. Whereas, in lvPPA, the pattern of decline was extensive and spread from temporoparietal pathways to include association, commissural, limbic, projection, subcortical, and cerebellar pathways bilaterally. In nfvPPA only, speech timing measures at baseline was associated with FDC of corticospinal, cortico-pontine, cerebellar, and thalamo- and striato-cortical projections. Significant associations between FDC and speech measures over time were observed, with right-lateralised striato-cortical regions associated with worse PVI, in line with disease progression in nfvPPA. Together, acoustic speech measures and fixel-based metrics of speech-motor pathways represent promising, clinically feasible markers for tracking disease progression in nfvPPA. This work advances the development of diffusion MRI biomarkers for disease monitoring and therapeutic trials in PPA and may be applied to other neurodegenerative diseases.",
-    "category": "Target Biology",
-    "source": "medRxiv",
-    "published": "2026-11-30",
-    "updated": "2026-11-30",
-    "primary_category": "neurology",
-    "categories": [
-      "neurology"
-    ],
-    "links": [
-      {
-        "title": "medRxiv",
-        "url": "https://www.medrxiv.org/content/10.64898/2026.11.29.26369220v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://www.medrxiv.org/content/10.64898/2026.11.29.26369220v1.full.pdf"
-      }
-    ],
-    "score": 41,
-    "infographic": {
-      "key_insight": "Fibre-specific white matter degeneration differed between PPA variants, while speech timing deteriorated only in nonfluent PPA.",
-      "clinical_relevance": "The findings may help clarify neural pathways underlying progressive motor speech impairment; this is neurodegeneration research, not AI cancer drug discovery.",
-      "method": [
-        "Whole-brain fixel-based analysis measured fibre density and cross-section (FDC).",
-        "A two-stage longitudinal slope approach tracked white matter degeneration.",
-        "Word repetition assessed word duration and stress contrast using the pairwise variability index."
-      ],
-      "evidence_signal": "The study included 108 participants; longitudinal data comprised 104 MRI scans from 41 people with PPA and 142 speech assessments over up to 3.3 years.",
-      "watch_item": "Longitudinal imaging involved a smaller participant subset, and the truncated abstract limits interpretation of reported longitudinal brain–speech associations.",
-      "hashtags": [
-        "#PrimaryProgressiveAphasia",
-        "#WhiteMatter",
-        "#FixelBasedAnalysis",
-        "#SpeechNeuroscience",
-        "#LongitudinalResearch"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-11-30-medrxiv-longitudinal_fixel_based_analysis_reveals_degeneration_of_speech_motor_white_matter_networ",
-      "paper_title": "Longitudinal fixel-based analysis reveals degeneration of speech motor white matter networks in nonfluent primary progressive aphasia",
-      "paper_date": "2026-11-30",
-      "paper_category": "Target Biology",
-      "generated_at": "2026-12-06T16:03:52",
+      "generated_at": "2026-12-07T20:24:30",
       "generator": "openai"
     }
   }

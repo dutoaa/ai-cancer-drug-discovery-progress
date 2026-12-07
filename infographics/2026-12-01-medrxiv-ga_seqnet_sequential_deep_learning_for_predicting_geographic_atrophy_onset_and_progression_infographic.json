@@ -1,13 +1,13 @@
 {
-  "key_insight": "GA-SeqNet used longitudinal retinal OCT scans to predict geographic atrophy onset and progression to central involvement, outperforming single-visit baselines across 2–6-year prediction horizons.",
-  "clinical_relevance": "With further validation, this AMD-focused model could support risk stratification for geographic atrophy; it is not cancer drug discovery research.",
+  "key_insight": "GA-SeqNet used longitudinal OCT scans to predict geographic atrophy onset and progression to central involvement, outperforming single-visit baselines across 2–6-year prediction horizons.",
+  "clinical_relevance": "With further validation, this AMD research—not cancer drug discovery—could support risk stratification for geographic atrophy progression.",
   "method": [
-    "Compared pretrained OCT feature extractors and RNN, LSTM, and Transformer temporal architectures.",
-    "Evaluated imaging-history length and irregular intervisit timing.",
-    "Benchmarked against single-visit OCT-based logistic regression."
+    "Combined pretrained OCT feature extractors with RNN, LSTM, or Transformer temporal models.",
+    "Compared imaging-history lengths and incorporation of irregular intervisit timing.",
+    "Evaluated two prediction tasks against single-visit OCT logistic regression."
   ],
-  "evidence_signal": "In a retrospective single-center study of 91 patients, including prognostic cohorts of 32 and 35 patients, repeated patient-level five-fold cross-validation yielded peak mean AUCs of 0.923 for onset and 0.885 for central progression.",
-  "watch_item": "Small task-specific cohorts and internal-only validation limit generalizability; independent validation is needed before clinical use.",
+  "evidence_signal": "In a retrospective, single-center study of 91 patients, prognostic cohorts included 32 patients for onset and 35 for central progression; repeated patient-level five-fold cross-validation yielded peak mean AUCs of 0.923 ± 0.127 and 0.885 ± 0.136, respectively.",
+  "watch_item": "Small prognostic cohorts and internal-only validation limit generalizability; external and prospective evaluation is needed before clinical use.",
   "hashtags": [
     "#GeographicAtrophy",
     "#MacularDegeneration",
@@ -21,6 +21,6 @@
   "paper_title": "GA-SeqNet: Sequential Deep Learning for Predicting Geographic Atrophy Onset and Progression to Central Involvement",
   "paper_date": "2026-12-01",
   "paper_category": "Clinical Translation",
-  "generated_at": "2026-12-06T16:03:41",
+  "generated_at": "2026-12-07T20:24:24",
   "generator": "openai"
 }

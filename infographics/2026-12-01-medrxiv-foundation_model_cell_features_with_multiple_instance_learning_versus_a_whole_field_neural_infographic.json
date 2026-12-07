@@ -1,19 +1,19 @@
 {
-  "key_insight": "Cell-level foundation-model features with multiple-instance learning outperformed a whole-field neural network for leukemia subtyping, but performance dropped substantially at an external site.",
-  "clinical_relevance": "This diagnostic AI approach could support blood-smear review and leukemia subtyping; it does not address cancer drug discovery.",
+  "key_insight": "Cell-level foundation-model features with multiple-instance learning classified leukemia subtypes more accurately than a whole-field neural network in internal validation.",
+  "clinical_relevance": "This diagnostic AI approach could support blood-smear review and leukemia subtyping, but performance at a new site required local adaptation.",
   "method": [
-    "Compared whole-field DenseNet-121 classification with frozen DinoBloom white-cell features aggregated by attention-based multiple-instance learning (MIL).",
-    "Evaluated both models using identical five-fold internal cross-validation and unchanged external testing.",
-    "Assessed external adaptation by retraining only the MIL component on local cases."
+    "Compared whole-field DenseNet-121 with frozen DinoBloom white-cell features aggregated by attention-based multiple-instance learning (MIL).",
+    "Used identical five-fold cross-validation and tested unchanged models on an external dataset.",
+    "Adapted the cell-level model by retraining only its MIL component on local cases."
   ],
-  "evidence_signal": "Across 184 patients, internal five-class macro-F1 favored cell-level MIL (0.821 vs 0.636; difference 0.185, 95% CI 0.074–0.301), while unchanged external models achieved only 19–49% patient-level accuracy.",
-  "watch_item": "External testing included only 47 leukemia patients and showed limited transferability; the 81–87% accuracy after MIL retraining reflects local adaptation, not unchanged-model generalization.",
+  "evidence_signal": "Across 184 patients, internal five-class macro-F1 favored the cell-level model (0.821 vs 0.636); unchanged models achieved 19–49% external accuracy, versus 81–87% after MIL retraining.",
+  "watch_item": "Low unchanged-model performance across external imaging settings highlights limited generalizability; the external cohort also contained no non-leukemia controls.",
   "hashtags": [
     "#Leukemia",
-    "#DiagnosticAI",
     "#DigitalHematology",
     "#FoundationModels",
-    "#MultipleInstanceLearning"
+    "#MultipleInstanceLearning",
+    "#ExternalValidation"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "Foundation-model cell features with multiple instance learning versus a whole-field neural network for leukemia subtyping from microscope-captured blood smear images: internal and external validation",
   "paper_date": "2026-12-01",
   "paper_category": "Precision Oncology",
-  "generated_at": "2026-12-06T16:03:49",
+  "generated_at": "2026-12-07T20:24:30",
   "generator": "openai"
 }
