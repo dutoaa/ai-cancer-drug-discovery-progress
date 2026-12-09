@@ -24,17 +24,17 @@
         "url": "https://www.medrxiv.org/content/10.64898/2026.12.01.26369388v1.full.pdf"
       }
     ],
-    "score": 54,
+    "score": 49,
     "infographic": {
       "key_insight": "A four-gene hypoxia–OXPHOS signature (STC1, CAV1, PFKP, ALAS1) distinguished PCPG tumors from normal adrenal medulla, with STC1 emerging as a candidate pseudohypoxia-specific biomarker.",
-      "clinical_relevance": "The signature may support future PCPG diagnostic development, while STC1’s secreted biology suggests liquid-biopsy potential that remains unvalidated.",
+      "clinical_relevance": "The findings support further evaluation of transcript-based PCPG detection and STC1 liquid-biopsy potential, while computationally nominated MEK inhibitors remain unvalidated therapeutic leads.",
       "method": [
-        "Intersected tumor–normal expression changes with hypoxia and OXPHOS gene sets.",
-        "Trained a LASSO classifier and evaluated it across expression cohorts and single-nucleus data.",
-        "Used drug-repurposing analysis to nominate MEK inhibitors."
+        "Intersected tumor–normal expression changes across two cohorts with hypoxia and OXPHOS gene sets.",
+        "Trained a LASSO classifier and evaluated it using nested cross-validation and external datasets.",
+        "Examined genotype-linked subtypes, single-nucleus expression and drug-repurposing candidates."
       ],
-      "evidence_signal": "Nested cross-validation AUC was 0.980 and external cross-platform AUC was 0.982 (95% CI 0.952–1.000); single-nucleus analysis confirmed STC1 induction in SDHB-mutant chromaffin cells.",
-      "watch_item": "The bulk compendium included discovery cohorts, and neither circulating STC1 performance nor MEK-inhibitor efficacy was established.",
+      "evidence_signal": "The signature achieved nested cross-validation AUC 0.980 and external cross-platform AUC 0.982 (95% CI 0.952–1.000); single-nucleus analysis covered 185,054 nuclei from 38 samples.",
+      "watch_item": "Retrospective transcriptomic results do not establish prospective diagnostic utility, circulating STC1 detectability or MEK-inhibitor efficacy; the 735-sample compendium also included discovery cohorts.",
       "hashtags": [
         "#PCPG",
         "#Hypoxia",
@@ -48,7 +48,7 @@
       "paper_title": "Hypoxia-OXPHOS four-gene signature and STC1 in pheochromocytoma and paraganglioma",
       "paper_date": "2026-12-03",
       "paper_category": "Target Biology",
-      "generated_at": "2026-12-08T19:14:19",
+      "generated_at": "2026-12-09T21:56:14",
       "generator": "openai"
     }
   },
@@ -77,23 +77,23 @@
         "url": "https://www.medrxiv.org/content/10.64898/2026.12.01.26369430v1.full.pdf"
       }
     ],
-    "score": 54,
+    "score": 49,
     "infographic": {
-      "key_insight": "WAW-TACE-2 is an open HCC MRI dataset linking expert tumor segmentations with clinical outcomes after chemoembolization, supporting imaging AI rather than drug discovery.",
-      "clinical_relevance": "The resource enables research on imaging-based outcome prediction after transarterial chemoembolization (TACE), but does not establish clinical utility.",
+      "key_insight": "WAW-TACE-2 is an open HCC MRI dataset linking expert tumor segmentations with clinical data and outcomes after chemoembolization, supporting imaging AI research rather than drug discovery.",
+      "clinical_relevance": "The resource enables research into imaging-based outcome prediction after TACE but does not establish a clinically validated prediction tool.",
       "method": [
         "Retrospective, single-center cohort of 204 treatment-naive patients with MRI within 90 days before first TACE.",
         "Two radiologists independently segmented up to three tumors per patient, followed by targeted quality control.",
-        "Linked native and coregistered MRI, automated organ masks, clinical variables, longitudinal records, and registry-verified survival."
+        "Native and coregistered MRI were linked to automated organ masks, clinical variables, longitudinal records, and registry-verified survival."
       ],
-      "evidence_signal": "Across 318 paired tumor segmentations, median postreview Dice agreement was 0.933; longitudinal data included 1,420 imaging and treatment records.",
-      "watch_item": "The retrospective, single-center design may limit generalizability; predictive models developed using this dataset require external validation.",
+      "evidence_signal": "Across 318 paired tumor segmentations, median postreview Dice was 0.933 and median 95th-percentile Hausdorff distance was 1.82 mm; follow-up included 1,420 imaging and treatment records.",
+      "watch_item": "The retrospective, single-center design may limit generalizability; predictive models developed with this dataset will require external validation.",
       "hashtags": [
         "#HepatocellularCarcinoma",
         "#MedicalImagingAI",
-        "#OpenData",
-        "#TumorSegmentation",
-        "#TACE"
+        "#MRI",
+        "#TACE",
+        "#OpenResearchData"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -101,60 +101,7 @@
       "paper_title": "WAW-TACE-2: A Multiparametric MRI Dataset of Hepatocellular Carcinoma with Tumor Segmentations and Outcomes after Chemoembolization",
       "paper_date": "2026-12-03",
       "paper_category": "Precision Oncology",
-      "generated_at": "2026-12-08T19:14:21",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-12-02-medrxiv-clinical_implementation_of_csf_synuclein_seed_amplification_assay_in_a_prospective_multice",
-    "doi": "10.64898/2026.04.21.26351389",
-    "date": "2026-12-02",
-    "title": "Clinical implementation of CSF α-synuclein seed amplification assay in a prospective multicenter memory clinic cohort",
-    "authors": "Jourdan, O.; Thizy, L.; Duchiron, M.; Torrent, J.; Mondesert, E.; Busto, G.; Morchikh, M.; Dornadic, M.; Delaby, C.; Hirtz, C.; Barnier-Figue, G.; Perrein, F.; Jurici, S.; Gabelle, A.; Bennys, K.; Turpinat, C.; Lehmann, S.",
-    "abstract": "BackgroundAlthough -synuclein seed amplification assays (SAA) have demonstrated high diagnostic accuracy in research cohorts, their implementation and clinical performance in routine memory clinic settings remain incompletely characterized. Furthermore, associations between established Alzheimer disease (AD) CSF and blood biomarkers and Syn seeding activity remain poorly characterized. MethodsWe prospectively evaluated 418 patients who underwent routine diagnostic assessments at three memory clinics within the multicenter ALZAN cohort. All participants underwent paired CSF and blood sampling for established AD biomarkers and CSF SAA testing by RT-QuIC. Cognitive function was assessed using the Mini-Mental State Examination (MMSE) when available. The clinical diagnoses were independently confirmed by two senior neurologists. ResultsAmong the 418 patients, 83 (19.9%) were SAA-positive, including 38/39 patients with clinically diagnosed DLB (97.4%) and 31/192 patients with AD (16.1%). For identifying clinically diagnosed DLB versus other established diagnoses, the sensitivity was 97.4% (95% CI, 86.5-99.9%) and the specificity was 87.8% (95% CI, 83.8-91.0%). Among patients with AD, at least one core DLB feature was documented in 5/29 SAA-positive and 4/143 SAA-negative patients (17.2% vs. 2.8%), while no CSF or plasma biomarker remained associated with SAA status after correction for multiple testing. ConclusionsThis prospective multicenter study supports the feasibility of CSF SAA testing in a routine memory clinic diagnostic pathway. SAA showed strong agreement with clinically diagnosed DLB and identified Syn seeding activity in a subset of patients with other clinical diagnoses, including AD. However, its impact on clinical decision-making and patient outcomes remains to be established. What is already known on this topic-Synuclein seed amplification assays (SAA) have demonstrated high diagnostic accuracy for Lewy body disorders, primarily in selected research cohorts. However, their performance and implementation in routine memory clinic settings remain poorly characterized. Moreover, associations between established Alzheimer disease (AD) fluid biomarkers and SAA positivity in patients undergoing routine memory clinic assessment remain incompletely characterized. What this study addsIn a prospective multicenter cohort of 418 patients undergoing routine memory clinic assessment, SAA showed 97.4% sensitivity and 87.8% specificity for identifying clinically diagnosed dementia with Lewy bodies (DLB). SAA positivity was observed in 16.1% of patients with AD, and no established AD CSF or plasma biomarker was significantly associated with SAA status after correction for multiple tests. How this study might affect research, practice or policyThis study supports the implementation of SAA in routine memory clinic workflows as a complementary diagnostic tool. By detecting Syn seeding activity, SAA provides complementary biological information that may help characterize patients with mixed neurodegenerative processes and support future studies evaluating its clinical utility.",
-    "category": "Target Biology",
-    "source": "medRxiv",
-    "published": "2026-12-02",
-    "updated": "2026-12-02",
-    "primary_category": "neurology",
-    "categories": [
-      "neurology"
-    ],
-    "links": [
-      {
-        "title": "medRxiv",
-        "url": "https://www.medrxiv.org/content/10.64898/2026.04.21.26351389v3"
-      },
-      {
-        "title": "PDF",
-        "url": "https://www.medrxiv.org/content/10.64898/2026.04.21.26351389v3.full.pdf"
-      }
-    ],
-    "score": 41,
-    "infographic": {
-      "key_insight": "CSF α-synuclein seed amplification testing showed strong agreement with clinically diagnosed dementia with Lewy bodies (DLB) and detected seeding activity in a subset of patients with Alzheimer disease (AD).",
-      "clinical_relevance": "The findings support testing feasibility in routine memory clinics, but benefits for clinical decisions and patient outcomes remain unestablished.",
-      "method": [
-        "Prospectively evaluated 418 patients across three memory clinics.",
-        "Performed CSF seed amplification testing by RT-QuIC alongside paired CSF and blood AD biomarker assessments.",
-        "Compared results with clinical diagnoses independently confirmed by two senior neurologists."
-      ],
-      "evidence_signal": "Overall, 83/418 patients were positive, including 38/39 with DLB and 31/192 with AD; sensitivity for clinically diagnosed DLB was 97.4% and specificity was 87.8% versus other established diagnoses.",
-      "watch_item": "Accuracy was assessed against clinical diagnoses rather than neuropathological confirmation; this study concerns neurodegenerative diagnostics, not AI cancer drug discovery.",
-      "hashtags": [
-        "#AlphaSynuclein",
-        "#SeedAmplification",
-        "#LewyBodyDementia",
-        "#AlzheimersResearch",
-        "#MemoryClinics"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-02-medrxiv-clinical_implementation_of_csf_synuclein_seed_amplification_assay_in_a_prospective_multice",
-      "paper_title": "Clinical implementation of CSF α-synuclein seed amplification assay in a prospective multicenter memory clinic cohort",
-      "paper_date": "2026-12-02",
-      "paper_category": "Target Biology",
-      "generated_at": "2026-12-08T19:14:23",
+      "generated_at": "2026-12-09T21:56:16",
       "generator": "openai"
     }
   }

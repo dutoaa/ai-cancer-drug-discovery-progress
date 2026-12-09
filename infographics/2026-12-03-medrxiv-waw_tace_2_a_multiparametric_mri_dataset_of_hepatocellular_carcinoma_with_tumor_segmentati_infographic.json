@@ -1,19 +1,19 @@
 {
-  "key_insight": "WAW-TACE-2 is an open HCC MRI dataset linking expert tumor segmentations with clinical outcomes after chemoembolization, supporting imaging AI rather than drug discovery.",
-  "clinical_relevance": "The resource enables research on imaging-based outcome prediction after transarterial chemoembolization (TACE), but does not establish clinical utility.",
+  "key_insight": "WAW-TACE-2 is an open HCC MRI dataset linking expert tumor segmentations with clinical data and outcomes after chemoembolization, supporting imaging AI research rather than drug discovery.",
+  "clinical_relevance": "The resource enables research into imaging-based outcome prediction after TACE but does not establish a clinically validated prediction tool.",
   "method": [
     "Retrospective, single-center cohort of 204 treatment-naive patients with MRI within 90 days before first TACE.",
     "Two radiologists independently segmented up to three tumors per patient, followed by targeted quality control.",
-    "Linked native and coregistered MRI, automated organ masks, clinical variables, longitudinal records, and registry-verified survival."
+    "Native and coregistered MRI were linked to automated organ masks, clinical variables, longitudinal records, and registry-verified survival."
   ],
-  "evidence_signal": "Across 318 paired tumor segmentations, median postreview Dice agreement was 0.933; longitudinal data included 1,420 imaging and treatment records.",
-  "watch_item": "The retrospective, single-center design may limit generalizability; predictive models developed using this dataset require external validation.",
+  "evidence_signal": "Across 318 paired tumor segmentations, median postreview Dice was 0.933 and median 95th-percentile Hausdorff distance was 1.82 mm; follow-up included 1,420 imaging and treatment records.",
+  "watch_item": "The retrospective, single-center design may limit generalizability; predictive models developed with this dataset will require external validation.",
   "hashtags": [
     "#HepatocellularCarcinoma",
     "#MedicalImagingAI",
-    "#OpenData",
-    "#TumorSegmentation",
-    "#TACE"
+    "#MRI",
+    "#TACE",
+    "#OpenResearchData"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "WAW-TACE-2: A Multiparametric MRI Dataset of Hepatocellular Carcinoma with Tumor Segmentations and Outcomes after Chemoembolization",
   "paper_date": "2026-12-03",
   "paper_category": "Precision Oncology",
-  "generated_at": "2026-12-08T19:14:21",
+  "generated_at": "2026-12-09T21:56:16",
   "generator": "openai"
 }
