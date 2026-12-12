@@ -1,0 +1,26 @@
+{
+  "key_insight": "Fine-tuned LLMs detected pathology report errors more accurately than a BiomedBERT baseline, with Mistral-3.1-24B achieving the highest macro F1 score of 0.920.",
+  "clinical_relevance": "This work targets pathology documentation quality—not cancer drug discovery—and could support error flagging for human review.",
+  "method": [
+    "Built 1,322 paired error-free and error-containing reports from TCGA-derived and synthetic reports.",
+    "Targeted left/right, interval change, negation and transcription errors.",
+    "Fine-tuned four LLMs and compared them with fine-tuned BiomedBERT using zero-shot prompting."
+  ],
+  "evidence_signal": "On 198 synthetic error-containing reports, two pathology reviewers achieved κ = 0.890 and jointly agreed with intended error labels for 88.9%; evaluated LLM macro F1 scores ranged from 0.867 to 0.920 versus 0.788 for BiomedBERT.",
+  "watch_item": "Performance on constructed reports does not establish reliability in routine clinical workflows; prospective validation is needed.",
+  "hashtags": [
+    "#DigitalPathology",
+    "#LargeLanguageModels",
+    "#ClinicalNLP",
+    "#PathologyQuality",
+    "#PrecisionOncology"
+  ],
+  "model": "gpt-6.1-sol",
+  "service_tier": "ultrafast",
+  "paper_id": "2026-12-07-medrxiv-generative_large_language_models_for_automated_pathology_report_error_detection",
+  "paper_title": "Generative Large Language Models for Automated Pathology Report Error Detection",
+  "paper_date": "2026-12-07",
+  "paper_category": "Precision Oncology",
+  "generated_at": "2026-12-12T00:03:27",
+  "generator": "openai"
+}
