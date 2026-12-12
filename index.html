@@ -39,12 +39,12 @@
         <div class="links"><a href="https://www.medrxiv.org/content/10.64898/2026.10.26.26366551v2" target="_blank" rel="noreferrer">medRxiv</a> <a href="https://www.medrxiv.org/content/10.64898/2026.10.26.26366551v2.full.pdf" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> An MRI-based deep learning model mapped glioma infiltration beyond contrast-enhancing margins, achieving an independent test AUC of 0.939.</p>
-          <p><b>Clinical relevance:</b> The investigational infiltrative tumor burden (iTB) maps could help characterize glioma extent where conventional MRI struggles to distinguish tumor from edema; this is imaging research, not drug discovery.</p>
-          <ul><li>Trained a 3D convolutional neural network on conventional, diffusion, and perfusion MRI patches.</li><li>Used spatially localized glioma biopsy labels and metastasis-associated non-enhancing regions as non-tumor references.</li><li>Optimized data augmentation using greedy local search.</li></ul>
-          <p><b>Evidence signal:</b> The retrospective study included 63 glioma patients, 29 brain metastasis patients, and 134 glioma biopsies; augmentation optimization improved independent test accuracy from 74.5% to 85.5% and AUC from 0.862 to 0.939 (one-sided DeLong p = 0.009).</p>
-          <p><b>Watch item:</b> Retrospective performance and metastasis-derived non-tumor references warrant prospective external validation before clinical use.</p>
-          <div class="tags"><span>#Glioma</span> <span>#MRI</span> <span>#DeepLearning</span> <span>#PrecisionOncology</span> <span>#ImagingBiomarkers</span></div>
+          <p><b>Key insight:</b> An MRI-based deep learning model mapped glioma infiltration beyond contrast-enhancing margins, reaching an independent test AUC of 0.939.</p>
+          <p><b>Clinical relevance:</b> The infiltrative tumor burden (iTB) maps could support research into glioma extent where conventional MRI cannot reliably distinguish tumor from edema; this is imaging biomarker research, not drug discovery.</p>
+          <ul><li>Combined conventional, diffusion, and perfusion MRI in a 3D convolutional neural network.</li><li>Used localized glioma biopsy labels and metastasis-derived non-tumor reference regions.</li><li>Optimized data augmentation and evaluated with patient-level cross-validation and independent testing.</li></ul>
+          <p><b>Evidence signal:</b> Retrospective data included 63 glioma patients, 29 brain metastasis patients, and 134 glioma biopsies; augmentation optimization increased test accuracy from 74.5% to 85.5% and AUC from 0.862 to 0.939 (one-sided DeLong p = 0.009).</p>
+          <p><b>Watch item:</b> Prospective external validation is needed, particularly because metastasis-derived reference regions may not fully represent non-tumor tissue surrounding gliomas.</p>
+          <div class="tags"><span>#Glioma</span> <span>#PrecisionOncology</span> <span>#DeepLearning</span> <span>#MultiparametricMRI</span> <span>#ImagingBiomarkers</span></div>
         </section>
       </article>
     
@@ -58,12 +58,12 @@
         <div class="links"><a href="https://www.medrxiv.org/content/10.64898/2026.12.04.26369682v1" target="_blank" rel="noreferrer">medRxiv</a> <a href="https://www.medrxiv.org/content/10.64898/2026.12.04.26369682v1.full.pdf" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> Fine-tuned LLMs detected pathology report errors more accurately than a BiomedBERT baseline, with Mistral-3.1-24B achieving the highest macro F1 score of 0.920.</p>
-          <p><b>Clinical relevance:</b> This work targets pathology documentation quality—not cancer drug discovery—and could support error flagging for human review.</p>
-          <ul><li>Built 1,322 paired error-free and error-containing reports from TCGA-derived and synthetic reports.</li><li>Targeted left/right, interval change, negation and transcription errors.</li><li>Fine-tuned four LLMs and compared them with fine-tuned BiomedBERT using zero-shot prompting.</li></ul>
-          <p><b>Evidence signal:</b> On 198 synthetic error-containing reports, two pathology reviewers achieved κ = 0.890 and jointly agreed with intended error labels for 88.9%; evaluated LLM macro F1 scores ranged from 0.867 to 0.920 versus 0.788 for BiomedBERT.</p>
-          <p><b>Watch item:</b> Performance on constructed reports does not establish reliability in routine clinical workflows; prospective validation is needed.</p>
-          <div class="tags"><span>#DigitalPathology</span> <span>#LargeLanguageModels</span> <span>#ClinicalNLP</span> <span>#PathologyQuality</span> <span>#PrecisionOncology</span></div>
+          <p><b>Key insight:</b> Fine-tuned LLMs detected pathology report errors more accurately than a BiomedBERT baseline, with the best model achieving a macro F1 of 0.920.</p>
+          <p><b>Clinical relevance:</b> Automated error flagging could support pathology documentation quality in cancer care, but clinical benefits were not evaluated.</p>
+          <ul><li>Constructed 1,322 pairs of error-free and error-containing reports using TCGA-derived and synthetic reports.</li><li>Targeted left/right, interval change, negation and transcription errors.</li><li>Compared four fine-tuned LLMs with fine-tuned BiomedBERT and evaluated prompting strategies.</li></ul>
+          <p><b>Evidence signal:</b> Mistral-3.1-24B scored 0.920 macro F1 versus BiomedBERT&#x27;s 0.788; two reviewers agreed with intended error labels in 88.9% of 198 synthetic error-containing reports.</p>
+          <p><b>Watch item:</b> Performance on constructed report pairs may not generalize to routine clinical reports; real-world validation is needed before deployment.</p>
+          <div class="tags"><span>#AIinPathology</span> <span>#PathologyReports</span> <span>#LargeLanguageModels</span> <span>#CancerResearch</span> <span>#ClinicalNLP</span></div>
         </section>
       </article>
     </section>

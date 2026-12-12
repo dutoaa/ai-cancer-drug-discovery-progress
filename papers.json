@@ -26,20 +26,20 @@
     ],
     "score": 76,
     "infographic": {
-      "key_insight": "An MRI-based deep learning model mapped glioma infiltration beyond contrast-enhancing margins, achieving an independent test AUC of 0.939.",
-      "clinical_relevance": "The investigational infiltrative tumor burden (iTB) maps could help characterize glioma extent where conventional MRI struggles to distinguish tumor from edema; this is imaging research, not drug discovery.",
+      "key_insight": "An MRI-based deep learning model mapped glioma infiltration beyond contrast-enhancing margins, reaching an independent test AUC of 0.939.",
+      "clinical_relevance": "The infiltrative tumor burden (iTB) maps could support research into glioma extent where conventional MRI cannot reliably distinguish tumor from edema; this is imaging biomarker research, not drug discovery.",
       "method": [
-        "Trained a 3D convolutional neural network on conventional, diffusion, and perfusion MRI patches.",
-        "Used spatially localized glioma biopsy labels and metastasis-associated non-enhancing regions as non-tumor references.",
-        "Optimized data augmentation using greedy local search."
+        "Combined conventional, diffusion, and perfusion MRI in a 3D convolutional neural network.",
+        "Used localized glioma biopsy labels and metastasis-derived non-tumor reference regions.",
+        "Optimized data augmentation and evaluated with patient-level cross-validation and independent testing."
       ],
-      "evidence_signal": "The retrospective study included 63 glioma patients, 29 brain metastasis patients, and 134 glioma biopsies; augmentation optimization improved independent test accuracy from 74.5% to 85.5% and AUC from 0.862 to 0.939 (one-sided DeLong p = 0.009).",
-      "watch_item": "Retrospective performance and metastasis-derived non-tumor references warrant prospective external validation before clinical use.",
+      "evidence_signal": "Retrospective data included 63 glioma patients, 29 brain metastasis patients, and 134 glioma biopsies; augmentation optimization increased test accuracy from 74.5% to 85.5% and AUC from 0.862 to 0.939 (one-sided DeLong p = 0.009).",
+      "watch_item": "Prospective external validation is needed, particularly because metastasis-derived reference regions may not fully represent non-tumor tissue surrounding gliomas.",
       "hashtags": [
         "#Glioma",
-        "#MRI",
-        "#DeepLearning",
         "#PrecisionOncology",
+        "#DeepLearning",
+        "#MultiparametricMRI",
         "#ImagingBiomarkers"
       ],
       "model": "gpt-6.1-sol",
@@ -48,7 +48,7 @@
       "paper_title": "Biopsy-Validated Deep Learning Mapping of Glioma Infiltration Beyond Contrast Enhancement Using Multiparametric MRI",
       "paper_date": "2026-12-07",
       "paper_category": "Precision Oncology",
-      "generated_at": "2026-12-12T00:03:25",
+      "generated_at": "2026-12-12T22:52:18",
       "generator": "openai"
     }
   },
@@ -79,21 +79,21 @@
     ],
     "score": 58,
     "infographic": {
-      "key_insight": "Fine-tuned LLMs detected pathology report errors more accurately than a BiomedBERT baseline, with Mistral-3.1-24B achieving the highest macro F1 score of 0.920.",
-      "clinical_relevance": "This work targets pathology documentation quality—not cancer drug discovery—and could support error flagging for human review.",
+      "key_insight": "Fine-tuned LLMs detected pathology report errors more accurately than a BiomedBERT baseline, with the best model achieving a macro F1 of 0.920.",
+      "clinical_relevance": "Automated error flagging could support pathology documentation quality in cancer care, but clinical benefits were not evaluated.",
       "method": [
-        "Built 1,322 paired error-free and error-containing reports from TCGA-derived and synthetic reports.",
+        "Constructed 1,322 pairs of error-free and error-containing reports using TCGA-derived and synthetic reports.",
         "Targeted left/right, interval change, negation and transcription errors.",
-        "Fine-tuned four LLMs and compared them with fine-tuned BiomedBERT using zero-shot prompting."
+        "Compared four fine-tuned LLMs with fine-tuned BiomedBERT and evaluated prompting strategies."
       ],
-      "evidence_signal": "On 198 synthetic error-containing reports, two pathology reviewers achieved κ = 0.890 and jointly agreed with intended error labels for 88.9%; evaluated LLM macro F1 scores ranged from 0.867 to 0.920 versus 0.788 for BiomedBERT.",
-      "watch_item": "Performance on constructed reports does not establish reliability in routine clinical workflows; prospective validation is needed.",
+      "evidence_signal": "Mistral-3.1-24B scored 0.920 macro F1 versus BiomedBERT's 0.788; two reviewers agreed with intended error labels in 88.9% of 198 synthetic error-containing reports.",
+      "watch_item": "Performance on constructed report pairs may not generalize to routine clinical reports; real-world validation is needed before deployment.",
       "hashtags": [
-        "#DigitalPathology",
+        "#AIinPathology",
+        "#PathologyReports",
         "#LargeLanguageModels",
-        "#ClinicalNLP",
-        "#PathologyQuality",
-        "#PrecisionOncology"
+        "#CancerResearch",
+        "#ClinicalNLP"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -101,7 +101,7 @@
       "paper_title": "Generative Large Language Models for Automated Pathology Report Error Detection",
       "paper_date": "2026-12-07",
       "paper_category": "Precision Oncology",
-      "generated_at": "2026-12-12T00:03:27",
+      "generated_at": "2026-12-12T22:52:21",
       "generator": "openai"
     }
   }
