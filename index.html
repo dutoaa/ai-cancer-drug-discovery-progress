@@ -22,7 +22,7 @@
     <header>
       <div>
         <h1>AI Cancer Drug Discovery Research Papers - Daily Top 20</h1>
-        <p class="sub">Collected 2026-12-12. Ranked from recent arXiv and medRxiv AI cancer drug discovery papers, with OpenAI infographic summaries where credentials are available.</p>
+        <p class="sub">Collected 2026-12-13. Ranked from recent arXiv and medRxiv AI cancer drug discovery papers, with OpenAI infographic summaries where credentials are available.</p>
       </div>
       <nav class="actions">
         <a href="papers.json">Data JSON</a>
@@ -31,7 +31,7 @@
     </header>
     <section class="grid">
       <article class="paper">
-        <div class="meta"><span>Precision Oncology</span><span>medRxiv</span><strong>76</strong></div>
+        <div class="meta"><span>Precision Oncology</span><span>medRxiv</span><strong>71</strong></div>
         <p class="date">2026-12-07</p>
         <h2>Biopsy-Validated Deep Learning Mapping of Glioma Infiltration Beyond Contrast Enhancement Using Multiparametric MRI</h2>
         <p class="authors">Wujek, R. T.; Prah, M. A.; Mueller, W.; Krucoff, M. O.; Schmainda, K. M.</p>
@@ -40,17 +40,93 @@
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
           <p><b>Key insight:</b> An MRI-based deep learning model mapped glioma infiltration beyond contrast-enhancing margins, reaching an independent test AUC of 0.939.</p>
-          <p><b>Clinical relevance:</b> The infiltrative tumor burden (iTB) maps could support research into glioma extent where conventional MRI cannot reliably distinguish tumor from edema; this is imaging biomarker research, not drug discovery.</p>
-          <ul><li>Combined conventional, diffusion, and perfusion MRI in a 3D convolutional neural network.</li><li>Used localized glioma biopsy labels and metastasis-derived non-tumor reference regions.</li><li>Optimized data augmentation and evaluated with patient-level cross-validation and independent testing.</li></ul>
-          <p><b>Evidence signal:</b> Retrospective data included 63 glioma patients, 29 brain metastasis patients, and 134 glioma biopsies; augmentation optimization increased test accuracy from 74.5% to 85.5% and AUC from 0.862 to 0.939 (one-sided DeLong p = 0.009).</p>
-          <p><b>Watch item:</b> Prospective external validation is needed, particularly because metastasis-derived reference regions may not fully represent non-tumor tissue surrounding gliomas.</p>
-          <div class="tags"><span>#Glioma</span> <span>#PrecisionOncology</span> <span>#DeepLearning</span> <span>#MultiparametricMRI</span> <span>#ImagingBiomarkers</span></div>
+          <p><b>Clinical relevance:</b> The investigational infiltrative tumor burden maps could help characterize glioma extent where conventional MRI cannot reliably distinguish tumor from edema.</p>
+          <ul><li>Analyzed preoperative conventional, diffusion, and perfusion MRI from 63 glioma and 29 brain metastasis patients.</li><li>Trained a 3D convolutional neural network using spatially localized glioma biopsy labels and metastasis-derived non-tumor reference regions.</li><li>Optimized data augmentation and evaluated voxel-wise infiltration predictions with patient-level cross-validation and independent testing.</li></ul>
+          <p><b>Evidence signal:</b> The retrospective study included 134 glioma biopsy samples; augmentation optimization improved independent test accuracy from 74.5% to 85.5% and AUC from 0.862 to 0.939 (one-sided DeLong p = 0.009).</p>
+          <p><b>Watch item:</b> Prospective validation is needed, particularly because non-tumor references came from metastasis-associated regions rather than biopsy-confirmed glioma-associated edema.</p>
+          <div class="tags"><span>#Glioma</span> <span>#PrecisionOncology</span> <span>#DeepLearning</span> <span>#MultiparametricMRI</span> <span>#TumorMapping</span></div>
         </section>
       </article>
     
 
       <article class="paper">
-        <div class="meta"><span>Precision Oncology</span><span>medRxiv</span><strong>58</strong></div>
+        <div class="meta"><span>Target Biology</span><span>medRxiv</span><strong>62</strong></div>
+        <p class="date">2026-12-08</p>
+        <h2>Transport-protein interference as the leading candidate mechanism linking paraben exposure to papillary thyroid carcinoma</h2>
+        <p class="authors">Cui, D.; Ma, X.-Y.; Zhang, J.-B.; Kong, Y.; Yu, H.</p>
+        <p class="abstract">Parabens are ubiquitous preservatives with endocrine-disrupting activity, yet their contribution to thyroid carcinogenesis is unexplored. We integrated network toxicology, machine learning, and multi-layer validation to test whether paraben exposure is biologically linked to papillary thyroid carcinoma (PTC). Paraben-interacting genes from the Comparative Toxicogenomics Database (1,693) intersected thyroid-cancer genes more often than chance (481 candidates, 1.3-fold, p = 1.6 x 10-{superscript 1}{superscript 1}), concentrating on nuclear-receptor signaling and cell-cycle control. A 117-algorithm benchmark on TCGA-THCA derived a random-survival-forest 21-gene signature (mean C-index 0.797; bootstrap-corrected 0.83) that stratified outcome in the combined cohort (HR 1.29, p = 2.0 x 10-{superscript 2}; held-out test direction-consistent, p = 0.252), validated positively in GSE33630 (15/20 evaluable genes, FDR &lt; 0.05; anaplastic-versus-normal AUC 0.978), and localized to thyrocytes and stromal cells, where scores tracked tumor differentiation ({rho} = 0.44) beyond the proliferation module alone. At the population level, urinary parabens showed no association with self-reported thyroid problems (NHANES, n = 11,966), but inversely tracked serum total T4 (all four compounds, FDR &lt; 0.01) and total T3 in a chain-length gradient, with essentially unchanged free T4 and TSH (n = 3,215)-- a physiological pattern expected from transport redistribution rather than axis activation--and acute in-vitro exposure repressed rather than activated the signature, so the tumor program is not an acute exposure fingerprint. The strongest experimental anchor for a molecular initiating event is interference with thyroid-hormone transport proteins: butyl- and propylparaben bound transthyretin at AC50 2.26-5.01 {micro}M and butylparaben inhibited thyroxine binding to thyroxine-binding globulin at 41.7 {micro}M, whereas direct THRB binding remains computationally nominated (chain-length-ordered docking, -6.00 to -6.87 kcal/mol; re-docking RMSD 0.687 [A]), with margins of exposure [&amp;ge;]103 at the 95th population percentile. Interference with thyroid-hormone distribution, coupled to tumor dedifferentiation, thus emerges as a plausible, testable mechanism linking paraben exposure to PTC biology.</p>
+        <div class="links"><a href="https://www.medrxiv.org/content/10.64898/2026.12.04.26369661v1" target="_blank" rel="noreferrer">medRxiv</a> <a href="https://www.medrxiv.org/content/10.64898/2026.12.04.26369661v1.full.pdf" target="_blank" rel="noreferrer">PDF</a></div>
+        <section class="info">
+          <h3>OpenAI Infographic Summary</h3>
+          <p><b>Key insight:</b> Thyroid-hormone transport interference emerged as the leading candidate mechanism linking parabens to papillary thyroid carcinoma biology, without establishing causation.</p>
+          <p><b>Clinical relevance:</b> The findings prioritize transport proteins for mechanistic research but do not establish thyroid cancer risk or support changes in clinical care.</p>
+          <ul><li>Integrated paraben–gene interactions with thyroid-cancer networks.</li><li>Benchmarked 117 algorithms to derive a 21-gene tumor signature.</li><li>Combined tumor-expression validation, population analyses, and binding evidence.</li></ul>
+          <p><b>Evidence signal:</b> The signature achieved a mean C-index of 0.797, but held-out outcome stratification was not significant (p = 0.252); NHANES showed lower total thyroid hormones with paraben exposure, not an association with self-reported thyroid problems.</p>
+          <p><b>Watch item:</b> Transport-protein binding supports biological plausibility, but population exposure margins of at least 1,000 and the observational evidence leave relevance to human carcinogenesis unresolved.</p>
+          <div class="tags"><span>#ThyroidCancer</span> <span>#Parabens</span> <span>#NetworkToxicology</span> <span>#MachineLearning</span> <span>#ThyroidHormoneTransport</span></div>
+        </section>
+      </article>
+    
+
+      <article class="paper">
+        <div class="meta"><span>Precision Oncology</span><span>medRxiv</span><strong>62</strong></div>
+        <p class="date">2026-12-08</p>
+        <h2>AI-driven ambispective analysis and constrained optimization of phase 3 oncology trial eligibility using historical protocols and real-world patient data</h2>
+        <p class="authors">Zhao, K.; Lin, C. Y.; Ali, S.; Yin, Z.; Li, Y.; Ge, Y.; Nieva, J.; Chen, Y.; Liu, R.</p>
+        <p class="abstract">Clinical trial eligibility criteria define study populations in oncology, yet their impact on real-world inclusion remains poorly quantified. A previous study showed that up to 71% of NCI-sponsored Phase 3 cancer trials failed to meet accrual goals, often because of restrictive eligibility criteria. Here, we present ASPECT, an AI-driven ambispective framework that integrates retrospective semantic mining of historical protocols, prospective simulation using real-world patient data, and clinically constrained multi-objective optimization (MOO) to support evidence-based eligibility redesign. Applied to 249 Phase 3 oncology trials spanning five cancer types, with reference to 1,937 historical trials and 20,126 real-world patients, ASPECT showed that frequently used criteria were not associated with improved recruitment efficiency and changed little over two decades. On average, 86% of real-world patients were excluded in simulations using the All of Us patient database, driven by a small subset of highly exclusionary rules, with older adults disproportionately affected. In the ATLANTIS Phase 3 case study, which did not meet its primary efficacy endpoint, constrained MOO increased simulated enrollment from 69 to 243 (252.2%), while the model-predicted trial-level serious-adverse-event occurrence probability remained essentially unchanged (0.989 to 0.986). Furthermore, across 10 additional Phase 3 trials that did not meet their primary efficacy endpoints, MOO produced a mean increase in simulated enrollment of 654.3%, while the model-predicted serious-adverse-event occurrence probability decreased in nine trials and increased slightly in one. These findings offer a practical pathway toward more inclusive, evidence-based oncology trial design.</p>
+        <div class="links"><a href="https://www.medrxiv.org/content/10.64898/2026.12.07.26369707v1" target="_blank" rel="noreferrer">medRxiv</a> <a href="https://www.medrxiv.org/content/10.64898/2026.12.07.26369707v1.full.pdf" target="_blank" rel="noreferrer">PDF</a></div>
+        <section class="info">
+          <h3>OpenAI Infographic Summary</h3>
+          <p><b>Key insight:</b> ASPECT uses AI and constrained optimization to redesign oncology trial eligibility, increasing simulated inclusion without materially increasing model-predicted serious-adverse-event occurrence in the evaluated case studies.</p>
+          <p><b>Clinical relevance:</b> Less restrictive, evidence-based eligibility criteria could broaden trial access, particularly for older adults, but require prospective validation.</p>
+          <ul><li>Mine historical trial protocols for eligibility patterns.</li><li>Simulate eligibility using real-world patient data.</li><li>Optimize inclusion under clinical constraints and modeled safety objectives.</li></ul>
+          <p><b>Evidence signal:</b> The analysis covered 249 Phase 3 trials, 1,937 historical trials and 20,126 real-world patients; in ATLANTIS, simulated enrollment rose from 69 to 243 while predicted trial-level serious-adverse-event occurrence probability changed from 0.989 to 0.986.</p>
+          <p><b>Watch item:</b> Simulated eligibility gains and modeled safety do not establish actual recruitment, patient-level safety or treatment efficacy.</p>
+          <div class="tags"><span>#PrecisionOncology</span> <span>#ArtificialIntelligence</span> <span>#ClinicalTrialDesign</span> <span>#RealWorldData</span> <span>#TrialEligibility</span></div>
+        </section>
+      </article>
+    
+
+      <article class="paper">
+        <div class="meta"><span>Precision Oncology</span><span>medRxiv</span><strong>60</strong></div>
+        <p class="date">2026-12-08</p>
+        <h2>VERITUM: An agentic workflow for complete, reproducible, and citation-verified evidence reports on tumor variants</h2>
+        <p class="authors">Nayak, A.; Georgakopoulos-Soares, I.</p>
+        <p class="abstract">Large language models (LLMs) are increasingly used to write evidence reports for somatic mutations in cancer, but such reports can miss curated evidence, misstate what they cite, and change from run to run. We present VERITUM (Verified Evidence Reports for Interpreting TUMor Variants), an agentic workflow in which deterministic code queries pinned public sources in a fixed order and records each finding as a typed evidence line citing a logged tool call or a verified quote. An LLM then writes a summary that cites those evidence records, deterministic code performs rule-based validation, and finally a second LLM call verifies every sentence before release. On a held-out test set of 310 TCGA and PCAWG variants, each run three times, VERITUMs evidence covered 99.2% of code-retrievable reference records and was identical in every run. In VERITUM, 97.9% of summary sentences were supported by their cited evidence, compared with 88.2% for a single tool-using agent and 75.8% for a multi-agent team comprising five specialists and a writer. Both baselines had access to the same tools but independently selected tool calls and generated their own evidence records. VERITUM caught every same-cancer resistance item. Its reports also included AlphaGenome scores for noncoding variants, which neither agent produced although both had the tool. Component swaps traced the teams lower support to the evidence its agents wrote. VERITUM cost $0.019 per variant, compared with $0.024 for the single agent and $0.094 for the multi-agent team.</p>
+        <div class="links"><a href="https://www.medrxiv.org/content/10.64898/2026.12.06.26369774v1" target="_blank" rel="noreferrer">medRxiv</a> <a href="https://www.medrxiv.org/content/10.64898/2026.12.06.26369774v1.full.pdf" target="_blank" rel="noreferrer">PDF</a></div>
+        <section class="info">
+          <h3>OpenAI Infographic Summary</h3>
+          <p><b>Key insight:</b> VERITUM combined deterministic evidence retrieval with LLM writing and verification to produce more citation-supported tumor-variant reports at lower cost than two agent-based comparators.</p>
+          <p><b>Clinical relevance:</b> More complete, traceable variant reports could support precision-oncology evidence review, but the study did not establish improved treatment decisions or patient outcomes.</p>
+          <ul><li>Query pinned public sources in a fixed order and log findings as typed, traceable evidence records.</li><li>Use an LLM to draft summaries citing those records.</li><li>Apply rule-based validation and a second LLM call to verify every sentence before release.</li></ul>
+          <p><b>Evidence signal:</b> Across 310 held-out TCGA/PCAWG variants run three times, VERITUM achieved 99.2% coverage of code-retrievable reference records, identical evidence across runs, and 97.9% sentence support versus 88.2% and 75.8% for the comparators.</p>
+          <p><b>Watch item:</b> Results reflect a bounded benchmark and pinned sources; performance with evolving evidence and real-world clinical workflows remains unestablished.</p>
+          <div class="tags"><span>#PrecisionOncology</span> <span>#TumorVariants</span> <span>#AgenticAI</span> <span>#EvidenceVerification</span> <span>#ReproducibleResearch</span></div>
+        </section>
+      </article>
+    
+
+      <article class="paper">
+        <div class="meta"><span>Target Biology</span><span>medRxiv</span><strong>60</strong></div>
+        <p class="date">2026-12-08</p>
+        <h2>Longitudinal AI-ECG for Monitoring Response to Intensive Blood Pressure Control: a Secondary Analysis of Two Randomized Clinical Trials</h2>
+        <p class="authors">Elchouemi, M.; Batinica, B.; Rao, G.; Dhingra, L. S.; Velazquez, E. J.; Khera, R.; Oikonomou, E. K.</p>
+        <p class="abstract">ImportanceArtificial intelligence-enabled electrocardiography (AI-ECG) can detect structural heart disease (SHD), but whether AI-ECG phenotypes respond to treatment and whether longitudinal changes carry prognostic information remain uncertain. ObjectiveTo evaluate an AI-ECG SHD score as a prognostic, treatment-responsive, and treatment-predictive biomarker in trials of intensive-vs-standard systolic blood pressure (SBP) control. Design, Setting, and ParticipantsPost hoc secondary analysis of 2 randomized clinical trials: SPRINT and ACCORD-BP. Participants with an available baseline 12-lead ECG were included (9,320 from SPRINT and 4,676 from ACCORD-BP). Follow-up was censored at 5 years. Analyses were conducted in September-October 2026. InterventionsIntensive (SBP target &lt;120 mm Hg) vs standard (SBP target &lt;140 mm Hg) SBP control. Main Outcomes and MeasuresAn AI-ECG SHD score was derived from a pretrained ECG foundation model using cosine similarity to external reference ECG embeddings from patients with-vs-without moderate or greater SHD. The primary outcome was major adverse cardiovascular events (MACE), comprising myocardial infarction, stroke, heart failure, or cardiovascular death. Analyses evaluated baseline prognostic associations, heterogeneity of treatment benefit, longitudinal score response to randomized treatment, and associations between early score changes and subsequent MACE. ResultsAmong 13,996 participants (mean age, 66.2 years; 5,540 women [39.6%]), each SD higher baseline AI-ECG SHD score was associated with MACE in SPRINT (hazard ratio [HR], 1.41; 95% CI, 1.30-1.52) and ACCORD-BP (HR, 1.44; 95% CI, 1.34-1.56). The relative benefit of intensive SBP control did not differ significantly by baseline score (P-for-interaction = 0.60 and 0.38, respectively). At 4 years, the SHD score was 0.14 SD lower with intensive vs standard treatment in both trials (P&lt;0.001). Among participants event-free at the year-2 ECG, a score increase greater than 0.5 SD was associated with subsequent MACE compared with a stable score (SPRINT: HR, 2.29; 95% CI, 1.64-3.20; ACCORD-BP: HR, 1.43; 95% CI, 1.05-1.94). Conclusions and RelevanceIn 2 randomized trials, an AI-ECG SHD score was associated with cardiovascular risk, responded to intensive SBP control, and longitudinal changes were associated with subsequent cardiovascular events independently of baseline scores. These findings support further investigation of serial AI-ECG as a scalable cardiovascular monitoring biomarker in prevention. Key PointsO_ST_ABSQuestionC_ST_ABSCan a longitudinal artificial intelligence electrocardiography (AI-ECG) structural heart disease (SHD) score identify cardiovascular risk and track response to intensive blood pressure control? FindingsIn this secondary analysis of 13,996 participants from 2 randomized clinical trials, higher baseline AI-ECG SHD scores and early score increases were associated with subsequent cardiovascular events. Intensive blood pressure control attenuated longitudinal score increases in both trials, yet baseline scores did not identify differential treatment benefit. MeaningSerial AI-ECG may provide a scalable approach to monitoring treatment-related cardiovascular changes and identifying individuals at increased cardiovascular risk.</p>
+        <div class="links"><a href="https://www.medrxiv.org/content/10.64898/2026.12.05.26369604v1" target="_blank" rel="noreferrer">medRxiv</a> <a href="https://www.medrxiv.org/content/10.64898/2026.12.05.26369604v1.full.pdf" target="_blank" rel="noreferrer">PDF</a></div>
+        <section class="info">
+          <h3>OpenAI Infographic Summary</h3>
+          <p><b>Key insight:</b> In two blood-pressure trials, an AI-ECG structural heart disease score tracked cardiovascular risk and decreased with intensive treatment; this was not a cancer drug discovery study.</p>
+          <p><b>Clinical relevance:</b> AI-ECG may offer a research biomarker for monitoring cardiovascular response, but baseline scores did not identify greater relative benefit from intensive blood-pressure control.</p>
+          <ul><li>Post hoc analysis of SPRINT and ACCORD-BP, including 13,996 participants with baseline ECGs.</li><li>Derived structural heart disease scores using a pretrained ECG foundation model and external reference ECG embeddings.</li><li>Compared intensive versus standard systolic blood-pressure targets and assessed score changes against cardiovascular events.</li></ul>
+          <p><b>Evidence signal:</b> At four years, intensive treatment lowered scores by 0.14 SD in both trials; increases greater than 0.5 SD by year two were associated with subsequent major cardiovascular events (HR 2.29 in SPRINT; 1.43 in ACCORD-BP).</p>
+          <p><b>Watch item:</b> Post hoc associations do not establish that score-guided treatment improves outcomes; prospective validation is needed before clinical implementation.</p>
+          <div class="tags"><span>#AIECG</span> <span>#CardiovascularResearch</span> <span>#BloodPressure</span> <span>#DigitalBiomarkers</span> <span>#ClinicalTrials</span></div>
+        </section>
+      </article>
+    
+
+      <article class="paper">
+        <div class="meta"><span>Precision Oncology</span><span>medRxiv</span><strong>53</strong></div>
         <p class="date">2026-12-07</p>
         <h2>Generative Large Language Models for Automated Pathology Report Error Detection</h2>
         <p class="authors">Liu, A.; Minkowitz, J.; Carabano, M.; Hu, Y.; Jiang, J.; Wang, Y.</p>
@@ -58,12 +134,50 @@
         <div class="links"><a href="https://www.medrxiv.org/content/10.64898/2026.12.04.26369682v1" target="_blank" rel="noreferrer">medRxiv</a> <a href="https://www.medrxiv.org/content/10.64898/2026.12.04.26369682v1.full.pdf" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> Fine-tuned LLMs detected pathology report errors more accurately than a BiomedBERT baseline, with the best model achieving a macro F1 of 0.920.</p>
-          <p><b>Clinical relevance:</b> Automated error flagging could support pathology documentation quality in cancer care, but clinical benefits were not evaluated.</p>
-          <ul><li>Constructed 1,322 pairs of error-free and error-containing reports using TCGA-derived and synthetic reports.</li><li>Targeted left/right, interval change, negation and transcription errors.</li><li>Compared four fine-tuned LLMs with fine-tuned BiomedBERT and evaluated prompting strategies.</li></ul>
-          <p><b>Evidence signal:</b> Mistral-3.1-24B scored 0.920 macro F1 versus BiomedBERT&#x27;s 0.788; two reviewers agreed with intended error labels in 88.9% of 198 synthetic error-containing reports.</p>
-          <p><b>Watch item:</b> Performance on constructed report pairs may not generalize to routine clinical reports; real-world validation is needed before deployment.</p>
-          <div class="tags"><span>#AIinPathology</span> <span>#PathologyReports</span> <span>#LargeLanguageModels</span> <span>#CancerResearch</span> <span>#ClinicalNLP</span></div>
+          <p><b>Key insight:</b> Fine-tuned LLMs detected pathology report errors more accurately than the BiomedBERT baseline, with Mistral-3.1-24B achieving the highest macro F1 score of 0.920.</p>
+          <p><b>Clinical relevance:</b> This research targets pathology documentation quality—not cancer drug discovery—and could support report review pending clinical validation.</p>
+          <ul><li>Built 1,322 paired error-free and error-containing reports using TCGA-derived and synthetic reports.</li><li>Targeted left/right, interval change, negation and transcription errors.</li><li>Compared four fine-tuned LLMs with fine-tuned BiomedBERT and evaluated prompting strategies.</li></ul>
+          <p><b>Evidence signal:</b> Two pathology reviewers assessed 198 synthetic error-containing reports, achieving strong agreement (κ = 0.890) and jointly confirming intended error labels in 88.9%.</p>
+          <p><b>Watch item:</b> Performance on constructed report pairs may not generalize to routine clinical workflows; prospective validation is needed.</p>
+          <div class="tags"><span>#AIinPathology</span> <span>#PathologyInformatics</span> <span>#LargeLanguageModels</span> <span>#ReportQuality</span> <span>#PrecisionOncology</span></div>
+        </section>
+      </article>
+    
+
+      <article class="paper">
+        <div class="meta"><span>Precision Oncology</span><span>medRxiv</span><strong>52</strong></div>
+        <p class="date">2026-12-08</p>
+        <h2>Insomnia, Synucleinopathy Risk, and Orexin Antagonist Treatment</h2>
+        <p class="authors">Sadeghian, S.; Cheung, K.; Vetter, K.; Ladner, K.; Cai, D.; Lucey, B. P.; Zhang, B.; Howell, M.</p>
+        <p class="abstract">Importance: Synucleinopathies, including Parkinson disease (PD), dementia with Lewy bodies (DLB), and rapid eye movement (REM) sleep behavior disorder (RBD), are characterized by alpha-synuclein aggregation. Sleep fragmentation and glymphatic dysfunction may accelerate this pathology. Dual orexin receptor antagonists (DORAs), including suvorexant, improve sleep consolidation; however, their potential to delay synucleinopathies remains unknown. Objective: To determine whether DORA exposure is associated with a lower incidence and a delayed onset of a synucleinopathy diagnosis. Design: Retrospective cohort study using a claims-based emulated clinical trial design and 1:1 propensity-score matching to compare DORA-exposed individuals with insomnia to matched active comparators receiving hypnotics. Setting: Nationwide US insurance claims data from the IBM MarketScan Commercial and Medicare Supplemental databases, spanning 2013 to 2021. Participants: Adults aged 45 to 120 years with continuous health plan enrollment and a confirmed diagnosis of insomnia. Using prescription claims, 11,087 suvorexant-exposed individuals were matched 1:1 to active comparators using propensity scores. Exposures: Incident use of suvorexant (5-20 mg) compared with non-DORA traditional hypnotics (Z-drugs and benzodiazepines). Main Outcomes and Measures: The primary outcome was the incidence of the synucleinopathy composite (PD, DLB, or RBD). Secondary outcomes included time to first recorded diagnosis and exposure-response associations by prescription frequency. Negative binomial and Cox regression models were used to estimate adjusted rate ratios (RRs) and hazard ratios (HRs). Results: A total of 22,174 patients were included (mean age 58.6 years; 14,206 females [64.1%]). Synucleinopathy incidence was lower with suvorexant use than in the non-DORA group (0.96% vs 1.76%; HR, 0.53; 95% CI, 0.42-0.67; P &lt; .001). This association was strongest in the 66-120-year age group (incidence 3.04% vs 6.02%; rate ratio 0.50). Prescription refills predicted delayed disease onset more accurately than cumulative medication dose. Conclusions and Relevance: Suvorexant use was associated with a lower risk of the composite synucleinopathy outcome among adults with insomnia, driven predominantly by lower PD incidence. These findings suggest that orexin antagonism may influence neurodegenerative disease risk, perhaps by improving sleep consolidation and glymphatic clearance. Prospective trials in high-risk individuals are needed to assess causality. Key PointsQuestion: Does treatment of insomnia with a dual orexin receptor antagonist (DORA) reduce the risk of developing synucleinopathies in adults with insomnia? Findings: In this retrospective cohort study of individuals with continuous health plan enrollment (22,174 propensity-score-matched participants aged 45 to 120 years), the cumulative incidence of composite synucleinopathies was lower in the DORA-exposed group (0.96%) than in the non-exposed matched comparator group (1.76%). Meaning: DORA use was associated with a reduced risk of synuclein-related disease, and interference with orexin signaling could be a disease-modifying target warranting validation in prospective randomized virtual clinical trials.</p>
+        <div class="links"><a href="https://www.medrxiv.org/content/10.64898/2026.12.07.26369854v1" target="_blank" rel="noreferrer">medRxiv</a> <a href="https://www.medrxiv.org/content/10.64898/2026.12.07.26369854v1.full.pdf" target="_blank" rel="noreferrer">PDF</a></div>
+        <section class="info">
+          <h3>OpenAI Infographic Summary</h3>
+          <p><b>Key insight:</b> In adults with insomnia, suvorexant use was associated with fewer recorded synucleinopathy diagnoses than use of non-DORA hypnotics.</p>
+          <p><b>Clinical relevance:</b> These findings support further research into suvorexant and neurodegenerative disease risk, not a recommendation for prevention; this study does not address cancer or AI drug discovery.</p>
+          <ul><li>Retrospective claims-based emulated trial using US MarketScan data from 2013–2021.</li><li>Propensity-score matched 11,087 suvorexant users to 11,087 users of Z-drugs or benzodiazepines.</li><li>Assessed recorded Parkinson disease, dementia with Lewy bodies, or REM sleep behavior disorder diagnoses.</li></ul>
+          <p><b>Evidence signal:</b> Among 22,174 adults, recorded synucleinopathy incidence was 0.96% with suvorexant versus 1.76% with comparators (HR 0.53; 95% CI 0.42–0.67).</p>
+          <p><b>Watch item:</b> Observational claims data remain vulnerable to residual confounding and diagnostic misclassification, so the association does not establish prevention or delayed disease onset.</p>
+          <div class="tags"><span>#InsomniaResearch</span> <span>#Suvorexant</span> <span>#OrexinAntagonists</span> <span>#Synucleinopathy</span> <span>#ObservationalResearch</span></div>
+        </section>
+      </article>
+    
+
+      <article class="paper">
+        <div class="meta"><span>Virtual Screening</span><span>medRxiv</span><strong>46</strong></div>
+        <p class="date">2026-12-08</p>
+        <h2>A High-Affinity Peptide Nucleic Acid Aptamer Enables Cross-Platform Detection of TDP-43 from Cells to Biofluids</h2>
+        <p class="authors">Spence, H. M.; Baklou, M.; Waldron, F. M.; Taso, O. S.; Shorthouse, A.; Langerova, T.; Dubinski, A.; Roberts, K.; Macleod, A. D.; Zacco, E.; Tartaglia, G. G.; Llamas, F.; Vallejo, M.; Vande Velde, C.; Dall&#x27;Angelo, S.; Gregory, J. M.</p>
+        <p class="abstract">TDP-43 aggregation is a defining pathological feature of amyotrophic lateral sclerosis (ALS) and related neurodegenerative diseases, yet its reliable detection across experimental systems remains challenging. Antibody-based approaches are limited by batch variability and epitope masking, often requiring antigen retrieval and reducing cross-platform utility. Here, we report a high-affinity peptide nucleic acid (PNA) aptamer that enables robust detection of TDP-43 across multiple biological contexts. The engineered aptamer (TDP-43PNA-Apt) shows improved binding affinity and stability relative to RNA probes and enables consistent detection using a single reagent across model systems. We detect pathological TDP-43 in human induced pluripotent stem cell-derived motor neurons after sodium arsenite treatment, in transgenic mouse tissue expressing human mutant TDP-43 (M337V), and in human post-mortem ALS brain tissue. Integrating the PNA aptamer into a hybrid antibody-aptamer immunoassay enables detection of TDP-43 species in human biofluids, with robust signals for pathological TDP-43 in cerebrospinal fluid and stool at low nanogram-per-millilitre concentrations, while serum predominantly contains total and not pathological TDP-43. This PNA aptamer provides a scalable platform for cross-system detection of TDP-43 spanning cellular models, animal models, human tissue and biofluids. Graphical Abstract O_FIG O_LINKSMALLFIG WIDTH=200 HEIGHT=121 SRC=&quot;FIGDIR/small/26355857v1_ufig1.gif&quot; ALT=&quot;Figure 1&quot;&gt; View larger version (54K): org.highwire.dtl.DTLVardef@b56559org.highwire.dtl.DTLVardef@110caf0org.highwire.dtl.DTLVardef@17b6178org.highwire.dtl.DTLVardef@13c2ac3_HPS_FORMAT_FIGEXP M_FIG C_FIG</p>
+        <div class="links"><a href="https://www.medrxiv.org/content/10.64898/2026.12.07.26355857v1" target="_blank" rel="noreferrer">medRxiv</a> <a href="https://www.medrxiv.org/content/10.64898/2026.12.07.26355857v1.full.pdf" target="_blank" rel="noreferrer">PDF</a></div>
+        <section class="info">
+          <h3>OpenAI Infographic Summary</h3>
+          <p><b>Key insight:</b> A high-affinity peptide nucleic acid (PNA) aptamer enables cross-platform detection of TDP-43, an ALS-associated protein, rather than AI-driven cancer drug discovery.</p>
+          <p><b>Clinical relevance:</b> The aptamer could support ALS biomarker research across tissues and biofluids, but clinical diagnostic utility is not established.</p>
+          <ul><li>Engineer a PNA aptamer with improved affinity and stability relative to RNA probes.</li><li>Detect TDP-43 in cellular models, transgenic mouse tissue and human post-mortem ALS brain tissue.</li><li>Combine antibody capture with aptamer detection in a hybrid biofluid immunoassay.</li></ul>
+          <p><b>Evidence signal:</b> The abstract reports detection across model systems and human samples, including pathological TDP-43 signals in cerebrospinal fluid and stool at low nanogram-per-millilitre concentrations.</p>
+          <p><b>Watch item:</b> The abstract does not report cohort sizes or diagnostic sensitivity and specificity, limiting assessment of clinical performance.</p>
+          <div class="tags"><span>#TDP43</span> <span>#ALSResearch</span> <span>#PNAAptamer</span> <span>#BiomarkerResearch</span> <span>#BiofluidDetection</span></div>
         </section>
       </article>
     </section>

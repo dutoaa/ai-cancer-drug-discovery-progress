@@ -1,19 +1,19 @@
 {
   "key_insight": "An MRI-based deep learning model mapped glioma infiltration beyond contrast-enhancing margins, reaching an independent test AUC of 0.939.",
-  "clinical_relevance": "The infiltrative tumor burden (iTB) maps could support research into glioma extent where conventional MRI cannot reliably distinguish tumor from edema; this is imaging biomarker research, not drug discovery.",
+  "clinical_relevance": "The investigational infiltrative tumor burden maps could help characterize glioma extent where conventional MRI cannot reliably distinguish tumor from edema.",
   "method": [
-    "Combined conventional, diffusion, and perfusion MRI in a 3D convolutional neural network.",
-    "Used localized glioma biopsy labels and metastasis-derived non-tumor reference regions.",
-    "Optimized data augmentation and evaluated with patient-level cross-validation and independent testing."
+    "Analyzed preoperative conventional, diffusion, and perfusion MRI from 63 glioma and 29 brain metastasis patients.",
+    "Trained a 3D convolutional neural network using spatially localized glioma biopsy labels and metastasis-derived non-tumor reference regions.",
+    "Optimized data augmentation and evaluated voxel-wise infiltration predictions with patient-level cross-validation and independent testing."
   ],
-  "evidence_signal": "Retrospective data included 63 glioma patients, 29 brain metastasis patients, and 134 glioma biopsies; augmentation optimization increased test accuracy from 74.5% to 85.5% and AUC from 0.862 to 0.939 (one-sided DeLong p = 0.009).",
-  "watch_item": "Prospective external validation is needed, particularly because metastasis-derived reference regions may not fully represent non-tumor tissue surrounding gliomas.",
+  "evidence_signal": "The retrospective study included 134 glioma biopsy samples; augmentation optimization improved independent test accuracy from 74.5% to 85.5% and AUC from 0.862 to 0.939 (one-sided DeLong p = 0.009).",
+  "watch_item": "Prospective validation is needed, particularly because non-tumor references came from metastasis-associated regions rather than biopsy-confirmed glioma-associated edema.",
   "hashtags": [
     "#Glioma",
     "#PrecisionOncology",
     "#DeepLearning",
     "#MultiparametricMRI",
-    "#ImagingBiomarkers"
+    "#TumorMapping"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "Biopsy-Validated Deep Learning Mapping of Glioma Infiltration Beyond Contrast Enhancement Using Multiparametric MRI",
   "paper_date": "2026-12-07",
   "paper_category": "Precision Oncology",
-  "generated_at": "2026-12-12T22:52:18",
+  "generated_at": "2026-12-13T22:27:40",
   "generator": "openai"
 }

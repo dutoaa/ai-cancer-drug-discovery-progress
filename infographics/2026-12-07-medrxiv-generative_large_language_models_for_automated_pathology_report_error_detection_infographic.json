@@ -1,19 +1,19 @@
 {
-  "key_insight": "Fine-tuned LLMs detected pathology report errors more accurately than a BiomedBERT baseline, with the best model achieving a macro F1 of 0.920.",
-  "clinical_relevance": "Automated error flagging could support pathology documentation quality in cancer care, but clinical benefits were not evaluated.",
+  "key_insight": "Fine-tuned LLMs detected pathology report errors more accurately than the BiomedBERT baseline, with Mistral-3.1-24B achieving the highest macro F1 score of 0.920.",
+  "clinical_relevance": "This research targets pathology documentation quality—not cancer drug discovery—and could support report review pending clinical validation.",
   "method": [
-    "Constructed 1,322 pairs of error-free and error-containing reports using TCGA-derived and synthetic reports.",
+    "Built 1,322 paired error-free and error-containing reports using TCGA-derived and synthetic reports.",
     "Targeted left/right, interval change, negation and transcription errors.",
     "Compared four fine-tuned LLMs with fine-tuned BiomedBERT and evaluated prompting strategies."
   ],
-  "evidence_signal": "Mistral-3.1-24B scored 0.920 macro F1 versus BiomedBERT's 0.788; two reviewers agreed with intended error labels in 88.9% of 198 synthetic error-containing reports.",
-  "watch_item": "Performance on constructed report pairs may not generalize to routine clinical reports; real-world validation is needed before deployment.",
+  "evidence_signal": "Two pathology reviewers assessed 198 synthetic error-containing reports, achieving strong agreement (κ = 0.890) and jointly confirming intended error labels in 88.9%.",
+  "watch_item": "Performance on constructed report pairs may not generalize to routine clinical workflows; prospective validation is needed.",
   "hashtags": [
     "#AIinPathology",
-    "#PathologyReports",
+    "#PathologyInformatics",
     "#LargeLanguageModels",
-    "#CancerResearch",
-    "#ClinicalNLP"
+    "#ReportQuality",
+    "#PrecisionOncology"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "Generative Large Language Models for Automated Pathology Report Error Detection",
   "paper_date": "2026-12-07",
   "paper_category": "Precision Oncology",
-  "generated_at": "2026-12-12T22:52:21",
+  "generated_at": "2026-12-13T22:27:51",
   "generator": "openai"
 }
