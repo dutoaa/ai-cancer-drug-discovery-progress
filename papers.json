@@ -24,17 +24,16 @@
         "url": "https://www.medrxiv.org/content/10.64898/2026.11.12.26367994v2.full.pdf"
       }
     ],
-    "score": 102,
+    "score": 97,
     "infographic": {
-      "key_insight": "FlahyRecovery uses AI and gene expression to classify tumor immune environments as Hot, Cold, or Intermediate for precision oncology research.",
-      "clinical_relevance": "Immune subtyping may support immunotherapy-response assessment and treatment research, but the abstract does not establish improved outcomes from biomarker-guided care.",
+      "key_insight": "FlahyRecovery uses AI and gene expression to classify tumors into three immune subtypes, supporting precision oncology research rather than directly discovering drugs.",
+      "clinical_relevance": "Immune subtyping may help inform immunotherapy research, as elevated immunity correlated with longer survival and treatment response, while suppressed immunity correlated with resistance.",
       "method": [
-        "Annotated 7,424 tumor specimens across 14 cancers into three immune subtypes.",
-        "Trained a supervised classifier using expression of 1,275 immune-related genes.",
-        "Evaluated subtype classification in a 1,337-specimen multi-tumor validation cohort."
+        "Annotated 7,424 tumor specimens across 14 cancers as elevated, suppressed, or moderate immunity.",
+        "Trained a supervised classifier using expression of 1,275 immune-related genes."
       ],
-      "evidence_signal": "Validation yielded 79% sensitivity, 89% specificity, and 0.93 one-vs-rest AUC; Hot tumors were associated with longer survival and immunotherapy response.",
-      "watch_item": "Subtype classification performance does not establish treatment-response prediction accuracy; prospective clinical utility requires validation.",
+      "evidence_signal": "In a multi-tumor validation cohort of 1,337 specimens, the model achieved 79% sensitivity, 89% specificity, and a one-vs-rest AUC of 0.93.",
+      "watch_item": "Subtype-classification accuracy and reported correlations do not establish improved treatment outcomes; prospective clinical utility remains to be demonstrated.",
       "hashtags": [
         "#PrecisionOncology",
         "#ArtificialIntelligence",
@@ -48,7 +47,60 @@
       "paper_title": "FlahyRecovery is an AI & gene expression based immune profiling biomarker for decision support in precision oncology",
       "paper_date": "2026-12-14",
       "paper_category": "Precision Oncology",
-      "generated_at": "2026-12-17T13:56:41",
+      "generated_at": "2026-12-18T13:32:28",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-15-medrxiv-ai_based_analysis_of_perioperative_voice_changes_and_detection_of_postoperative_vocal_fold",
+    "doi": "10.64898/2026.12.13.26370340",
+    "date": "2026-12-15",
+    "title": "AI-based analysis of perioperative voice changes and detection of postoperative vocal fold dysfunction following thyroid and parathyroid surgery: protocol for the RecurrSens prospective longitudinal observational study",
+    "authors": "Kiessler, M.; Fuchtmann, J.; Scala, L.; Lakhal, F. Y.; Berlet, M.; Mikl, A.; Wegener, L.; Wilhelm, D.; Friess, H.; Chiapponi, C.",
+    "abstract": "Introduction Postoperative vocal fold paralysis is a clinically relevant complication of thyroid and parathyroid surgery. Artificial intelligence (AI)-based voice analysis represents a promising approach for noninvasive detection. However, nonspecific surgery-related voice alterations pose a particular challenge in the perioperative setting, limiting the applicability of models developed using conventional voice disorder datasets. The RecurrSens study aims to establish a clinically characterized perioperative voice dataset to facilitate the development of AI-based diagnostic and prognostic tools tailored to this setting. Methods and analysis RecurrSens is a prospective longitudinal observational study with a planned multicenter expansion. Patients undergoing elective thyroid or parathyroid surgery complete standardized voice recording tasks using a dedicated web application before surgery and on postoperative days 1, 2, and 7. Voice recordings are linked to laryngoscopic findings, patient-reported outcomes, and detailed demographic, clinical, and perioperative data. Participants with postoperative vocal fold paralysis undergo additional weekly voice recordings for 3 months. The study aims to recruit a minimum of 100 participants with postoperative vocal fold paralysis, corresponding to an estimated total sample size of approximately 2,000-3,400 participants. The collected data will support the development and internal evaluation of AI-based models for the detection of postoperative vocal fold paralysis and the prediction of functional recovery. Ethics and dissemination The study was approved by the Ethics Committee of the Technical University of Munich (2026-194-S-KH). Study findings will be disseminated through national and international scientific conferences and peer-reviewed publications. Controlled scientific reuse of the dataset will be facilitated subject to participant consent and applicable data protection regulations. Trial registration German Clinical Trials Register (DRKS00042144).",
+    "category": "Precision Oncology",
+    "source": "medRxiv",
+    "published": "2026-12-15",
+    "updated": "2026-12-15",
+    "primary_category": "surgery",
+    "categories": [
+      "surgery"
+    ],
+    "links": [
+      {
+        "title": "medRxiv",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.12.13.26370340v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.12.13.26370340v1.full.pdf"
+      }
+    ],
+    "score": 56,
+    "infographic": {
+      "key_insight": "RecurrSens is a study protocol to build a perioperative voice dataset for AI detection of vocal fold paralysis and prediction of recovery after thyroid or parathyroid surgery—not cancer drug discovery.",
+      "clinical_relevance": "AI-based voice analysis could support noninvasive detection of postoperative vocal fold dysfunction, but clinical performance is not yet established.",
+      "method": [
+        "Collect standardized web-based voice recordings before surgery and on postoperative days 1, 2, and 7.",
+        "Link recordings to laryngoscopy, patient-reported outcomes, and clinical and perioperative data.",
+        "Obtain additional weekly recordings for 3 months from participants with postoperative vocal fold paralysis."
+      ],
+      "evidence_signal": "The protocol targets at least 100 participants with postoperative vocal fold paralysis within approximately 2,000–3,400 total participants, supporting model development and internal evaluation; no performance results are reported.",
+      "watch_item": "Nonspecific surgery-related voice changes may confound AI detection, and external validation will be needed before clinical use.",
+      "hashtags": [
+        "#MedicalAI",
+        "#VoiceAnalysis",
+        "#ThyroidSurgery",
+        "#VocalFoldParalysis",
+        "#StudyProtocol"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-15-medrxiv-ai_based_analysis_of_perioperative_voice_changes_and_detection_of_postoperative_vocal_fold",
+      "paper_title": "AI-based analysis of perioperative voice changes and detection of postoperative vocal fold dysfunction following thyroid and parathyroid surgery: protocol for the RecurrSens prospective longitudinal observational study",
+      "paper_date": "2026-12-15",
+      "paper_category": "Precision Oncology",
+      "generated_at": "2026-12-18T13:32:29",
       "generator": "openai"
     }
   },
@@ -77,23 +129,23 @@
         "url": "https://www.medrxiv.org/content/10.64898/2026.12.10.26370199v1.full.pdf"
       }
     ],
-    "score": 59,
+    "score": 54,
     "infographic": {
-      "key_insight": "Annual colorectal cancer deaths in Brazil doubled from 2010 to 2025, while machine learning identified four exploratory sociodemographic profiles.",
-      "clinical_relevance": "These population-level findings may inform public health planning, but do not establish treatment guidance or drug discovery targets.",
+      "key_insight": "Colorectal cancer deaths in Brazil doubled from 2010 to 2025, with annual deaths projected to reach 30,813 in 2030.",
+      "clinical_relevance": "These population-level findings may inform cancer-service planning, but the exploratory profiles do not guide individual treatment or drug discovery.",
       "method": [
-        "Clustered national mortality records using k-prototypes and six demographic and anatomical variables.",
-        "Evaluated cluster stability, separation, and changes in profile composition over time.",
-        "Used ARIMA forecasting to project annual deaths through 2030."
+        "Applied k-prototypes clustering to sociodemographic and tumour-site data from recorded colorectal cancer deaths.",
+        "Evaluated cluster stability, separation and temporal changes.",
+        "Projected annual deaths to 2030 using an automatically selected ARIMA model."
       ],
-      "evidence_signal": "Among 299,101 deaths, clusters showed low stability (mean adjusted Rand index 0.31); the model projected 30,813 deaths in 2030 (95% prediction interval 27,897–33,728).",
-      "watch_item": "Weak cluster stability and separation mean these profiles should remain exploratory rather than be treated as validated patient subtypes.",
+      "evidence_signal": "Among 299,101 deaths, four profiles emerged with low stability (mean adjusted Rand index 0.31); the 2030 forecast had a 95% prediction interval of 27,897–33,728 deaths.",
+      "watch_item": "The clusters were weakly separated and unstable, so they should remain descriptive, exploratory groupings rather than validated patient phenotypes.",
       "hashtags": [
         "#ColorectalCancer",
         "#CancerEpidemiology",
-        "#MachineLearning",
+        "#UnsupervisedLearning",
         "#Brazil",
-        "#MortalityTrends"
+        "#MortalityForecasting"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -101,7 +153,7 @@
       "paper_title": "Sociodemographic phenotypes of colorectal cancer deaths in Brazil identified by unsupervised machine learning, with projections of mortality to 2030: a nationwide study",
       "paper_date": "2026-12-13",
       "paper_category": "Precision Oncology",
-      "generated_at": "2026-12-17T13:56:44",
+      "generated_at": "2026-12-18T13:32:31",
       "generator": "openai"
     }
   },
@@ -130,21 +182,21 @@
         "url": "https://www.medrxiv.org/content/10.1101/2025.09.03.25335009v2.full.pdf"
       }
     ],
-    "score": 56,
+    "score": 51,
     "infographic": {
-      "key_insight": "Causal machine learning estimated increased mortality across the full radiation-dose range in atomic-bomb survivors, broadly consistent with conventional regression—not a cancer drug discovery study.",
-      "clinical_relevance": "The findings may inform population-level radiation risk research but do not establish individual risk predictions or treatment recommendations.",
+      "key_insight": "Causal machine learning estimated increased mortality across the full radiation-dose range in atomic-bomb survivors, broadly consistent with conventional modeling.",
+      "clinical_relevance": "This radiation epidemiology proof of principle may inform population-level risk research, but it does not evaluate cancer drugs or establish individual treatment guidance.",
       "method": [
         "Applied Causal Forest Double/Debiased Machine Learning to public Life Span Study person-year data.",
         "Compared all-cause and solid cancer mortality estimates with a Poisson generalized linear model.",
-        "Tested sensitivity to potential unmeasured confounding and covariate omission."
+        "Tested sensitivity to potential unmeasured confounding and omitted covariates."
       ],
-      "evidence_signal": "At 1 Gy versus zero dose, the estimated average effect was 0.191 on the log-rate scale (approximate bootstrap range: 0.144–0.238); no statistically significant all-cause mortality increase was detected below 50 mGy.",
-      "watch_item": "Causal interpretation depends on identification assumptions; the low-dose result does not establish absence of risk or validate a particular dose-response model.",
+      "evidence_signal": "The estimated average effect at 1 Gy versus zero was 0.191 on the log-rate scale (approximate bootstrap range: 0.144–0.238); no statistically significant all-cause mortality increase was detected below 50 mGy.",
+      "watch_item": "Causal interpretation depends on identification assumptions, and a nonsignificant result below 50 mGy does not establish safety or validate a dose-response model.",
       "hashtags": [
         "#CausalMachineLearning",
         "#RadiationEpidemiology",
-        "#CancerResearch",
+        "#CancerMortality",
         "#LifeSpanStudy",
         "#RadiationRisk"
       ],
@@ -154,7 +206,7 @@
       "paper_title": "Causal Machine Learning for Radiation Risk Estimation: A Proof-of-Principle Application to Mortality in Japanese Atomic-Bomb Survivors",
       "paper_date": "2026-12-14",
       "paper_category": "Precision Oncology",
-      "generated_at": "2026-12-17T13:56:46",
+      "generated_at": "2026-12-18T13:32:33",
       "generator": "openai"
     }
   },
@@ -183,17 +235,17 @@
         "url": "https://www.medrxiv.org/content/10.64898/2026.06.12.26355512v2.full.pdf"
       }
     ],
-    "score": 46,
+    "score": 41,
     "infographic": {
-      "key_insight": "Modeling favored upfront endoscopic eradication therapy (EET) for high-grade Barrett’s dysplasia and annual AI-assisted endoscopy for low-grade dysplasia.",
-      "clinical_relevance": "The findings suggest dysplasia grade could guide cost-effective esophageal cancer prevention strategies, rather than a uniform surveillance approach.",
+      "key_insight": "This modeling study favored upfront endoscopic eradication therapy for high-grade dysplasia and annual AI-assisted endoscopy for low-grade dysplasia in Barrett’s esophagus.",
+      "clinical_relevance": "The findings suggest that dysplasia grade may help target cost-effective esophageal cancer prevention, but they are modeled estimates rather than clinical recommendations.",
       "method": [
-        "Lifetime Markov models of hypothetical 50-year-old U.S. patients across four Barrett’s esophagus phenotypes.",
-        "Compared surveillance modalities and intervals, upfront EET for dysplasia, and no surveillance.",
-        "Evaluated costs and QALYs using sensitivity analyses and a $100,000/QALY threshold."
+        "Lifetime Markov models of hypothetical U.S. patients aged 50 across four Barrett’s esophagus phenotypes.",
+        "Compared standard and AI-assisted endoscopy, Cytosponge, no surveillance, and upfront eradication therapy for dysplasia.",
+        "Evaluated costs, QALYs, and cancer-related deaths using sensitivity analyses and a $100,000/QALY threshold."
       ],
-      "evidence_signal": "Upfront EET had a modeled 99.98% probability of cost-effectiveness in high-grade dysplasia; annual AI-assisted endoscopy had an ICER of $53,882/QALY in low-grade dysplasia.",
-      "watch_item": "These are modeled—not clinical trial—outcomes; results depend on progression and recurrence assumptions, and the supplied abstract truncates findings for nondysplastic and short-segment disease.",
+      "evidence_signal": "Upfront eradication therapy had a 99.98% modeled probability of cost-effectiveness in high-grade dysplasia; annual AI-assisted endoscopy had an ICER of $53,882/QALY in low-grade dysplasia.",
+      "watch_item": "Results depend on modeled cancer progression and post-treatment recurrence rates; the supplied abstract is truncated before reporting complete nondysplastic and short-segment results.",
       "hashtags": [
         "#BarrettsEsophagus",
         "#EsophagealCancer",
@@ -207,7 +259,7 @@
       "paper_title": "Risk-Stratified Cost-Effectiveness of Surveillance and Prevention Strategies Across the Barrett's Esophagus Dysplasia Spectrum",
       "paper_date": "2026-12-12",
       "paper_category": "Precision Oncology",
-      "generated_at": "2026-12-17T13:56:48",
+      "generated_at": "2026-12-18T13:32:34",
       "generator": "openai"
     }
   }
