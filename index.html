@@ -22,7 +22,7 @@
     <header>
       <div>
         <h1>AI Cancer Drug Discovery Research Papers - Daily Top 20</h1>
-        <p class="sub">Collected 2026-12-18. Ranked from recent arXiv and medRxiv AI cancer drug discovery papers, with OpenAI infographic summaries where credentials are available.</p>
+        <p class="sub">Collected 2026-12-19. Ranked from recent arXiv and medRxiv AI cancer drug discovery papers, with OpenAI infographic summaries where credentials are available.</p>
       </div>
       <nav class="actions">
         <a href="papers.json">Data JSON</a>
@@ -31,7 +31,7 @@
     </header>
     <section class="grid">
       <article class="paper">
-        <div class="meta"><span>Precision Oncology</span><span>medRxiv</span><strong>97</strong></div>
+        <div class="meta"><span>Precision Oncology</span><span>medRxiv</span><strong>92</strong></div>
         <p class="date">2026-12-14</p>
         <h2>FlahyRecovery is an AI &amp; gene expression based immune profiling biomarker for decision support in precision oncology</h2>
         <p class="authors">Singh, P.; No Last Name, S.; Mason, C.; Singh, J.</p>
@@ -39,18 +39,56 @@
         <div class="links"><a href="https://www.medrxiv.org/content/10.64898/2026.11.12.26367994v2" target="_blank" rel="noreferrer">medRxiv</a> <a href="https://www.medrxiv.org/content/10.64898/2026.11.12.26367994v2.full.pdf" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> FlahyRecovery uses AI and gene expression to classify tumors into three immune subtypes, supporting precision oncology research rather than directly discovering drugs.</p>
-          <p><b>Clinical relevance:</b> Immune subtyping may help inform immunotherapy research, as elevated immunity correlated with longer survival and treatment response, while suppressed immunity correlated with resistance.</p>
-          <ul><li>Annotated 7,424 tumor specimens across 14 cancers as elevated, suppressed, or moderate immunity.</li><li>Trained a supervised classifier using expression of 1,275 immune-related genes.</li></ul>
-          <p><b>Evidence signal:</b> In a multi-tumor validation cohort of 1,337 specimens, the model achieved 79% sensitivity, 89% specificity, and a one-vs-rest AUC of 0.93.</p>
-          <p><b>Watch item:</b> Subtype-classification accuracy and reported correlations do not establish improved treatment outcomes; prospective clinical utility remains to be demonstrated.</p>
-          <div class="tags"><span>#PrecisionOncology</span> <span>#ArtificialIntelligence</span> <span>#GeneExpression</span> <span>#TumorMicroenvironment</span> <span>#Immunotherapy</span></div>
+          <p><b>Key insight:</b> FlahyRecovery uses AI and gene expression to classify tumor immune profiles into Hot, Cold, or Intermediate subtypes for precision oncology research.</p>
+          <p><b>Clinical relevance:</b> Immune subtyping may support immunotherapy response assessment and treatment planning, but this abstract does not establish benefit from biomarker-guided care.</p>
+          <ul><li>Annotated 7,424 tumor specimens across 14 cancers into three immune subtypes.</li><li>Trained and tested a supervised classifier using a panel of 1,275 immune-related genes.</li><li>Evaluated subtype classification in a multi-tumor validation cohort.</li></ul>
+          <p><b>Evidence signal:</b> In 1,337 validation specimens, reported sensitivity was 79%, specificity 89%, and one-vs-rest AUC 0.93; Hot tumors were associated with longer survival and immunotherapy response.</p>
+          <p><b>Watch item:</b> Prospective clinical utility and independence of the validation cohort are not established in the abstract; this is an immune-profiling biomarker, not a drug-discovery study.</p>
+          <div class="tags"><span>#PrecisionOncology</span> <span>#TumorMicroenvironment</span> <span>#Immunotherapy</span> <span>#GeneExpression</span> <span>#AIInCancer</span></div>
         </section>
       </article>
     
 
       <article class="paper">
-        <div class="meta"><span>Precision Oncology</span><span>medRxiv</span><strong>56</strong></div>
+        <div class="meta"><span>Target Biology</span><span>medRxiv</span><strong>83</strong></div>
+        <p class="date">2026-12-15</p>
+        <h2>OncoITE: Machine learning to predict personalized treatment outcomes in advanced non-small cell lung cancer</h2>
+        <p class="authors">Schweisthal, J.; Ciora, O.-A.; Frauen, D.; Kurz, C.; Dowling, O.; Pattipaka, T.; Feuerriegel, S.</p>
+        <p class="abstract">Advanced non-small cell lung cancer (aNSCLC) is characterized by substantial clinical, pathological, and genomic heterogeneity, making personalized treatment strategies necessary to optimize patient outcomes. Yet, it is often unclear which treatment strategy will have the best predicted treatment outcome. Machine learning (ML) has strong potential in the challenge of predicting treatment outcomes in aNSCLC. Here, we develop OncoITE, a machine learning framework to predict individual-level treatment effects in aNSCLC. Methodologically, OncoITE predicts individual-level treatment effects by generating counterfactual predictions of time-to-next-treatment (TTNT) and overall survival (OS) across first-line treatment strategies, including chemotherapy, immunotherapy, targeted therapy, and combination regimens. OncoITE combines treatment-specific random survival forests within a T-learner architecture to account for heterogeneity in the treatment response across demographic, clinical, pathological, and genomic factors, thereby predicting the relative effectiveness of various treatment options for different endpoints. We applied OncoITE to a deidentified US-based NSCLC clinicogenomic database comprising real-world data from patients with aNSCLC (N = 9, 812). In a model-based analysis, patients whose observed first-line treatment was concordant with the OncoITE-selected treatment strategy showed a higher predicted TTNT under the observed treatment than discordant patients (median 332.3 vs. 187.2 days; difference 145.1 days; p &lt; 0.001). A model-based counterfactual evaluation suggests that, compared to era-averaged 2013-2020 treatment practice, OncoITE-selected treatment strategies were estimated to increase the median predicted TTNT by 29.7%, corresponding to 67.5 days. OncoITE also identified patient clinical and molecular characteristics associated with differences in predicted benefit across treatment strategies. These findings suggest that OncoITE can provide personalized predictions of treatment outcomes and generate hypotheses about treatment effect heterogeneity, including mutation-specific treatment effectiveness and predictive biomarkers for identifying clinically relevant subgroups for further study. Legal noticeThis manuscript, including contributions from Novartis International AG, presents a new machine learning framework for analyzing patient heterogeneity, predictive biomarker discovery, and generating hypotheses about treatment effect heterogeneity in cancer. It does not constitute clinical advice, validated clinical treatment recommendations, or evidence, and should not be interpreted as supporting off-label therapeutic use. Any clinical application, implementation, or use would require independent external validation, prospective clinical evaluation, and appropriate medical, regulatory, and compliance review.</p>
+        <div class="links"><a href="https://www.medrxiv.org/content/10.64898/2026.12.14.26369855v1" target="_blank" rel="noreferrer">medRxiv</a> <a href="https://www.medrxiv.org/content/10.64898/2026.12.14.26369855v1.full.pdf" target="_blank" rel="noreferrer">PDF</a></div>
+        <section class="info">
+          <h3>OpenAI Infographic Summary</h3>
+          <p><b>Key insight:</b> OncoITE uses machine learning to estimate personalized outcomes across first-line treatments for advanced non-small cell lung cancer, rather than discover new drugs.</p>
+          <p><b>Clinical relevance:</b> The framework could support research into treatment selection and predictive biomarkers, but improved patient outcomes have not been demonstrated prospectively.</p>
+          <ul><li>Combines treatment-specific random survival forests in a T-learner architecture.</li><li>Generates counterfactual predictions of time-to-next-treatment and overall survival.</li><li>Uses demographic, clinical, pathological, and genomic factors to estimate treatment-effect heterogeneity.</li></ul>
+          <p><b>Evidence signal:</b> In 9,812 patients from a US real-world clinicogenomic database, model-based evaluation estimated 29.7% longer median predicted time-to-next-treatment (67.5 days) versus era-averaged 2013–2020 treatment practice.</p>
+          <p><b>Watch item:</b> Observational confounding and model-dependent counterfactual estimates limit causal interpretation; prospective validation is needed before clinical use.</p>
+          <div class="tags"><span>#PrecisionOncology</span> <span>#NSCLC</span> <span>#MachineLearning</span> <span>#TreatmentEffectHeterogeneity</span> <span>#RealWorldData</span></div>
+        </section>
+      </article>
+    
+
+      <article class="paper">
+        <div class="meta"><span>Target Biology</span><span>medRxiv</span><strong>51</strong></div>
+        <p class="date">2026-12-15</p>
+        <h2>Cohort profile: the Porto Alegre Longitudinal Study of Aging and Neurodegenerative Diseases (PORTO-AD), a self-sustained research cohort in memory care, southern Brazil</h2>
+        <p class="authors">Borelli, W. V.; Bieger, A.; Senger, J. E.; Palmeira, A. L. R.; Haubrich, C. H.; da Silva, T. M.; Kochhann, R.; Dagnino, M.; Telo, B. J.; Zimmer, E. R.; Rosa-Neto, P.; Nasi, L. A.; Martins, S. C. O.</p>
+        <p class="abstract">PurposeThe Porto Alegre Longitudinal Study of Aging and Neurodegenerative Diseases (PORTO-AD) was established to test whether structured, harmonisable, longitudinal research data and biobanking can be generated within routine secondary care for cognitive disorders, without a dedicated research grant. ParticipantsPORTO-AD is based at the Memory Center of Hospital Moinhos de Vento, a philanthropic, private secondary-care service in Porto Alegre, southern Brazil. All patients aged 18 years or older seen since the service opened in October 2023 are enrolled. As of 28 October 2026, 547 participants had been enrolled (mean age 70.7 years; 66% women; median 16 years of schooling; 95% White ancestry). Assessment is embedded in the clinical pathway and includes cognitive and functional screening (MMSE, MoCA, QDRS and FAQ), vascular risk factors and comorbidities, diagnosis, and additional datasets that comprise a neuropsychological battery (n=176), an imaging repository (MRI n=248; amyloid PET n=130) and a biorepository of blood (n=126) and cerebrospinal fluid (n=12). Findings to dateThe cohort is reported at baseline. The syndromic spectrum is mostly mild cognitive impairment and dementia, with a frequent vascular risk profile. As a realised proof of concept, the Brazilian-Portuguese QDRS was validated within the cohort and entered routine screening in April 2026. Future plansStructured follow-up waves are planned at 3 and 5 years after baseline, conducted by a clinical fellow within routine care. The cohort is open to collaboration and harmonisation; de-identified data and samples are available on request, subject to ethics approval and a transfer agreement. RegistrationResearch Ethics Committee of Hospital Moinhos de Vento, #6.308.735 (CAAE 73731323.7.0000.5330). Strengths and limitations of this studyO_LIConsecutive enrolment of every patient referred to a secondary-care memory service removes the volunteer selection of research-clinic cohorts and describes who actually reaches specialist cognitive care in a middle-income country. C_LIO_LIData collection is embedded in routine care through a structured case-report form based on the NACC Uniform Data Set v3, with adjudicated syndromic, a biorepository of blood and CSF based on the TRIAD cohort, and clinical neuroimaging. C_LIO_LIThe cohort is self-sustained, without a dedicated research grant, so the model is replicable in similar secondary-care settings. C_LIO_LIThe service is private-pay and single-site, so the sample is highly educated and predominantly of self-reported White ancestry, limiting generalisation to the public system and to admixed, low-education populations. C_LIO_LIComplementary investigations and the Clinical Dementia Rating are obtained on clinical indication, so biomarker and staging data are not missing at random, and no follow-up wave has yet been completed. C_LI</p>
+        <div class="links"><a href="https://www.medrxiv.org/content/10.64898/2026.12.13.26370352v1" target="_blank" rel="noreferrer">medRxiv</a> <a href="https://www.medrxiv.org/content/10.64898/2026.12.13.26370352v1.full.pdf" target="_blank" rel="noreferrer">PDF</a></div>
+        <section class="info">
+          <h3>OpenAI Infographic Summary</h3>
+          <p><b>Key insight:</b> PORTO-AD demonstrates how routine memory care in southern Brazil can support a longitudinal research cohort and biobanking without a dedicated research grant.</p>
+          <p><b>Clinical relevance:</b> The cohort supports research on cognitive disorders in secondary care, rather than AI-driven cancer drug discovery.</p>
+          <ul><li>Consecutive enrollment of adults attending a secondary-care memory service since October 2023.</li><li>Structured cognitive, functional and clinical assessments embedded in routine care.</li><li>Neuropsychological testing, imaging and biospecimen collection in participant subsets.</li></ul>
+          <p><b>Evidence signal:</b> The abstract reports baseline data for 547 participants, including MRI for 248, amyloid PET for 130 and blood samples for 126; Brazilian-Portuguese QDRS validation is reported as a proof of concept.</p>
+          <p><b>Watch item:</b> Baseline-only findings from a predominantly White, highly educated private-service population may not generalize to broader Brazilian populations.</p>
+          <div class="tags"><span>#PORTOAD</span> <span>#AgingResearch</span> <span>#Neurodegeneration</span> <span>#MemoryCare</span> <span>#ResearchCohort</span></div>
+        </section>
+      </article>
+    
+
+      <article class="paper">
+        <div class="meta"><span>Precision Oncology</span><span>medRxiv</span><strong>51</strong></div>
         <p class="date">2026-12-15</p>
         <h2>AI-based analysis of perioperative voice changes and detection of postoperative vocal fold dysfunction following thyroid and parathyroid surgery: protocol for the RecurrSens prospective longitudinal observational study</h2>
         <p class="authors">Kiessler, M.; Fuchtmann, J.; Scala, L.; Lakhal, F. Y.; Berlet, M.; Mikl, A.; Wegener, L.; Wilhelm, D.; Friess, H.; Chiapponi, C.</p>
@@ -58,18 +96,18 @@
         <div class="links"><a href="https://www.medrxiv.org/content/10.64898/2026.12.13.26370340v1" target="_blank" rel="noreferrer">medRxiv</a> <a href="https://www.medrxiv.org/content/10.64898/2026.12.13.26370340v1.full.pdf" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> RecurrSens is a study protocol to build a perioperative voice dataset for AI detection of vocal fold paralysis and prediction of recovery after thyroid or parathyroid surgery—not cancer drug discovery.</p>
-          <p><b>Clinical relevance:</b> AI-based voice analysis could support noninvasive detection of postoperative vocal fold dysfunction, but clinical performance is not yet established.</p>
-          <ul><li>Collect standardized web-based voice recordings before surgery and on postoperative days 1, 2, and 7.</li><li>Link recordings to laryngoscopy, patient-reported outcomes, and clinical and perioperative data.</li><li>Obtain additional weekly recordings for 3 months from participants with postoperative vocal fold paralysis.</li></ul>
-          <p><b>Evidence signal:</b> The protocol targets at least 100 participants with postoperative vocal fold paralysis within approximately 2,000–3,400 total participants, supporting model development and internal evaluation; no performance results are reported.</p>
-          <p><b>Watch item:</b> Nonspecific surgery-related voice changes may confound AI detection, and external validation will be needed before clinical use.</p>
-          <div class="tags"><span>#MedicalAI</span> <span>#VoiceAnalysis</span> <span>#ThyroidSurgery</span> <span>#VocalFoldParalysis</span> <span>#StudyProtocol</span></div>
+          <p><b>Key insight:</b> RecurrSens will build a perioperative voice dataset to develop AI tools for detecting postoperative vocal fold paralysis, not cancer drug discovery.</p>
+          <p><b>Clinical relevance:</b> AI-based voice analysis could support noninvasive assessment of vocal fold dysfunction after thyroid or parathyroid surgery.</p>
+          <ul><li>Prospective longitudinal observational study with planned multicenter expansion.</li><li>Web-based voice recordings before surgery and on postoperative days 1, 2, and 7, linked to laryngoscopy and clinical data.</li><li>Additional weekly recordings for 3 months in participants with postoperative vocal fold paralysis.</li></ul>
+          <p><b>Evidence signal:</b> The protocol targets at least 100 participants with postoperative vocal fold paralysis among approximately 2,000–3,400 participants for model development and internal evaluation; no performance results are reported.</p>
+          <p><b>Watch item:</b> Nonspecific postoperative voice changes may complicate detection, and diagnostic performance remains unestablished.</p>
+          <div class="tags"><span>#VoiceAI</span> <span>#ThyroidSurgery</span> <span>#ParathyroidSurgery</span> <span>#VocalFoldParalysis</span> <span>#ResearchProtocol</span></div>
         </section>
       </article>
     
 
       <article class="paper">
-        <div class="meta"><span>Precision Oncology</span><span>medRxiv</span><strong>54</strong></div>
+        <div class="meta"><span>Precision Oncology</span><span>medRxiv</span><strong>49</strong></div>
         <p class="date">2026-12-13</p>
         <h2>Sociodemographic phenotypes of colorectal cancer deaths in Brazil identified by unsupervised machine learning, with projections of mortality to 2030: a nationwide study</h2>
         <p class="authors">Costamilan, R. d. C.; de Souza, V. C.; Selistre, L.</p>
@@ -77,18 +115,18 @@
         <div class="links"><a href="https://www.medrxiv.org/content/10.64898/2026.12.10.26370199v1" target="_blank" rel="noreferrer">medRxiv</a> <a href="https://www.medrxiv.org/content/10.64898/2026.12.10.26370199v1.full.pdf" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> Colorectal cancer deaths in Brazil doubled from 2010 to 2025, with annual deaths projected to reach 30,813 in 2030.</p>
-          <p><b>Clinical relevance:</b> These population-level findings may inform cancer-service planning, but the exploratory profiles do not guide individual treatment or drug discovery.</p>
-          <ul><li>Applied k-prototypes clustering to sociodemographic and tumour-site data from recorded colorectal cancer deaths.</li><li>Evaluated cluster stability, separation and temporal changes.</li><li>Projected annual deaths to 2030 using an automatically selected ARIMA model.</li></ul>
-          <p><b>Evidence signal:</b> Among 299,101 deaths, four profiles emerged with low stability (mean adjusted Rand index 0.31); the 2030 forecast had a 95% prediction interval of 27,897–33,728 deaths.</p>
-          <p><b>Watch item:</b> The clusters were weakly separated and unstable, so they should remain descriptive, exploratory groupings rather than validated patient phenotypes.</p>
-          <div class="tags"><span>#ColorectalCancer</span> <span>#CancerEpidemiology</span> <span>#UnsupervisedLearning</span> <span>#Brazil</span> <span>#MortalityForecasting</span></div>
+          <p><b>Key insight:</b> Annual colorectal cancer deaths in Brazil doubled from 13,070 in 2010 to 26,377 in 2025, with 30,813 projected for 2030.</p>
+          <p><b>Clinical relevance:</b> This mortality-profiling study—not drug discovery research—may inform population-level cancer service planning, but does not establish individual risk or treatment guidance.</p>
+          <ul><li>Grouped 299,101 recorded deaths using k-prototypes clustering of sociodemographic characteristics and tumour site.</li><li>Evaluated cluster stability and separation, and analysed changes in profile composition over time.</li><li>Projected annual deaths to 2030 using an automatically selected ARIMA model.</li></ul>
+          <p><b>Evidence signal:</b> Four exploratory profiles showed low stability (mean adjusted Rand index 0.31); the 2030 forecast had a 95% prediction interval of 27,897–33,728 deaths.</p>
+          <p><b>Watch item:</b> The clusters were unstable and weakly separated, so they should not be treated as validated clinical subtypes.</p>
+          <div class="tags"><span>#ColorectalCancer</span> <span>#CancerEpidemiology</span> <span>#MachineLearning</span> <span>#Brazil</span> <span>#MortalityTrends</span></div>
         </section>
       </article>
     
 
       <article class="paper">
-        <div class="meta"><span>Precision Oncology</span><span>medRxiv</span><strong>51</strong></div>
+        <div class="meta"><span>Precision Oncology</span><span>medRxiv</span><strong>46</strong></div>
         <p class="date">2026-12-14</p>
         <h2>Causal Machine Learning for Radiation Risk Estimation: A Proof-of-Principle Application to Mortality in Japanese Atomic-Bomb Survivors</h2>
         <p class="authors">Shuryak, I.; Liu, Z.; Wang, E.; Wang, J.; Wu, X.; Ullrich, R. L.; Brenner, A. V.; Misumi, M.; Brenner, D. J.</p>
@@ -96,31 +134,12 @@
         <div class="links"><a href="https://www.medrxiv.org/content/10.1101/2025.09.03.25335009v2" target="_blank" rel="noreferrer">medRxiv</a> <a href="https://www.medrxiv.org/content/10.1101/2025.09.03.25335009v2.full.pdf" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> Causal machine learning estimated increased mortality across the full radiation-dose range in atomic-bomb survivors, broadly consistent with conventional modeling.</p>
-          <p><b>Clinical relevance:</b> This radiation epidemiology proof of principle may inform population-level risk research, but it does not evaluate cancer drugs or establish individual treatment guidance.</p>
-          <ul><li>Applied Causal Forest Double/Debiased Machine Learning to public Life Span Study person-year data.</li><li>Compared all-cause and solid cancer mortality estimates with a Poisson generalized linear model.</li><li>Tested sensitivity to potential unmeasured confounding and omitted covariates.</li></ul>
-          <p><b>Evidence signal:</b> The estimated average effect at 1 Gy versus zero was 0.191 on the log-rate scale (approximate bootstrap range: 0.144–0.238); no statistically significant all-cause mortality increase was detected below 50 mGy.</p>
-          <p><b>Watch item:</b> Causal interpretation depends on identification assumptions, and a nonsignificant result below 50 mGy does not establish safety or validate a dose-response model.</p>
-          <div class="tags"><span>#CausalMachineLearning</span> <span>#RadiationEpidemiology</span> <span>#CancerMortality</span> <span>#LifeSpanStudy</span> <span>#RadiationRisk</span></div>
-        </section>
-      </article>
-    
-
-      <article class="paper">
-        <div class="meta"><span>Precision Oncology</span><span>medRxiv</span><strong>41</strong></div>
-        <p class="date">2026-12-12</p>
-        <h2>Risk-Stratified Cost-Effectiveness of Surveillance and Prevention Strategies Across the Barrett&#x27;s Esophagus Dysplasia Spectrum</h2>
-        <p class="authors">Kowada, A.</p>
-        <p class="abstract">ObjectiveTo evaluate the cost-effectiveness of risk-stratified esophageal adenocarcinoma (EAC) prevention strategies for patients with Barretts esophagus (BE) and to identify which patient groups benefit most from surveillance, endoscopic eradication therapy (EET), or no surveillance. DesignIncidence-based Markov state-transition models were developed for four entry phenotypes: short-segment BE (SSBE), nondysplastic BE (NDBE), low-grade dysplasia (LGD), and high-grade dysplasia (HGD). Models were calibrated to contemporary U.S. epidemiologic data and conducted from a healthcare payer perspective over a lifetime horizon, with annual cycles and 3% discounting applied to costs and quality-adjusted life years (QALYs). One-way and probabilistic sensitivity analyses were performed across wide parameter ranges, and the willingness-to-pay (WTP) threshold was US$100,000 per QALY gained. Markov cohort analyses were also conducted. SettingUnited States. PopulationA hypothetical cohort of 50-year-old patients with BE stratified by dysplasia grade. InterventionsStandard endoscopy, artificial intelligence (AI)-assisted endoscopy, Cytosponge with endoscopic confirmation, upfront EET followed by annual endoscopy (upfront EET; LGD and HGD only), and no surveillance. Surveillance intervals of 1, 2, 3, 4, 5, and 10 years were evaluated. Main Outcome MeasuresCosts, QALYs, incremental cost-effectiveness ratios (ICERs), and EAC-related deaths. ResultsFor patients with HGD, upfront EET dominated all alternative strategies, yielding the highest health benefit while reducing overall costs. upfront EET had a 99.98% probability of being cost-effective and prevented 42,091 EAC-related deaths per 100,000 patients with BE. Among patients with LGD, annual AI-assisted endoscopy was the preferred strategy, generating 16.41 QALYs at a cost of US$21,092 and an ICER of US$53,882 per QALY gained. Sensitivity analyses identified annual EAC incidence in LGD and post-EET recurrence rates as key drivers of cost-effectiveness; upfront EET became preferred when annual EAC incidence exceeded 0.0154 and post-EET recurrence remained below 0.0096. In NDBE and SSBE, annual AI-assisted endoscopy yielded ICERs of US$322,313 and US$1,143,904 per QALY gained, respectively, both exceeding the WTP threshold. ConclusionsThe cost-effectiveness of preventive strategies for BE varies substantially by dysplasia grade and baseline risk of progression to EAC. These findings support risk-stratified surveillance and prevention strategies and highlight the importance of aligning management decisions with individual progression risk to enhance the value and efficiency of EAC prevention.</p>
-        <div class="links"><a href="https://www.medrxiv.org/content/10.64898/2026.06.12.26355512v2" target="_blank" rel="noreferrer">medRxiv</a> <a href="https://www.medrxiv.org/content/10.64898/2026.06.12.26355512v2.full.pdf" target="_blank" rel="noreferrer">PDF</a></div>
-        <section class="info">
-          <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> This modeling study favored upfront endoscopic eradication therapy for high-grade dysplasia and annual AI-assisted endoscopy for low-grade dysplasia in Barrett’s esophagus.</p>
-          <p><b>Clinical relevance:</b> The findings suggest that dysplasia grade may help target cost-effective esophageal cancer prevention, but they are modeled estimates rather than clinical recommendations.</p>
-          <ul><li>Lifetime Markov models of hypothetical U.S. patients aged 50 across four Barrett’s esophagus phenotypes.</li><li>Compared standard and AI-assisted endoscopy, Cytosponge, no surveillance, and upfront eradication therapy for dysplasia.</li><li>Evaluated costs, QALYs, and cancer-related deaths using sensitivity analyses and a $100,000/QALY threshold.</li></ul>
-          <p><b>Evidence signal:</b> Upfront eradication therapy had a 99.98% modeled probability of cost-effectiveness in high-grade dysplasia; annual AI-assisted endoscopy had an ICER of $53,882/QALY in low-grade dysplasia.</p>
-          <p><b>Watch item:</b> Results depend on modeled cancer progression and post-treatment recurrence rates; the supplied abstract is truncated before reporting complete nondysplastic and short-segment results.</p>
-          <div class="tags"><span>#BarrettsEsophagus</span> <span>#EsophagealCancer</span> <span>#AIEndoscopy</span> <span>#CostEffectiveness</span> <span>#PrecisionPrevention</span></div>
+          <p><b>Key insight:</b> Causal machine learning estimated increased mortality across the full radiation-dose range in atomic-bomb survivors, broadly consistent with conventional regression analyses.</p>
+          <p><b>Clinical relevance:</b> This radiation epidemiology study—not cancer drug discovery—may inform population-level risk research but does not establish individual treatment guidance or a safe exposure threshold.</p>
+          <ul><li>Applied Causal Forest Double/Debiased Machine Learning to public Life Span Study person-year data.</li><li>Compared all-cause and solid cancer mortality estimates with a Poisson generalized linear model.</li><li>Conducted sensitivity and refutation analyses for potential unmeasured confounding.</li></ul>
+          <p><b>Evidence signal:</b> The abstract reports an average effect at 1 Gy versus zero of 0.191 on the log-rate scale (approximate bootstrap range: 0.144–0.238), while no statistically significant all-cause mortality increase was detected below 50 mGy.</p>
+          <p><b>Watch item:</b> Causal interpretation depends on identification assumptions; the low-dose nonsignificant finding does not establish absence of risk or validate a particular dose-response model.</p>
+          <div class="tags"><span>#CausalMachineLearning</span> <span>#RadiationEpidemiology</span> <span>#CancerMortality</span> <span>#LifeSpanStudy</span> <span>#RiskEstimation</span></div>
         </section>
       </article>
     </section>

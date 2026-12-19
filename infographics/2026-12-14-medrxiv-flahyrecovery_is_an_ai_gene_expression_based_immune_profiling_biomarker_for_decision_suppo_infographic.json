@@ -1,18 +1,19 @@
 {
-  "key_insight": "FlahyRecovery uses AI and gene expression to classify tumors into three immune subtypes, supporting precision oncology research rather than directly discovering drugs.",
-  "clinical_relevance": "Immune subtyping may help inform immunotherapy research, as elevated immunity correlated with longer survival and treatment response, while suppressed immunity correlated with resistance.",
+  "key_insight": "FlahyRecovery uses AI and gene expression to classify tumor immune profiles into Hot, Cold, or Intermediate subtypes for precision oncology research.",
+  "clinical_relevance": "Immune subtyping may support immunotherapy response assessment and treatment planning, but this abstract does not establish benefit from biomarker-guided care.",
   "method": [
-    "Annotated 7,424 tumor specimens across 14 cancers as elevated, suppressed, or moderate immunity.",
-    "Trained a supervised classifier using expression of 1,275 immune-related genes."
+    "Annotated 7,424 tumor specimens across 14 cancers into three immune subtypes.",
+    "Trained and tested a supervised classifier using a panel of 1,275 immune-related genes.",
+    "Evaluated subtype classification in a multi-tumor validation cohort."
   ],
-  "evidence_signal": "In a multi-tumor validation cohort of 1,337 specimens, the model achieved 79% sensitivity, 89% specificity, and a one-vs-rest AUC of 0.93.",
-  "watch_item": "Subtype-classification accuracy and reported correlations do not establish improved treatment outcomes; prospective clinical utility remains to be demonstrated.",
+  "evidence_signal": "In 1,337 validation specimens, reported sensitivity was 79%, specificity 89%, and one-vs-rest AUC 0.93; Hot tumors were associated with longer survival and immunotherapy response.",
+  "watch_item": "Prospective clinical utility and independence of the validation cohort are not established in the abstract; this is an immune-profiling biomarker, not a drug-discovery study.",
   "hashtags": [
     "#PrecisionOncology",
-    "#ArtificialIntelligence",
-    "#GeneExpression",
     "#TumorMicroenvironment",
-    "#Immunotherapy"
+    "#Immunotherapy",
+    "#GeneExpression",
+    "#AIInCancer"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -20,6 +21,6 @@
   "paper_title": "FlahyRecovery is an AI & gene expression based immune profiling biomarker for decision support in precision oncology",
   "paper_date": "2026-12-14",
   "paper_category": "Precision Oncology",
-  "generated_at": "2026-12-18T13:32:28",
+  "generated_at": "2026-12-19T12:54:38",
   "generator": "openai"
 }
