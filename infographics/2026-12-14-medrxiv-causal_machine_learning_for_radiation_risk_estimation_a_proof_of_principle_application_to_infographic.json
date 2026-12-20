@@ -1,19 +1,19 @@
 {
-  "key_insight": "Causal machine learning estimated increased mortality across the full radiation-dose range in atomic-bomb survivors, broadly consistent with conventional regression analyses.",
-  "clinical_relevance": "This radiation epidemiology study—not cancer drug discovery—may inform population-level risk research but does not establish individual treatment guidance or a safe exposure threshold.",
+  "key_insight": "In a proof-of-principle radiation epidemiology study—not cancer drug discovery—causal machine learning supported increased mortality across the full radiation-dose range, conditional on causal identification assumptions.",
+  "clinical_relevance": "The approach may complement population-level radiation risk estimation, but does not establish individual treatment guidance or a safe low-dose threshold.",
   "method": [
-    "Applied Causal Forest Double/Debiased Machine Learning to public Life Span Study person-year data.",
+    "Applied Causal Forest Double/Debiased Machine Learning to public Japanese atomic-bomb survivor person-year data.",
     "Compared all-cause and solid cancer mortality estimates with a Poisson generalized linear model.",
-    "Conducted sensitivity and refutation analyses for potential unmeasured confounding."
+    "Evaluated sensitivity to unmeasured confounding and covariate omission."
   ],
-  "evidence_signal": "The abstract reports an average effect at 1 Gy versus zero of 0.191 on the log-rate scale (approximate bootstrap range: 0.144–0.238), while no statistically significant all-cause mortality increase was detected below 50 mGy.",
-  "watch_item": "Causal interpretation depends on identification assumptions; the low-dose nonsignificant finding does not establish absence of risk or validate a particular dose-response model.",
+  "evidence_signal": "The reported average effect at 1 Gy versus zero dose was 0.191 on the log-rate scale (approximate bootstrap range: 0.144–0.238); no statistically significant all-cause mortality increase was detected below 50 mGy.",
+  "watch_item": "Observational causal estimates depend on identification assumptions; neither method was uniformly less biased under injected confounding, and low-dose nonsignificance does not establish absence of risk.",
   "hashtags": [
     "#CausalMachineLearning",
     "#RadiationEpidemiology",
     "#CancerMortality",
-    "#LifeSpanStudy",
-    "#RiskEstimation"
+    "#RadiationRisk",
+    "#LifeSpanStudy"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "Causal Machine Learning for Radiation Risk Estimation: A Proof-of-Principle Application to Mortality in Japanese Atomic-Bomb Survivors",
   "paper_date": "2026-12-14",
   "paper_category": "Precision Oncology",
-  "generated_at": "2026-12-19T12:54:50",
+  "generated_at": "2026-12-20T13:00:10",
   "generator": "openai"
 }

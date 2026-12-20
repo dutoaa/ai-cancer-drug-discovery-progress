@@ -24,23 +24,23 @@
         "url": "https://www.medrxiv.org/content/10.64898/2026.11.12.26367994v2.full.pdf"
       }
     ],
-    "score": 92,
+    "score": 87,
     "infographic": {
-      "key_insight": "FlahyRecovery uses AI and gene expression to classify tumor immune profiles into Hot, Cold, or Intermediate subtypes for precision oncology research.",
-      "clinical_relevance": "Immune subtyping may support immunotherapy response assessment and treatment planning, but this abstract does not establish benefit from biomarker-guided care.",
+      "key_insight": "FlahyRecovery uses AI and gene expression to classify tumors into three immune subtypes for precision oncology decision support, rather than drug discovery.",
+      "clinical_relevance": "Immune subtyping may help inform immunotherapy research and treatment planning, but reported associations do not establish treatment benefit.",
       "method": [
-        "Annotated 7,424 tumor specimens across 14 cancers into three immune subtypes.",
-        "Trained and tested a supervised classifier using a panel of 1,275 immune-related genes.",
+        "Annotated 7,424 tumor specimens across 14 cancers as Elevated, Suppressed, or Moderate Immunity.",
+        "Trained a supervised classifier using expression of 1,275 immune-related genes.",
         "Evaluated subtype classification in a multi-tumor validation cohort."
       ],
-      "evidence_signal": "In 1,337 validation specimens, reported sensitivity was 79%, specificity 89%, and one-vs-rest AUC 0.93; Hot tumors were associated with longer survival and immunotherapy response.",
-      "watch_item": "Prospective clinical utility and independence of the validation cohort are not established in the abstract; this is an immune-profiling biomarker, not a drug-discovery study.",
+      "evidence_signal": "In 1,337 validation specimens, the model achieved 79% sensitivity, 89% specificity, and a one-vs-rest AUC of 0.93; Elevated Immunity was associated with longer survival and immunotherapy response.",
+      "watch_item": "The abstract does not establish prospective clinical utility or demonstrate that model-guided treatment improves patient outcomes.",
       "hashtags": [
         "#PrecisionOncology",
         "#TumorMicroenvironment",
         "#Immunotherapy",
         "#GeneExpression",
-        "#AIInCancer"
+        "#AIInOncology"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -48,7 +48,7 @@
       "paper_title": "FlahyRecovery is an AI & gene expression based immune profiling biomarker for decision support in precision oncology",
       "paper_date": "2026-12-14",
       "paper_category": "Precision Oncology",
-      "generated_at": "2026-12-19T12:54:38",
+      "generated_at": "2026-12-20T13:00:02",
       "generator": "openai"
     }
   },
@@ -77,22 +77,22 @@
         "url": "https://www.medrxiv.org/content/10.64898/2026.12.14.26369855v1.full.pdf"
       }
     ],
-    "score": 83,
+    "score": 78,
     "infographic": {
-      "key_insight": "OncoITE uses machine learning to estimate personalized outcomes across first-line treatments for advanced non-small cell lung cancer, rather than discover new drugs.",
-      "clinical_relevance": "The framework could support research into treatment selection and predictive biomarkers, but improved patient outcomes have not been demonstrated prospectively.",
+      "key_insight": "OncoITE predicts personalized outcomes across first-line treatments for advanced non-small cell lung cancer, generating hypotheses about which patients may benefit from different strategies.",
+      "clinical_relevance": "The framework may inform future treatment-personalization research, but its predicted benefits are not established clinical improvements.",
       "method": [
         "Combines treatment-specific random survival forests in a T-learner architecture.",
         "Generates counterfactual predictions of time-to-next-treatment and overall survival.",
-        "Uses demographic, clinical, pathological, and genomic factors to estimate treatment-effect heterogeneity."
+        "Uses demographic, clinical, pathological and genomic characteristics."
       ],
-      "evidence_signal": "In 9,812 patients from a US real-world clinicogenomic database, model-based evaluation estimated 29.7% longer median predicted time-to-next-treatment (67.5 days) versus era-averaged 2013–2020 treatment practice.",
-      "watch_item": "Observational confounding and model-dependent counterfactual estimates limit causal interpretation; prospective validation is needed before clinical use.",
+      "evidence_signal": "In real-world data from 9,812 patients, model-based evaluation estimated a 29.7% increase in median predicted time-to-next-treatment (67.5 days) versus era-averaged 2013–2020 treatment practice.",
+      "watch_item": "Observational counterfactual estimates may be affected by confounding and require prospective validation before clinical use.",
       "hashtags": [
-        "#PrecisionOncology",
+        "#OncoITE",
         "#NSCLC",
         "#MachineLearning",
-        "#TreatmentEffectHeterogeneity",
+        "#PrecisionOncology",
         "#RealWorldData"
       ],
       "model": "gpt-6.1-sol",
@@ -101,7 +101,7 @@
       "paper_title": "OncoITE: Machine learning to predict personalized treatment outcomes in advanced non-small cell lung cancer",
       "paper_date": "2026-12-15",
       "paper_category": "Target Biology",
-      "generated_at": "2026-12-19T12:54:42",
+      "generated_at": "2026-12-20T13:00:04",
       "generator": "openai"
     }
   },
@@ -130,23 +130,23 @@
         "url": "https://www.medrxiv.org/content/10.64898/2026.12.13.26370352v1.full.pdf"
       }
     ],
-    "score": 51,
+    "score": 46,
     "infographic": {
-      "key_insight": "PORTO-AD demonstrates how routine memory care in southern Brazil can support a longitudinal research cohort and biobanking without a dedicated research grant.",
-      "clinical_relevance": "The cohort supports research on cognitive disorders in secondary care, rather than AI-driven cancer drug discovery.",
+      "key_insight": "PORTO-AD describes a memory-care cohort integrating structured research data and biobanking into routine care without a dedicated research grant—not AI cancer drug discovery.",
+      "clinical_relevance": "The cohort provides infrastructure for studying cognitive disorders and neurodegenerative disease in a Brazilian secondary-care setting.",
       "method": [
-        "Consecutive enrollment of adults attending a secondary-care memory service since October 2023.",
-        "Structured cognitive, functional and clinical assessments embedded in routine care.",
-        "Neuropsychological testing, imaging and biospecimen collection in participant subsets."
+        "Consecutive enrollment of adult patients attending a Porto Alegre memory service.",
+        "Routine cognitive, functional and clinical assessments linked to neuropsychological, imaging and biospecimen datasets.",
+        "Structured follow-up planned at 3 and 5 years after baseline."
       ],
-      "evidence_signal": "The abstract reports baseline data for 547 participants, including MRI for 248, amyloid PET for 130 and blood samples for 126; Brazilian-Portuguese QDRS validation is reported as a proof of concept.",
-      "watch_item": "Baseline-only findings from a predominantly White, highly educated private-service population may not generalize to broader Brazilian populations.",
+      "evidence_signal": "The abstract reports baseline enrollment of 547 participants, with MRI for 248, amyloid PET for 130, blood samples for 126 and cerebrospinal fluid for 12.",
+      "watch_item": "The single-center, predominantly White and highly educated cohort may not represent Brazil’s broader population; longitudinal outcomes are not yet reported.",
       "hashtags": [
         "#PORTOAD",
-        "#AgingResearch",
         "#Neurodegeneration",
-        "#MemoryCare",
-        "#ResearchCohort"
+        "#CognitiveAging",
+        "#CohortResearch",
+        "#Biobanking"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -154,7 +154,7 @@
       "paper_title": "Cohort profile: the Porto Alegre Longitudinal Study of Aging and Neurodegenerative Diseases (PORTO-AD), a self-sustained research cohort in memory care, southern Brazil",
       "paper_date": "2026-12-15",
       "paper_category": "Target Biology",
-      "generated_at": "2026-12-19T12:54:45",
+      "generated_at": "2026-12-20T13:00:06",
       "generator": "openai"
     }
   },
@@ -183,23 +183,23 @@
         "url": "https://www.medrxiv.org/content/10.64898/2026.12.13.26370340v1.full.pdf"
       }
     ],
-    "score": 51,
+    "score": 46,
     "infographic": {
-      "key_insight": "RecurrSens will build a perioperative voice dataset to develop AI tools for detecting postoperative vocal fold paralysis, not cancer drug discovery.",
-      "clinical_relevance": "AI-based voice analysis could support noninvasive assessment of vocal fold dysfunction after thyroid or parathyroid surgery.",
+      "key_insight": "RecurrSens is a study protocol to build a perioperative voice dataset for AI detection of vocal fold paralysis after thyroid or parathyroid surgery, not cancer drug discovery.",
+      "clinical_relevance": "AI-based voice analysis could support noninvasive detection of postoperative vocal fold dysfunction and prediction of recovery.",
       "method": [
         "Prospective longitudinal observational study with planned multicenter expansion.",
         "Web-based voice recordings before surgery and on postoperative days 1, 2, and 7, linked to laryngoscopy and clinical data.",
         "Additional weekly recordings for 3 months in participants with postoperative vocal fold paralysis."
       ],
       "evidence_signal": "The protocol targets at least 100 participants with postoperative vocal fold paralysis among approximately 2,000–3,400 participants for model development and internal evaluation; no performance results are reported.",
-      "watch_item": "Nonspecific postoperative voice changes may complicate detection, and diagnostic performance remains unestablished.",
+      "watch_item": "Nonspecific surgery-related voice changes may complicate detection, and diagnostic performance remains unestablished.",
       "hashtags": [
-        "#VoiceAI",
+        "#MedicalAI",
+        "#VoiceAnalysis",
         "#ThyroidSurgery",
-        "#ParathyroidSurgery",
         "#VocalFoldParalysis",
-        "#ResearchProtocol"
+        "#StudyProtocol"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -207,60 +207,7 @@
       "paper_title": "AI-based analysis of perioperative voice changes and detection of postoperative vocal fold dysfunction following thyroid and parathyroid surgery: protocol for the RecurrSens prospective longitudinal observational study",
       "paper_date": "2026-12-15",
       "paper_category": "Precision Oncology",
-      "generated_at": "2026-12-19T12:54:46",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-12-13-medrxiv-sociodemographic_phenotypes_of_colorectal_cancer_deaths_in_brazil_identified_by_unsupervis",
-    "doi": "10.64898/2026.12.10.26370199",
-    "date": "2026-12-13",
-    "title": "Sociodemographic phenotypes of colorectal cancer deaths in Brazil identified by unsupervised machine learning, with projections of mortality to 2030: a nationwide study",
-    "authors": "Costamilan, R. d. C.; de Souza, V. C.; Selistre, L.",
-    "abstract": "Colorectal cancer mortality is rising in Brazil, yet deaths are typically analysed one variable at a time. We aimed to explore sociodemographic and anatomical profiles (phenotypes) of colorectal cancer deaths using unsupervised machine learning, describe changes in their composition over time, and project annual deaths to 2030. We analysed all colorectal cancer deaths (ICD-10 C18-C20) with known age recorded in the Brazilian Mortality Information System from 2010 to 2025. Deaths were clustered with the k-prototypes algorithm using age, sex, race/skin colour, schooling, region, and anatomical site. Cluster stability was assessed with the adjusted Rand index (ARI) across 20 subsamples, temporal changes with multinomial logistic regression, and separability with a random forest classifier; annual deaths were projected with an automatically selected ARIMA model. Among 299,101 deaths (median age 69 years, IQR 59-78; 150,515 [50.3%] women), the tumour site was the colon in 193,690 (64.8%), the rectum in 82,401 (27.5%), and the rectosigmoid junction in 23,010 (7.7%). Annual deaths doubled from 13,070 in 2010 to 26,377 in 2025. The four-cluster solution comprised older men with rectal cancer (median 71 years; 81.7% men; 77.1% rectal tumours), younger adults, mostly women (median 52 years; 77.5% women; 42.0% younger than 50), older women (median 79 years; 86.4% women), and men with colon cancer (median 66 years; 88.0% men; 84.1% colon tumours). Stability was low (mean ARI 0.31; range 0.16-0.50), and mean silhouette widths were 0.08-0.12. The share of older men with rectal cancer increased over time (OR per year 1.017, 95% CI 1.014-1.019, versus younger adults). An ARIMA(0,1,0) model with drift (MAPE 1.97%) projected 30,813 deaths (95% PI 27,897-33,728) in 2030. Colorectal cancer deaths in Brazil are increasing steadily. The profiles are useful descriptive summaries, but they were not stable and should be regarded as exploratory.",
-    "category": "Precision Oncology",
-    "source": "medRxiv",
-    "published": "2026-12-13",
-    "updated": "2026-12-13",
-    "primary_category": "epidemiology",
-    "categories": [
-      "epidemiology"
-    ],
-    "links": [
-      {
-        "title": "medRxiv",
-        "url": "https://www.medrxiv.org/content/10.64898/2026.12.10.26370199v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://www.medrxiv.org/content/10.64898/2026.12.10.26370199v1.full.pdf"
-      }
-    ],
-    "score": 49,
-    "infographic": {
-      "key_insight": "Annual colorectal cancer deaths in Brazil doubled from 13,070 in 2010 to 26,377 in 2025, with 30,813 projected for 2030.",
-      "clinical_relevance": "This mortality-profiling study—not drug discovery research—may inform population-level cancer service planning, but does not establish individual risk or treatment guidance.",
-      "method": [
-        "Grouped 299,101 recorded deaths using k-prototypes clustering of sociodemographic characteristics and tumour site.",
-        "Evaluated cluster stability and separation, and analysed changes in profile composition over time.",
-        "Projected annual deaths to 2030 using an automatically selected ARIMA model."
-      ],
-      "evidence_signal": "Four exploratory profiles showed low stability (mean adjusted Rand index 0.31); the 2030 forecast had a 95% prediction interval of 27,897–33,728 deaths.",
-      "watch_item": "The clusters were unstable and weakly separated, so they should not be treated as validated clinical subtypes.",
-      "hashtags": [
-        "#ColorectalCancer",
-        "#CancerEpidemiology",
-        "#MachineLearning",
-        "#Brazil",
-        "#MortalityTrends"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-13-medrxiv-sociodemographic_phenotypes_of_colorectal_cancer_deaths_in_brazil_identified_by_unsupervis",
-      "paper_title": "Sociodemographic phenotypes of colorectal cancer deaths in Brazil identified by unsupervised machine learning, with projections of mortality to 2030: a nationwide study",
-      "paper_date": "2026-12-13",
-      "paper_category": "Precision Oncology",
-      "generated_at": "2026-12-19T12:54:48",
+      "generated_at": "2026-12-20T13:00:08",
       "generator": "openai"
     }
   },
@@ -289,23 +236,23 @@
         "url": "https://www.medrxiv.org/content/10.1101/2025.09.03.25335009v2.full.pdf"
       }
     ],
-    "score": 46,
+    "score": 41,
     "infographic": {
-      "key_insight": "Causal machine learning estimated increased mortality across the full radiation-dose range in atomic-bomb survivors, broadly consistent with conventional regression analyses.",
-      "clinical_relevance": "This radiation epidemiology study—not cancer drug discovery—may inform population-level risk research but does not establish individual treatment guidance or a safe exposure threshold.",
+      "key_insight": "In a proof-of-principle radiation epidemiology study—not cancer drug discovery—causal machine learning supported increased mortality across the full radiation-dose range, conditional on causal identification assumptions.",
+      "clinical_relevance": "The approach may complement population-level radiation risk estimation, but does not establish individual treatment guidance or a safe low-dose threshold.",
       "method": [
-        "Applied Causal Forest Double/Debiased Machine Learning to public Life Span Study person-year data.",
+        "Applied Causal Forest Double/Debiased Machine Learning to public Japanese atomic-bomb survivor person-year data.",
         "Compared all-cause and solid cancer mortality estimates with a Poisson generalized linear model.",
-        "Conducted sensitivity and refutation analyses for potential unmeasured confounding."
+        "Evaluated sensitivity to unmeasured confounding and covariate omission."
       ],
-      "evidence_signal": "The abstract reports an average effect at 1 Gy versus zero of 0.191 on the log-rate scale (approximate bootstrap range: 0.144–0.238), while no statistically significant all-cause mortality increase was detected below 50 mGy.",
-      "watch_item": "Causal interpretation depends on identification assumptions; the low-dose nonsignificant finding does not establish absence of risk or validate a particular dose-response model.",
+      "evidence_signal": "The reported average effect at 1 Gy versus zero dose was 0.191 on the log-rate scale (approximate bootstrap range: 0.144–0.238); no statistically significant all-cause mortality increase was detected below 50 mGy.",
+      "watch_item": "Observational causal estimates depend on identification assumptions; neither method was uniformly less biased under injected confounding, and low-dose nonsignificance does not establish absence of risk.",
       "hashtags": [
         "#CausalMachineLearning",
         "#RadiationEpidemiology",
         "#CancerMortality",
-        "#LifeSpanStudy",
-        "#RiskEstimation"
+        "#RadiationRisk",
+        "#LifeSpanStudy"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -313,7 +260,7 @@
       "paper_title": "Causal Machine Learning for Radiation Risk Estimation: A Proof-of-Principle Application to Mortality in Japanese Atomic-Bomb Survivors",
       "paper_date": "2026-12-14",
       "paper_category": "Precision Oncology",
-      "generated_at": "2026-12-19T12:54:50",
+      "generated_at": "2026-12-20T13:00:10",
       "generator": "openai"
     }
   }

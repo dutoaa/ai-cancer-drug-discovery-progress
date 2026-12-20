@@ -1,6 +1,6 @@
 # AI Medicine Progress Public Resources
 
-Generated: 2026-12-19
+Generated: 2026-12-20
 Public site: https://dutoaa.github.io/ai-cancer-drug-discovery-progress/
 
 ## 1. FlahyRecovery is an AI & gene expression based immune profiling biomarker for decision support in precision oncology
@@ -35,15 +35,7 @@ Public site: https://dutoaa.github.io/ai-cancer-drug-discovery-progress/
 - PDF: https://www.medrxiv.org/content/10.64898/2026.12.13.26370340v1.full.pdf
 - Infographic JSON: https://dutoaa.github.io/ai-cancer-drug-discovery-progress/infographics/2026-12-15-medrxiv-ai_based_analysis_of_perioperative_voice_changes_and_detection_of_postoperative_vocal_fold_infographic.json
 
-## 5. Sociodemographic phenotypes of colorectal cancer deaths in Brazil identified by unsupervised machine learning, with projections of mortality to 2030: a nationwide study
-
-- Date: 2026-12-13
-- Category: Precision Oncology
-- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.12.10.26370199v1
-- PDF: https://www.medrxiv.org/content/10.64898/2026.12.10.26370199v1.full.pdf
-- Infographic JSON: https://dutoaa.github.io/ai-cancer-drug-discovery-progress/infographics/2026-12-13-medrxiv-sociodemographic_phenotypes_of_colorectal_cancer_deaths_in_brazil_identified_by_unsupervis_infographic.json
-
-## 6. Causal Machine Learning for Radiation Risk Estimation: A Proof-of-Principle Application to Mortality in Japanese Atomic-Bomb Survivors
+## 5. Causal Machine Learning for Radiation Risk Estimation: A Proof-of-Principle Application to Mortality in Japanese Atomic-Bomb Survivors
 
 - Date: 2026-12-14
 - Category: Precision Oncology

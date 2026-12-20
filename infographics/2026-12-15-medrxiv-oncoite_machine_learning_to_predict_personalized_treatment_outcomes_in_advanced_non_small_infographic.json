@@ -1,18 +1,18 @@
 {
-  "key_insight": "OncoITE uses machine learning to estimate personalized outcomes across first-line treatments for advanced non-small cell lung cancer, rather than discover new drugs.",
-  "clinical_relevance": "The framework could support research into treatment selection and predictive biomarkers, but improved patient outcomes have not been demonstrated prospectively.",
+  "key_insight": "OncoITE predicts personalized outcomes across first-line treatments for advanced non-small cell lung cancer, generating hypotheses about which patients may benefit from different strategies.",
+  "clinical_relevance": "The framework may inform future treatment-personalization research, but its predicted benefits are not established clinical improvements.",
   "method": [
     "Combines treatment-specific random survival forests in a T-learner architecture.",
     "Generates counterfactual predictions of time-to-next-treatment and overall survival.",
-    "Uses demographic, clinical, pathological, and genomic factors to estimate treatment-effect heterogeneity."
+    "Uses demographic, clinical, pathological and genomic characteristics."
   ],
-  "evidence_signal": "In 9,812 patients from a US real-world clinicogenomic database, model-based evaluation estimated 29.7% longer median predicted time-to-next-treatment (67.5 days) versus era-averaged 2013–2020 treatment practice.",
-  "watch_item": "Observational confounding and model-dependent counterfactual estimates limit causal interpretation; prospective validation is needed before clinical use.",
+  "evidence_signal": "In real-world data from 9,812 patients, model-based evaluation estimated a 29.7% increase in median predicted time-to-next-treatment (67.5 days) versus era-averaged 2013–2020 treatment practice.",
+  "watch_item": "Observational counterfactual estimates may be affected by confounding and require prospective validation before clinical use.",
   "hashtags": [
-    "#PrecisionOncology",
+    "#OncoITE",
     "#NSCLC",
     "#MachineLearning",
-    "#TreatmentEffectHeterogeneity",
+    "#PrecisionOncology",
     "#RealWorldData"
   ],
   "model": "gpt-6.1-sol",
@@ -21,6 +21,6 @@
   "paper_title": "OncoITE: Machine learning to predict personalized treatment outcomes in advanced non-small cell lung cancer",
   "paper_date": "2026-12-15",
   "paper_category": "Target Biology",
-  "generated_at": "2026-12-19T12:54:42",
+  "generated_at": "2026-12-20T13:00:04",
   "generator": "openai"
 }
