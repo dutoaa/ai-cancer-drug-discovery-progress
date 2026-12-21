@@ -1,58 +1,5 @@
 [
   {
-    "id": "2026-12-14-medrxiv-flahyrecovery_is_an_ai_gene_expression_based_immune_profiling_biomarker_for_decision_suppo",
-    "doi": "10.64898/2026.11.12.26367994",
-    "date": "2026-12-14",
-    "title": "FlahyRecovery is an AI & gene expression based immune profiling biomarker for decision support in precision oncology",
-    "authors": "Singh, P.; No Last Name, S.; Mason, C.; Singh, J.",
-    "abstract": "BackgroundAccurate characterization of the tumor microenvironment (TME) is crucial for inferring tumor biology, subsequent tumor behavior, and predicting therapeutic response. Current characterization methods are inadequate in capturing the complexity of immune signaling networks, hindering robust clinical decision making. To address this, we have developed FlahyRecovery - an artificial intelligence (AI) and gene expression based immune profiling biomarker, implemented via a supervised classification machine learning model, that integrates response prediction and prognostic insights to personalize treatment design, particularly immunotherapy. MethodsGene expression data of 7424 tumor specimens across 14 cancers was annotated specimen wise into three immune subtypes: Elevated Immunity (Hot) with high cytotoxic T-cell infiltration, Suppressed Immunity (Cold) marked by immune exclusion and stromal dominance, and Moderate Immunity (Intermediate) exhibiting mixed features. Following annotation validation, an AI model was trained and tested on the annotated data to classify new tumor specimens into the three immune subtypes - Elevated Immunity (Hot), Suppressed Immunity (Cold) and Moderate Immunity (Intermediate) based on the expression of a panel of 1275 genes involved in immune cell signaling and immune signal transduction. ResultsIn a multi-tumor validation cohort (N=1337), the subtyping model showed a sensitivity of 79%, a specificity of 89%, and a one-vs-rest AUC of 0.93. Elevated Immunity tumors correlated with prolonged survival and immunotherapy response, while Suppressed Immunity tumors correlated with treatment resistance and need for combination therapy. ConclusionArtificial intelligence can be effectively used to process tumor biology digitized via next-generation sequencing, to accurately mark the TME from an immunological perspective. Its clinical utility is in identifying patients who can benefit from immunotherapies, identifying treatment resistance mechanisms, and informing combination treatment regimes.",
-    "category": "Precision Oncology",
-    "source": "medRxiv",
-    "published": "2026-12-14",
-    "updated": "2026-12-14",
-    "primary_category": "oncology",
-    "categories": [
-      "oncology"
-    ],
-    "links": [
-      {
-        "title": "medRxiv",
-        "url": "https://www.medrxiv.org/content/10.64898/2026.11.12.26367994v2"
-      },
-      {
-        "title": "PDF",
-        "url": "https://www.medrxiv.org/content/10.64898/2026.11.12.26367994v2.full.pdf"
-      }
-    ],
-    "score": 87,
-    "infographic": {
-      "key_insight": "FlahyRecovery uses AI and gene expression to classify tumors into three immune subtypes for precision oncology decision support, rather than drug discovery.",
-      "clinical_relevance": "Immune subtyping may help inform immunotherapy research and treatment planning, but reported associations do not establish treatment benefit.",
-      "method": [
-        "Annotated 7,424 tumor specimens across 14 cancers as Elevated, Suppressed, or Moderate Immunity.",
-        "Trained a supervised classifier using expression of 1,275 immune-related genes.",
-        "Evaluated subtype classification in a multi-tumor validation cohort."
-      ],
-      "evidence_signal": "In 1,337 validation specimens, the model achieved 79% sensitivity, 89% specificity, and a one-vs-rest AUC of 0.93; Elevated Immunity was associated with longer survival and immunotherapy response.",
-      "watch_item": "The abstract does not establish prospective clinical utility or demonstrate that model-guided treatment improves patient outcomes.",
-      "hashtags": [
-        "#PrecisionOncology",
-        "#TumorMicroenvironment",
-        "#Immunotherapy",
-        "#GeneExpression",
-        "#AIInOncology"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-14-medrxiv-flahyrecovery_is_an_ai_gene_expression_based_immune_profiling_biomarker_for_decision_suppo",
-      "paper_title": "FlahyRecovery is an AI & gene expression based immune profiling biomarker for decision support in precision oncology",
-      "paper_date": "2026-12-14",
-      "paper_category": "Precision Oncology",
-      "generated_at": "2026-12-20T13:00:02",
-      "generator": "openai"
-    }
-  },
-  {
     "id": "2026-12-15-medrxiv-oncoite_machine_learning_to_predict_personalized_treatment_outcomes_in_advanced_non_small",
     "doi": "10.64898/2026.12.14.26369855",
     "date": "2026-12-15",
@@ -77,22 +24,22 @@
         "url": "https://www.medrxiv.org/content/10.64898/2026.12.14.26369855v1.full.pdf"
       }
     ],
-    "score": 78,
+    "score": 73,
     "infographic": {
-      "key_insight": "OncoITE predicts personalized outcomes across first-line treatments for advanced non-small cell lung cancer, generating hypotheses about which patients may benefit from different strategies.",
-      "clinical_relevance": "The framework may inform future treatment-personalization research, but its predicted benefits are not established clinical improvements.",
+      "key_insight": "OncoITE predicts personalized outcomes across first-line treatments for advanced non-small cell lung cancer, supporting research into treatment-effect heterogeneity rather than new drug discovery.",
+      "clinical_relevance": "The framework could inform future treatment-personalization research by estimating differences in time-to-next-treatment and overall survival across available strategies.",
       "method": [
         "Combines treatment-specific random survival forests in a T-learner architecture.",
-        "Generates counterfactual predictions of time-to-next-treatment and overall survival.",
-        "Uses demographic, clinical, pathological and genomic characteristics."
+        "Generates counterfactual outcome predictions for chemotherapy, immunotherapy, targeted therapy, and combinations.",
+        "Incorporates demographic, clinical, pathological, and genomic characteristics."
       ],
-      "evidence_signal": "In real-world data from 9,812 patients, model-based evaluation estimated a 29.7% increase in median predicted time-to-next-treatment (67.5 days) versus era-averaged 2013–2020 treatment practice.",
-      "watch_item": "Observational counterfactual estimates may be affected by confounding and require prospective validation before clinical use.",
+      "evidence_signal": "Using real-world data from 9,812 patients, model-based evaluation estimated 29.7% longer median predicted time-to-next-treatment (67.5 days) with OncoITE-selected strategies versus era-averaged 2013–2020 practice.",
+      "watch_item": "Observational, model-based estimates do not establish clinical benefit; prospective validation is needed before treatment-guidance use.",
       "hashtags": [
-        "#OncoITE",
         "#NSCLC",
-        "#MachineLearning",
         "#PrecisionOncology",
+        "#MachineLearning",
+        "#TreatmentEffectHeterogeneity",
         "#RealWorldData"
       ],
       "model": "gpt-6.1-sol",
@@ -101,7 +48,378 @@
       "paper_title": "OncoITE: Machine learning to predict personalized treatment outcomes in advanced non-small cell lung cancer",
       "paper_date": "2026-12-15",
       "paper_category": "Target Biology",
-      "generated_at": "2026-12-20T13:00:04",
+      "generated_at": "2026-12-21T16:30:06",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-16-medrxiv-deep_learning_of_seeg_high_frequency_oscillations_predicts_postsurgical_seizure_outcomes_b",
+    "doi": "10.64898/2026.12.16.26370483",
+    "date": "2026-12-16",
+    "title": "Deep Learning of SEEG High-Frequency Oscillations Predicts Postsurgical Seizure Outcomes Best in Lesional Epilepsy",
+    "authors": "Gupta, S.; Dicicco, M.; Chen, Y.; Chakraborti, G.; Knowles, L.; Mikell, C.; Wang, S.; Staba, R. J.; Engel, J.; Fried, I.; Wu, C.; Duric, P.; Hopp, J.; Qwareeq, Y.; Rastegar, V.; Alizadeh, M.; Sperling, M.; Weiss, S. A.",
+    "abstract": "Background and ObjectivesHigh-frequency oscillations (HFOs) predict post-operative seizure outcome at the group level, yet individual patient-level prognostic data are lacking. We developed and externally validated a deep learning model using HFO and inter-ictal epileptiform spike (IES) features to predict post-operative seizure outcome across demographic, etiological and clinical subgroups. MethodsWe analyzed 121 patients (11,842 stereo-EEG [SEEG] contacts) with drug-resistant focal epilepsy undergoing surgery at 3 centers. Two 3-branch convolutional neural networks (CNNs) fused 39 contact-level non-REM sleep HFO/IES features, 3 stereotactic coordinates, patient-level HFO/IES statistics, and resection status to predict persistent post-operative seizures (Engel II-IV) via 5-fold cross-validation (CV; N=121) or external validation (China, N=72; US, N=49). Subgroup comparisons used unpaired DeLong z-tests for AUROC and two-sample stratified bootstrap tests for standardized area under the precision-recall curve (AUPRC) gain and contingency metrics, alongside SHapley Additive exPlanations (SHAP) and sampling analyses. ResultsFifty-three patients (43.8%) had persistent seizures. In 5-fold cross-validation (CV), the model predicting non-seizure freedom achieved an AUROC of 0.688 [95% CI 0.586-0.780], AUPRC of 0.669, class-weight-corrected O/E of 0.98 [0.80-1.20], and calibration slope of 0.47 [0.20-0.74]. In geographic external validation, the model achieved an AUROC of 0.695 [0.538- 0.833] and an AUPRC of 0.717. Model performance was highest in patients with MRI-visible or pathology-confirmed lesions. In 5-fold CV, MRI-lesional cases (N=70 vs. 51) yielded higher AUPRC (0.792 vs. 0.540, p=0.032) and F1 (0.725 vs. 0.485, p=0.030), while combined-lesional cases (N=90 vs. 31) showed higher specificity (0.940 vs. 0.278, p=0.007) and positive predictive value (PPV; 0.864 vs. 0.500, p=0.042). Five-fold CV performance was also higher in patients with malformations of cortical development (accuracy 0.792 vs. 0.647, p=0.048) and mesial temporal sclerosis (F1 0.857 vs. 0.595, p=0.023). Similarly, in geographic external validation, the CNN performed best in MRI-lesional cases (N=27 vs. 22), with higher AUPRC (0.920 vs. 0.420, p=0.01) and F1 score (0.890 vs. 0.462, p=0.003). DiscussionDeep learning using HFO/IES features to predict post-operative seizure outcome achieves geographic external validation and performs most accurately in MRI-lesional and pathology-confirmed lesional epilepsy, indicating these biomarkers best delineate structurally anchored epileptogenic networks. Take Home PointsO_LIDeep learning of interictal sleep stereo-EEG high-frequency oscillations and spikes predicts postoperative seizure recurrence and generalizes across international epilepsy surgery centers. C_LIO_LIPrognostic performance is substantially higher in MRI-visible and pathology-confirmed lesional epilepsies than in non-lesional cases, where epileptogenic networks are often diffuse or undersampled. C_LIO_LIExplainable AI attributions show that resecting contacts enriched in high-power ripples-- and delta-wave-coupled ripples in cortical dysplasia--drives predictions toward postoperative seizure freedom. C_LIO_LIClassification accuracy is independent of sleep recording duration and implanted contact count, ruling out confounding from routine clinical stereo-EEG sampling differences. C_LIO_LISub-unity calibration slopes and institutional outcome-rate differences require local intercept updating (plus slope recalibration in larger cohorts) and prospective human-in-the-loop clinical trials. C_LI",
+    "category": "Clinical Translation",
+    "source": "medRxiv",
+    "published": "2026-12-16",
+    "updated": "2026-12-16",
+    "primary_category": "neurology",
+    "categories": [
+      "neurology"
+    ],
+    "links": [
+      {
+        "title": "medRxiv",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.12.16.26370483v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.12.16.26370483v1.full.pdf"
+      }
+    ],
+    "score": 60,
+    "infographic": {
+      "key_insight": "A deep learning model using SEEG high-frequency oscillations and spike features predicted persistent seizures after epilepsy surgery most effectively in patients with identifiable lesions.",
+      "clinical_relevance": "The findings suggest potential for individualized outcome estimation in epilepsy surgery, not cancer drug discovery, but do not establish readiness for clinical use.",
+      "method": [
+        "Analyzed 121 patients with drug-resistant focal epilepsy and 11,842 SEEG contacts across 3 centers.",
+        "Used convolutional neural networks combining HFO/spike features, electrode coordinates, patient-level statistics, and resection status.",
+        "Evaluated predictions with 5-fold cross-validation, geographic external validation, and subgroup analyses."
+      ],
+      "evidence_signal": "AUROC was 0.688 in cross-validation and 0.695 in geographic external validation; MRI-lesional cases had higher cross-validation AUPRC than nonlesional cases (0.792 vs. 0.540; p=0.032).",
+      "watch_item": "Modest discrimination and a cross-validation calibration slope of 0.47 warrant caution when interpreting individual predicted risks.",
+      "hashtags": [
+        "#EpilepsyResearch",
+        "#SEEG",
+        "#DeepLearning",
+        "#SeizureOutcomes",
+        "#ClinicalTranslation"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-16-medrxiv-deep_learning_of_seeg_high_frequency_oscillations_predicts_postsurgical_seizure_outcomes_b",
+      "paper_title": "Deep Learning of SEEG High-Frequency Oscillations Predicts Postsurgical Seizure Outcomes Best in Lesional Epilepsy",
+      "paper_date": "2026-12-16",
+      "paper_category": "Clinical Translation",
+      "generated_at": "2026-12-21T16:30:09",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-16-medrxiv-defining_data_driven_synovial_pathotypes_in_psoriatic_arthritis_through_multi_modal_histol",
+    "doi": "10.64898/2026.11.06.26367442",
+    "date": "2026-12-16",
+    "title": "Defining data-driven synovial pathotypes in psoriatic arthritis through multi-modal histology and machine learning (The PSYNOVIUM Study)",
+    "authors": "Hum, R. M.; Christofi, M.; Smith, S. L.; Tan, Y.; Shukla, R.; Marshall, L. M.; Smith, M.; Williams, A.; Orozco, G.; Viatte, S.; Buch, M.; Barton, A.; Ho, P.; Martin, P.",
+    "abstract": "BackgroundSynovial inflammation in psoriatic arthritis (PsA) lacks a validated histological classification framework. Current approaches apply rheumatoid arthritis (RA) synovial pathotypes to PsA, which overlooks immunobiological differences between the diseases and limits the predictive power of tissue stratification. We aimed to define data-driven, PsA-specific synovial pathotypes to facilitate tissue-driven precision medicine. MethodsIn this cross-sectional study, ultrasound-guided synovial biopsies were obtained from 61 patients with PsA (n=22), seropositive RA (n=23), seronegative RA (n=10), and other inflammatory arthritides (n=6). Sections underwent multi-modal staining, including H&E, picrosirius red, and immunohisto-chemistry for CD3, CD20, CD68, CD138, and CD31. Whole-slide digital image analysis and automated pixel classifiers quantified cellular and stromal metrics. Unsupervised hierarchical clustering identified intrinsic PsA pathotypes, which were correlated with clinical disease activity, radiographic osteoarthritis (OA), and longitudinal treatment responses. FindingsWhile a subset of PsA patients shared an inflammatory signature with seropositive RA, unsupervised clustering of the PsA cohort revealed three distinct, novel pathotypes: Dense Myeloid (macrophage-driven), Fibro-Stromal (fibrosis and pauci-immune), and Angio-Lymphoid (hypervascular with significant CD138+ plasma cell infiltration). Pathotypes were independent of treatment and concurrent radiographic knee OA. The Fibro-Stromal pathotype correlated with significantly higher cutaneous psoriasis severity. Longitudinally, patients with the Fibro-Stromal pathotype exhibited a trend toward lower treatment response (44%) following standard interventions (methotrexate or TNF inhibitors) compared to the Dense Myeloid (50%) and Angio-Lymphoid (80%) pathotypes. InterpretationWe present the first computationally derived synovial pathotypes specific to PsA, revealing distinct plasma cell and fibrotic architectures not captured by RA-centric models. To enable clinical translation, we distilled these findings into a pragmatic, four-marker diagnostic decision tree (CD31, CD68, CD138, and picrosirius red) designed for routine histopathology workflows, providing a staging ground for biomarker-stratified clinical trials in PsA. FundingFunding from the NIHR Biomedical Research Centre: Manchester, Arthritis UK, the Wellcome Trust, Brit-PACT, the National Psoriasis Foundation, and the Medical Research Council. Research in contextO_ST_ABSEvidence before this studyC_ST_ABSThe potential clinical utility of tissue-based patient stratification is well established in rheumatoid arthritis (RA), where baseline synovial pathotypes (lympho-myeloid, diffuse-myeloid, and pauciimmune) have guided targeted biologic therapy in landmark precision medicine trials. However, psoriatic arthritis (PsA) exhibits a fundamentally distinct synovial microenvironment, characterised by unique vascular architecture, altered stromal fibroblast phenotypes, and distinct immune infiltrates intertwined with the IL-23/IL-17 cytokine axis. Consequently, attempting to classify PsA synovial tissue using established RA-derived scoring systems risks misrepresenting intrinsic disease biology. There is currently no validated, disease-specific histological classification system for PsA, which forces therapeutic decision-making to rely on an empirical, trial-and-error approach rather than underlying target tissue pathobiology. Added value of this studyTo our knowledge, this is the first study to define data-driven, computationally derived synovial pathotypes entirely specific to PsA. By leveraging multi-modal digital pathology and unsupervised machine learning, we deconstructed the PsA synovium into three biologically distinct pathotypes: Dense Myeloid, Fibro-Stromal, and Angio-Lymphoid. We demonstrated that the highly inflammatory PsA microenvironment is distinctly driven by CD138+ plasma cells rather than the CD20+ B cells typically observed in RA. Furthermore, we identified a striking tissue-level divergence: patients with the highly fibrotic, pauci-immune Fibro-Stromal pathotype exhibited the most severe cutaneous psoriasis and demonstrated a trend toward higher failure rates on standard therapies, independent of concurrent osteoarthritis. Crucially, we translated these high-dimensional computational findings into a pragmatic, four-marker diagnostic decision tree (incorporating CD31, CD68, CD138, and picrosirius red). Implications of all the available evidenceThis study establishes that PsA synovial pathology requires a dedicated, disease-specific classification framework. The proposed diagnostic decision tree can be integrated into routine clinical histopathology workflows without the immediate need for advanced spatial or single-cell transcriptomics. Furthermore, the correlation between the Fibro-Stromal pathotype, severe skin disease, and poor joint response to standard therapies provides a biological rationale for stratifying this specific subgroup towards early IL-17 or IL-23 inhibitor intervention alongside conventional synthetic disease-modifying antirheumatic drugs. Ultimately, these novel PsA pathotypes provide the vital staging ground required to design and execute biomarker-stratified, tissue-driven clinical trials, paving the way for precision medicine in PsA.",
+    "category": "Therapeutic Discovery",
+    "source": "medRxiv",
+    "published": "2026-12-16",
+    "updated": "2026-12-16",
+    "primary_category": "rheumatology",
+    "categories": [
+      "rheumatology"
+    ],
+    "links": [
+      {
+        "title": "medRxiv",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.11.06.26367442v2"
+      },
+      {
+        "title": "PDF",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.11.06.26367442v2.full.pdf"
+      }
+    ],
+    "score": 54,
+    "infographic": {
+      "key_insight": "Machine-learning analysis identified three psoriatic arthritis synovial pathotypes—Dense Myeloid, Fibro-Stromal, and Angio-Lymphoid—rather than cancer drug discovery targets.",
+      "clinical_relevance": "These tissue patterns could support future treatment-stratification research in psoriatic arthritis, but are not validated for clinical decision-making.",
+      "method": [
+        "Ultrasound-guided synovial biopsies from 61 patients, including 22 with psoriatic arthritis.",
+        "Multi-modal staining and automated whole-slide quantification of cellular and stromal features.",
+        "Unsupervised hierarchical clustering with clinical and longitudinal treatment-response comparisons."
+      ],
+      "evidence_signal": "Reported treatment-response rates were 44% for Fibro-Stromal, 50% for Dense Myeloid, and 80% for Angio-Lymphoid, described as a trend rather than established predictive performance.",
+      "watch_item": "The small psoriatic arthritis cohort and observational design require independent validation before using pathotypes to guide treatment.",
+      "hashtags": [
+        "#PsoriaticArthritis",
+        "#DigitalPathology",
+        "#MachineLearning",
+        "#SynovialBiopsy",
+        "#PrecisionMedicine"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-16-medrxiv-defining_data_driven_synovial_pathotypes_in_psoriatic_arthritis_through_multi_modal_histol",
+      "paper_title": "Defining data-driven synovial pathotypes in psoriatic arthritis through multi-modal histology and machine learning (The PSYNOVIUM Study)",
+      "paper_date": "2026-12-16",
+      "paper_category": "Therapeutic Discovery",
+      "generated_at": "2026-12-21T16:30:12",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-16-medrxiv-distinct_profiles_of_ghrelin_dysregulation_in_a_cross_sectional_study_of_parkinson_s_disea",
+    "doi": "10.64898/2026.12.15.26370151",
+    "date": "2026-12-16",
+    "title": "Distinct profiles of ghrelin dysregulation in a cross-sectional study of Parkinson's disease, Lewy body dementias, and Alzheimer's disease",
+    "authors": "Austin-Muttitt, K.; David, B.; Sassi, M.; Lirani-Silva, E.; Bailey, L.; Stoneman, J.; Mohamed, B.; Thomas, F.; Donaghy, P.; Yarnall, A. J.; Morgan, A. H.; Davies, J. S.",
+    "abstract": "The development of blood-based biomarkers of age-related neurodegenerative diseases has the potential to rapidly enhance our understanding of disease mechanisms and the development of new therapies where there is significant unmet need. However, readily accessible circulating biomarkers that distinguish neurodegenerative disease states are currently lacking. In this study, we conducted a multi-site clinical trial to determine whether circulating profiles of both the acylated and unacylated isoforms of the stomach hormone, ghrelin, across a baseline fasting timepoint and three post-prandial timepoints (5, 60 and 180 minute) could distinguish Parkinsons disease (PD) from Parkinsons disease dementia (PDD) (primary aim), and whether it distinguishes between similar but distinct dementias, including dementia with Lewy bodies (DLB) and Alzheimers disease (AD) (secondary aim) (ClinicalTrials.gov ID: NCT05381090). 84 participants completed the trial and following quality control, 78 were analysed (17 in PD, 10 in PDD, 17 in DLB, 14 in AD, and 20 in control groups). We report that the acylated to unacylated ghrelin (AG:UAG) ratio was reduced in PDD compared to PD and was linked to cognitive impairment. This finding was validated via pooled analysis with an independent cohort (total 36 in PD, 18 in PDD). Notably, AG:UAG distinguished PDD from DLB and AD; a classification model trained on AG and UAG was 76% accurate in separating PDD from DLB. In summary, circulating ghrelin profiles could help identify individuals at-risk of cognitive decline and stratify PD, PDD and DLB for clinical trials. Excitingly, we suggest the possibility of disease modifying therapies targeting the ghrelin system to slow or prevent cognitive decline in Lewy body disease.",
+    "category": "Target Biology",
+    "source": "medRxiv",
+    "published": "2026-12-16",
+    "updated": "2026-12-16",
+    "primary_category": "neurology",
+    "categories": [
+      "neurology"
+    ],
+    "links": [
+      {
+        "title": "medRxiv",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.12.15.26370151v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.12.15.26370151v1.full.pdf"
+      }
+    ],
+    "score": 54,
+    "infographic": {
+      "key_insight": "A lower acylated-to-unacylated ghrelin ratio distinguished Parkinson’s disease dementia from Parkinson’s disease and was associated with cognitive impairment.",
+      "clinical_relevance": "Ghrelin profiles may support future neurodegenerative disease stratification, but diagnostic use and ghrelin-targeted therapies remain unproven.",
+      "method": [
+        "Multi-site, cross-sectional study of Parkinson’s disease, Parkinson’s disease dementia, Lewy body dementia, Alzheimer’s disease and controls.",
+        "Measured acylated and unacylated ghrelin while fasting and at three post-meal timepoints.",
+        "Evaluated group differences, pooled findings with an independent cohort and tested a classification model."
+      ],
+      "evidence_signal": "The study analysed 78 participants; pooled analysis included 36 Parkinson’s disease and 18 Parkinson’s disease dementia cases, and a ghrelin-based model achieved 76% accuracy separating Parkinson’s disease dementia from dementia with Lewy bodies.",
+      "watch_item": "Small groups and a cross-sectional design limit generalisability and cannot establish prediction of future cognitive decline; this is not an AI cancer drug discovery study.",
+      "hashtags": [
+        "#Ghrelin",
+        "#ParkinsonsDisease",
+        "#LewyBodyDementia",
+        "#Neurodegeneration",
+        "#BiomarkerResearch"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-16-medrxiv-distinct_profiles_of_ghrelin_dysregulation_in_a_cross_sectional_study_of_parkinson_s_disea",
+      "paper_title": "Distinct profiles of ghrelin dysregulation in a cross-sectional study of Parkinson's disease, Lewy body dementias, and Alzheimer's disease",
+      "paper_date": "2026-12-16",
+      "paper_category": "Target Biology",
+      "generated_at": "2026-12-21T16:30:14",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-15-medrxiv-ai_based_analysis_of_perioperative_voice_changes_and_detection_of_postoperative_vocal_fold",
+    "doi": "10.64898/2026.12.13.26370340",
+    "date": "2026-12-15",
+    "title": "AI-based analysis of perioperative voice changes and detection of postoperative vocal fold dysfunction following thyroid and parathyroid surgery: protocol for the RecurrSens prospective longitudinal observational study",
+    "authors": "Kiessler, M.; Fuchtmann, J.; Scala, L.; Lakhal, F. Y.; Berlet, M.; Mikl, A.; Wegener, L.; Wilhelm, D.; Friess, H.; Chiapponi, C.",
+    "abstract": "IntroductionPostoperative vocal fold paralysis is a clinically relevant complication of thyroid and parathyroid surgery. Artificial intelligence (AI)-based voice analysis represents a promising approach for noninvasive detection. However, nonspecific surgery-related voice alterations pose a particular challenge in the perioperative setting, limiting the applicability of models developed using conventional voice disorder datasets. The RecurrSens study aims to establish a clinically characterized perioperative voice dataset to facilitate the development of AI-based diagnostic and prognostic tools tailored to this setting. Methods and analysisRecurrSens is a prospective longitudinal observational study with a planned multicenter expansion. Patients undergoing elective thyroid or parathyroid surgery complete standardized voice recording tasks using a dedicated web application before surgery and on postoperative days 1, 2, and 7. Voice recordings are linked to laryngoscopic findings, patient-reported outcomes, and detailed demographic, clinical, and perioperative data. Participants with postoperative vocal fold paralysis undergo additional weekly voice recordings for 3 months. The study aims to recruit a minimum of 100 participants with postoperative vocal fold paralysis, corresponding to an estimated total sample size of approximately 2,000-3,400 participants. The collected data will support the development and internal evaluation of AI-based models for the detection of postoperative vocal fold paralysis and the prediction of functional recovery. Ethics and disseminationThe study was approved by the Ethics Committee of the Technical University of Munich (2026-194-S-KH). Study findings will be disseminated through national and international scientific conferences and peer-reviewed publications. Controlled scientific reuse of the dataset will be facilitated subject to participant consent and applicable data protection regulations. Trial registrationGerman Clinical Trials Register (DRKS00042144). Strengths and limitations of this studyO_LIThe prospective study design enables the investigation of postoperative vocal fold paralysis against a background of nonspecific surgery-related voice alterations. C_LIO_LIIndividual preoperative baseline recordings and longitudinal assessments support the development of both diagnostic and prognostic voice biomarkers. C_LIO_LIStandardized voice recordings are linked to detailed clinical and perioperative data and laryngoscopic reference findings. C_LIO_LIVariability in recording devices, acoustic environments, and laryngoscopic assessments may introduce additional sources of heterogeneity. C_LIO_LIThe low incidence of postoperative vocal fold paralysis results in substantial class imbalance and necessitates recruitment of a large patient cohort. C_LI",
+    "category": "Clinical Translation",
+    "source": "medRxiv",
+    "published": "2026-12-15",
+    "updated": "2026-12-15",
+    "primary_category": "surgery",
+    "categories": [
+      "surgery"
+    ],
+    "links": [
+      {
+        "title": "medRxiv",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.12.13.26370340v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.12.13.26370340v1.full.pdf"
+      }
+    ],
+    "score": 49,
+    "infographic": {
+      "key_insight": "RecurrSens is a study protocol—not an AI cancer drug discovery study—designed to support AI detection of vocal fold paralysis after thyroid or parathyroid surgery.",
+      "clinical_relevance": "Noninvasive voice analysis could help identify postoperative vocal fold dysfunction and predict recovery, but clinical performance remains unproven.",
+      "method": [
+        "Collect standardized web-app voice recordings before surgery and on postoperative days 1, 2, and 7.",
+        "Link recordings to laryngoscopy, patient-reported outcomes, and clinical and perioperative data.",
+        "Record voices weekly for 3 months in participants with postoperative vocal fold paralysis."
+      ],
+      "evidence_signal": "The planned cohort is approximately 2,000–3,400 participants, targeting at least 100 postoperative paralysis cases for model development and internal evaluation; no performance results are reported.",
+      "watch_item": "Nonspecific surgery-related voice changes may complicate detection, and planned internal evaluation alone will not establish generalizability.",
+      "hashtags": [
+        "#ClinicalAI",
+        "#VoiceAnalysis",
+        "#ThyroidSurgery",
+        "#VocalFoldParalysis",
+        "#StudyProtocol"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-15-medrxiv-ai_based_analysis_of_perioperative_voice_changes_and_detection_of_postoperative_vocal_fold",
+      "paper_title": "AI-based analysis of perioperative voice changes and detection of postoperative vocal fold dysfunction following thyroid and parathyroid surgery: protocol for the RecurrSens prospective longitudinal observational study",
+      "paper_date": "2026-12-15",
+      "paper_category": "Clinical Translation",
+      "generated_at": "2026-12-21T16:30:16",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-16-medrxiv-adsmoe_a_mixture_of_experts_based_transformer_autoencoder_for_discovering_multimodal_alzhe",
+    "doi": "10.64898/2026.11.16.26368224",
+    "date": "2026-12-16",
+    "title": "ADSMoE: A mixture-of-experts-based transformer autoencoder for discovering multimodal Alzheimer's disease subtypes",
+    "authors": "Meng, W.; Pan, J.; Yin, M.; Zhuang, P.; Gong, K.; Lin, M.; Xu, J.; Burns, M.; Wu, Y.; Yin, R.",
+    "abstract": "INTRODUCTIONAlzheimers disease (AD) exhibits substantial biological and clinical heterogeneity, posing critical challenges for advancing precision medicine. Existing data-driven approaches often rely on modality-specific clustering or predefined biomarker trajectories, limiting their ability to discover disease subtypes from incomplete, heterogeneous real-world data. METHODSIn this study, we introduce ADSMoE, a mixture-of-experts (MoE)-based multimodal representation learning framework that jointly identifies AD subtypes while accommodating incomplete modality combinations. ADSMoE integrates a Fleximodal MoE encoder with a novel subtype-specific MoE decoder to capture complementary disease characteristics through expert specialization. Using data from 6,771 participants across three independent cohorts, we trained ADSMoE on ADNI and externally validated subtypes in NACC and UKB without model retraining. RESULTSADSMoE identified four AD subtypes with distinct neuroimaging patterns, genetic and proteomic associations, and clinical characteristics. Subtype 1 showed relative cortical preservation and lower p-tau despite high cardiovascular comorbidity. Subtype 2 was oldest, with occipital preservation. Subtype 3 had the highest polygenic risk, widespread atrophy, and greatest cognitive impairment. Subtype 4 showed temporal sparing, parietal-occipital reductions, higher smoking and psychiatric histories, and lower Apo C-I/CEA16. Genetic associations included BIN1 and FRMD4A, while protein associations included STAU1, DCC, and VTI1A. Benchmarking analyses demonstrated robust subtype discovery. External validation showed consistent clinical profiles and genotype differences in NACC and overlapping genetic and proteomic signals in UKB. DISCUSSIONADSMoE advances AD subtyping by uncovering biologically and clinically meaningful AD heterogeneity from incomplete multimodal data, providing a scalable framework for disease stratification, biomarker discovery, and future precision medicine applications in AD.",
+    "category": "Target Biology",
+    "source": "medRxiv",
+    "published": "2026-12-16",
+    "updated": "2026-12-16",
+    "primary_category": "health informatics",
+    "categories": [
+      "health informatics"
+    ],
+    "links": [
+      {
+        "title": "medRxiv",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.11.16.26368224v2"
+      },
+      {
+        "title": "PDF",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.11.16.26368224v2.full.pdf"
+      }
+    ],
+    "score": 46,
+    "infographic": {
+      "key_insight": "ADSMoE identified four Alzheimer's disease subtypes with distinct brain imaging, molecular, and clinical profiles; this study concerns disease stratification, not cancer drug discovery.",
+      "clinical_relevance": "The subtypes may inform future biomarker research and precision medicine, but clinical utility remains unestablished.",
+      "method": [
+        "Learns multimodal representations using a mixture-of-experts transformer autoencoder.",
+        "Accommodates incomplete modality combinations with a Fleximodal encoder.",
+        "Uses a subtype-specific decoder to capture complementary disease characteristics."
+      ],
+      "evidence_signal": "Across 6,771 participants in three cohorts, ADSMoE was trained on ADNI and externally validated in NACC and UKB without retraining, showing consistent clinical profiles and overlapping molecular signals.",
+      "watch_item": "External validation supports reproducibility, but prospective studies are needed to establish whether subtype assignment improves clinical decisions or outcomes.",
+      "hashtags": [
+        "#AlzheimersResearch",
+        "#DiseaseSubtyping",
+        "#MultimodalAI",
+        "#MixtureOfExperts",
+        "#BiomarkerDiscovery"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-16-medrxiv-adsmoe_a_mixture_of_experts_based_transformer_autoencoder_for_discovering_multimodal_alzhe",
+      "paper_title": "ADSMoE: A mixture-of-experts-based transformer autoencoder for discovering multimodal Alzheimer's disease subtypes",
+      "paper_date": "2026-12-16",
+      "paper_category": "Target Biology",
+      "generated_at": "2026-12-21T16:30:18",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-16-medrxiv-health_insurance_migration_and_social_inequalities_in_cervical_and_breast_cancer_screening",
+    "doi": "10.64898/2026.12.15.26370544",
+    "date": "2026-12-16",
+    "title": "Health insurance, migration, and social inequalities in cervical and breast cancer screening among Colombian women: A cross-sectional analysis of the 2025 National Demographic and Health Survey",
+    "authors": "Galvis-Acevedo, S.; Londono-Gallego, J. L.; Jaramillo-Aguirre, L. S.",
+    "abstract": "Cervical and breast cancer screening coverage in Colombia remains below international targets, and little is known about how health insurance, Venezuelan migration, armed-conflict victimization, and disability shape access at the national level. We analyzed data from the 2025 Colombian National Demographic and Health Survey (ENDS 2025), a nationally representative household survey conducted between May 2024 and January 2025. For cervical screening, we included women aged 25-65 years who had initiated vaginal sexual intercourse and had not undergone hysterectomy (n = 25,067); for mammography, we included women aged 50-69 years (n = 16,750). The outcomes were not being up to date with cervical screening (no cytology, human papillomavirus test, or visual inspection within the past three years) and having no mammogram within the past three years. We estimated weighted prevalences and prevalence ratios (PRs) using Poisson regression, accounting for the complex survey design. Overall, 20.4% (95% CI: 19.1-21.8) of women were not up to date with cervical screening, and 42.4% (95% CI: 39.8-45.0) had no recent mammogram. In adjusted analyses, being uninsured (PR 1.91; 95% CI: 1.61-2.27) and being enrolled in the subsidized insurance scheme (PR 1.27; 1.17-1.37) were associated with not being up to date with cervical screening, as were being born in Venezuela (PR 1.27; 1.09-1.49), having no schooling or only primary education (PR 1.63; 1.47-1.81), and self-identifying as Indigenous (PR 1.24; 1.09-1.41). The gap among migrant women depended on the insurance scheme: it was not observed among women in the contributory scheme (PR 0.94; 0.55-1.59), but it was present among those in the subsidized scheme (PR 1.26; 1.04-1.53) and among uninsured women (PR 1.45; 1.09-1.92). A similar pattern was observed for mammography (uninsured, PR 1.66; 1.43-1.92; born in Venezuela, PR 1.17; 1.02-1.34). Armed-conflict victimization and disability were not independently associated with either outcome. Inequalities in cancer screening in Colombia follow the structure of the health insurance system and overlap with migration status, education, and ethnicity. Expanding effective health insurance enrollment among Venezuelan migrant women and strengthening organized screening within the subsidized scheme could reduce these gaps.",
+    "category": "Target Biology",
+    "source": "medRxiv",
+    "published": "2026-12-16",
+    "updated": "2026-12-16",
+    "primary_category": "public and global health",
+    "categories": [
+      "public and global health"
+    ],
+    "links": [
+      {
+        "title": "medRxiv",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.12.15.26370544v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.12.15.26370544v1.full.pdf"
+      }
+    ],
+    "score": 46,
+    "infographic": {
+      "key_insight": "In Colombia, gaps in cervical and breast cancer screening were associated with insurance coverage and Venezuelan birth, with additional cervical screening inequalities by education and Indigenous identity.",
+      "clinical_relevance": "These findings may inform efforts to improve equitable screening access; this study concerns population health, not AI or cancer drug discovery.",
+      "method": [
+        "Cross-sectional analysis of the nationally representative ENDS 2025 household survey.",
+        "Included 25,067 women eligible for cervical screening and 16,750 women aged 50–69 for mammography.",
+        "Estimated weighted prevalences and adjusted prevalence ratios using survey-design-aware Poisson regression."
+      ],
+      "evidence_signal": "Overall, 20.4% were not up to date with cervical screening and 42.4% had no mammogram within three years; uninsured women had higher adjusted prevalences of these outcomes (PR 1.91 and 1.66, respectively).",
+      "watch_item": "Cross-sectional associations do not establish causality, and the survey's three-year outcome windows should not be interpreted as clinical screening recommendations.",
+      "hashtags": [
+        "#CancerScreening",
+        "#HealthEquity",
+        "#Colombia",
+        "#HealthInsurance",
+        "#MigrantHealth"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-16-medrxiv-health_insurance_migration_and_social_inequalities_in_cervical_and_breast_cancer_screening",
+      "paper_title": "Health insurance, migration, and social inequalities in cervical and breast cancer screening among Colombian women: A cross-sectional analysis of the 2025 National Demographic and Health Survey",
+      "paper_date": "2026-12-16",
+      "paper_category": "Target Biology",
+      "generated_at": "2026-12-21T16:30:21",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-16-medrxiv-who_actually_has_cancer_a_machine_learning_phenotype_for_accurate_identification_of_cancer",
+    "doi": "10.64898/2026.12.15.26370557",
+    "date": "2026-12-16",
+    "title": "Who actually has cancer?: A machine learning phenotype for accurate identification of cancer cases in the EHR",
+    "authors": "Lash, S.; Baggett, C. D.; Zipple, I. W.; Reeder-Hayes, K.; Wood, W. A.; Fuchs, J.; Leese, P. J.; Nag, S.; Oyinbo, A.; Nandahakumar, S.; Johnson, C. T.; Critchley, C.; Elston Lafata, J.; Troester, M. A.; Krishnamurthy, A.; Thompson, C. A.; Pfaff, E.",
+    "abstract": "ObjectiveComputable phenotyping is widely used to identify patient cohorts in clinical data, but simple approaches (e.g., ICD-10 code matching) are unreliable for cancer, given its heterogeneity and a high frequency of spurious codes in patient records. Manually abstracted cancer registries offer accurate case ascertainment but suffer from reporting lag and incomplete EHR linkage, limiting their use for timely research. We developed and validated a cancer-type-agnostic machine learning phenotype that accurately identifies active cancer cases from EHR data alone, without registry data at the point of use. Materials and MethodsUsing linked data from the UNC Health EHR, a UNC hospital-based cancer registry, and the North Carolina Central Cancer Registry, we built a Positive Class of registry-confirmed cancer cases (12,537 episodes; 12,195 patients) across 11 cancer types and a Negative Class of patients with cancer ICD-10 codes but no registry entry (13,890 episodes; 9,992 patients). EHR-derived features capturing utilization, treatment, and EHR density metrics trained an XGBoost classifier on a 70/15/15 patient-level split, evaluated by AUROC, precision, recall, and F1 score. ResultsThe model achieved an AUROC of 0.92, precision of 0.81, recall of 0.86, and F1 score of 0.83 on the held-out test set. Cancer-related healthcare utilization and EHR density index (drug and procedure residual) features contributed most to classification. ConclusionThis EHR-only phenotype accurately identifies cancer cases without registry dependence and offers a scalable tool for trial recruitment, cohort identification, and cancer surveillance.",
+    "category": "Precision Oncology",
+    "source": "medRxiv",
+    "published": "2026-12-16",
+    "updated": "2026-12-16",
+    "primary_category": "health informatics",
+    "categories": [
+      "health informatics"
+    ],
+    "links": [
+      {
+        "title": "medRxiv",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.12.15.26370557v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.12.15.26370557v1.full.pdf"
+      }
+    ],
+    "score": 46,
+    "infographic": {
+      "key_insight": "An EHR-only machine learning phenotype identified active cancer cases across 11 cancer types; the study concerns case identification, not drug discovery.",
+      "clinical_relevance": "The approach could support research cohort identification, trial recruitment, and cancer surveillance without requiring registry data at deployment.",
+      "method": [
+        "Linked UNC Health EHR data with hospital and state cancer registries to define training labels.",
+        "Trained XGBoost using healthcare utilization, treatment, and EHR density features.",
+        "Used a 70/15/15 patient-level training, validation, and test split."
+      ],
+      "evidence_signal": "Among 26,427 episodes, held-out testing yielded AUROC 0.92, precision 0.81, recall 0.86, and F1 0.83.",
+      "watch_item": "External validation is needed, and patients labeled negative because they lacked registry entries may include unrecorded cancer cases.",
+      "hashtags": [
+        "#PrecisionOncology",
+        "#MachineLearning",
+        "#CancerResearch",
+        "#EHR",
+        "#ComputablePhenotyping"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-16-medrxiv-who_actually_has_cancer_a_machine_learning_phenotype_for_accurate_identification_of_cancer",
+      "paper_title": "Who actually has cancer?: A machine learning phenotype for accurate identification of cancer cases in the EHR",
+      "paper_date": "2026-12-16",
+      "paper_category": "Precision Oncology",
+      "generated_at": "2026-12-21T16:30:24",
       "generator": "openai"
     }
   },
@@ -130,22 +448,22 @@
         "url": "https://www.medrxiv.org/content/10.64898/2026.12.13.26370352v1.full.pdf"
       }
     ],
-    "score": 46,
+    "score": 41,
     "infographic": {
-      "key_insight": "PORTO-AD describes a memory-care cohort integrating structured research data and biobanking into routine care without a dedicated research grant—not AI cancer drug discovery.",
-      "clinical_relevance": "The cohort provides infrastructure for studying cognitive disorders and neurodegenerative disease in a Brazilian secondary-care setting.",
+      "key_insight": "PORTO-AD demonstrates that structured aging and neurodegeneration research data and biobanking can be embedded in routine memory care without a dedicated research grant.",
+      "clinical_relevance": "The cohort supports research on patients reaching specialist cognitive care in southern Brazil, rather than AI-driven cancer drug discovery.",
       "method": [
-        "Consecutive enrollment of adult patients attending a Porto Alegre memory service.",
-        "Routine cognitive, functional and clinical assessments linked to neuropsychological, imaging and biospecimen datasets.",
-        "Structured follow-up planned at 3 and 5 years after baseline."
+        "Consecutive enrollment of adults attending a secondary-care memory service.",
+        "Routine cognitive, functional and clinical assessments linked to imaging and biospecimen repositories.",
+        "Structured follow-up planned at 3 and 5 years."
       ],
-      "evidence_signal": "The abstract reports baseline enrollment of 547 participants, with MRI for 248, amyloid PET for 130, blood samples for 126 and cerebrospinal fluid for 12.",
-      "watch_item": "The single-center, predominantly White and highly educated cohort may not represent Brazil’s broader population; longitudinal outcomes are not yet reported.",
+      "evidence_signal": "The abstract reports 547 participants at baseline, with MRI for 248, amyloid PET for 130, blood samples for 126 and cerebrospinal fluid for 12.",
+      "watch_item": "Generalizability is limited by the single private-service setting and a predominantly White, highly educated cohort; longitudinal outcomes are not yet reported.",
       "hashtags": [
         "#PORTOAD",
         "#Neurodegeneration",
-        "#CognitiveAging",
-        "#CohortResearch",
+        "#MemoryCare",
+        "#LongitudinalResearch",
         "#Biobanking"
       ],
       "model": "gpt-6.1-sol",
@@ -154,113 +472,7 @@
       "paper_title": "Cohort profile: the Porto Alegre Longitudinal Study of Aging and Neurodegenerative Diseases (PORTO-AD), a self-sustained research cohort in memory care, southern Brazil",
       "paper_date": "2026-12-15",
       "paper_category": "Target Biology",
-      "generated_at": "2026-12-20T13:00:06",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-12-15-medrxiv-ai_based_analysis_of_perioperative_voice_changes_and_detection_of_postoperative_vocal_fold",
-    "doi": "10.64898/2026.12.13.26370340",
-    "date": "2026-12-15",
-    "title": "AI-based analysis of perioperative voice changes and detection of postoperative vocal fold dysfunction following thyroid and parathyroid surgery: protocol for the RecurrSens prospective longitudinal observational study",
-    "authors": "Kiessler, M.; Fuchtmann, J.; Scala, L.; Lakhal, F. Y.; Berlet, M.; Mikl, A.; Wegener, L.; Wilhelm, D.; Friess, H.; Chiapponi, C.",
-    "abstract": "Introduction Postoperative vocal fold paralysis is a clinically relevant complication of thyroid and parathyroid surgery. Artificial intelligence (AI)-based voice analysis represents a promising approach for noninvasive detection. However, nonspecific surgery-related voice alterations pose a particular challenge in the perioperative setting, limiting the applicability of models developed using conventional voice disorder datasets. The RecurrSens study aims to establish a clinically characterized perioperative voice dataset to facilitate the development of AI-based diagnostic and prognostic tools tailored to this setting. Methods and analysis RecurrSens is a prospective longitudinal observational study with a planned multicenter expansion. Patients undergoing elective thyroid or parathyroid surgery complete standardized voice recording tasks using a dedicated web application before surgery and on postoperative days 1, 2, and 7. Voice recordings are linked to laryngoscopic findings, patient-reported outcomes, and detailed demographic, clinical, and perioperative data. Participants with postoperative vocal fold paralysis undergo additional weekly voice recordings for 3 months. The study aims to recruit a minimum of 100 participants with postoperative vocal fold paralysis, corresponding to an estimated total sample size of approximately 2,000-3,400 participants. The collected data will support the development and internal evaluation of AI-based models for the detection of postoperative vocal fold paralysis and the prediction of functional recovery. Ethics and dissemination The study was approved by the Ethics Committee of the Technical University of Munich (2026-194-S-KH). Study findings will be disseminated through national and international scientific conferences and peer-reviewed publications. Controlled scientific reuse of the dataset will be facilitated subject to participant consent and applicable data protection regulations. Trial registration German Clinical Trials Register (DRKS00042144).",
-    "category": "Precision Oncology",
-    "source": "medRxiv",
-    "published": "2026-12-15",
-    "updated": "2026-12-15",
-    "primary_category": "surgery",
-    "categories": [
-      "surgery"
-    ],
-    "links": [
-      {
-        "title": "medRxiv",
-        "url": "https://www.medrxiv.org/content/10.64898/2026.12.13.26370340v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://www.medrxiv.org/content/10.64898/2026.12.13.26370340v1.full.pdf"
-      }
-    ],
-    "score": 46,
-    "infographic": {
-      "key_insight": "RecurrSens is a study protocol to build a perioperative voice dataset for AI detection of vocal fold paralysis after thyroid or parathyroid surgery, not cancer drug discovery.",
-      "clinical_relevance": "AI-based voice analysis could support noninvasive detection of postoperative vocal fold dysfunction and prediction of recovery.",
-      "method": [
-        "Prospective longitudinal observational study with planned multicenter expansion.",
-        "Web-based voice recordings before surgery and on postoperative days 1, 2, and 7, linked to laryngoscopy and clinical data.",
-        "Additional weekly recordings for 3 months in participants with postoperative vocal fold paralysis."
-      ],
-      "evidence_signal": "The protocol targets at least 100 participants with postoperative vocal fold paralysis among approximately 2,000–3,400 participants for model development and internal evaluation; no performance results are reported.",
-      "watch_item": "Nonspecific surgery-related voice changes may complicate detection, and diagnostic performance remains unestablished.",
-      "hashtags": [
-        "#MedicalAI",
-        "#VoiceAnalysis",
-        "#ThyroidSurgery",
-        "#VocalFoldParalysis",
-        "#StudyProtocol"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-15-medrxiv-ai_based_analysis_of_perioperative_voice_changes_and_detection_of_postoperative_vocal_fold",
-      "paper_title": "AI-based analysis of perioperative voice changes and detection of postoperative vocal fold dysfunction following thyroid and parathyroid surgery: protocol for the RecurrSens prospective longitudinal observational study",
-      "paper_date": "2026-12-15",
-      "paper_category": "Precision Oncology",
-      "generated_at": "2026-12-20T13:00:08",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-12-14-medrxiv-causal_machine_learning_for_radiation_risk_estimation_a_proof_of_principle_application_to",
-    "doi": "10.1101/2025.09.03.25335009",
-    "date": "2026-12-14",
-    "title": "Causal Machine Learning for Radiation Risk Estimation: A Proof-of-Principle Application to Mortality in Japanese Atomic-Bomb Survivors",
-    "authors": "Shuryak, I.; Liu, Z.; Wang, E.; Wang, J.; Wu, X.; Ullrich, R. L.; Brenner, A. V.; Misumi, M.; Brenner, D. J.",
-    "abstract": "The Life Span Study (LSS) of Japanese atomic-bomb survivors has been analyzed extensively, with persistent uncertainty at low radiation doses. Most analyses use regression models with prespecified parametric dose-response relations, such as linear, linear-quadratic, threshold, or hormesis. Modern flexible causal machine learning (CML), such as Causal Forest Double/Debiased Machine Learning (CF-DML), aims to estimate causal effects without reliance on a prespecified parametric dose-response form. As a proof of principle and, to our knowledge, the first application of CML in radiation epidemiology, we apply CF-DML to all-cause and solid cancer mortality in the public LSS person-year dataset, comparing it to a Poisson generalized linear model (GLM), the fields established parametric benchmark. For both endpoints, conditional on identification assumptions, the CF-DML analysis supports an increase in mortality over the full dose range. For example, the average treatment effect at 1 Gy versus zero dose was 0.191 on the log-rate scale (approximate bootstrap range 0.144 to 0.238), which is compatible in magnitude with Poisson-based parametric analyses of this dataset. By contrast, no statistically significant increase in all-cause mortality was detected at doses below 0.05 Gy (50 mGy). We report extensive sensitivity and refutation analyses characterizing how the estimates respond to potential unmeasured confounding. CF-DML and the Poisson GLM showed broadly comparable overall susceptibility to confounding, with complementary strengths: under scenarios that injected dose-mortality confounding, neither approach was uniformly less biased, while the Poisson GLM was more stable under covariate omission. This study suggests that CF-DML analysis is tractable and useful for large-scale radiation databases, with particular potential advantages for the richer, multimodal datasets that are becoming increasingly available in radiation epidemiology. We emphasize that these CML approaches are not designed to validate or disprove any particular dose-response model such as linear no-threshold, linear-quadratic, or hormesis; rather, CML represents a new complementary approach that may reduce reliance on any single prespecified parametric dose-response model.",
-    "category": "Precision Oncology",
-    "source": "medRxiv",
-    "published": "2026-12-14",
-    "updated": "2026-12-14",
-    "primary_category": "epidemiology",
-    "categories": [
-      "epidemiology"
-    ],
-    "links": [
-      {
-        "title": "medRxiv",
-        "url": "https://www.medrxiv.org/content/10.1101/2025.09.03.25335009v2"
-      },
-      {
-        "title": "PDF",
-        "url": "https://www.medrxiv.org/content/10.1101/2025.09.03.25335009v2.full.pdf"
-      }
-    ],
-    "score": 41,
-    "infographic": {
-      "key_insight": "In a proof-of-principle radiation epidemiology study—not cancer drug discovery—causal machine learning supported increased mortality across the full radiation-dose range, conditional on causal identification assumptions.",
-      "clinical_relevance": "The approach may complement population-level radiation risk estimation, but does not establish individual treatment guidance or a safe low-dose threshold.",
-      "method": [
-        "Applied Causal Forest Double/Debiased Machine Learning to public Japanese atomic-bomb survivor person-year data.",
-        "Compared all-cause and solid cancer mortality estimates with a Poisson generalized linear model.",
-        "Evaluated sensitivity to unmeasured confounding and covariate omission."
-      ],
-      "evidence_signal": "The reported average effect at 1 Gy versus zero dose was 0.191 on the log-rate scale (approximate bootstrap range: 0.144–0.238); no statistically significant all-cause mortality increase was detected below 50 mGy.",
-      "watch_item": "Observational causal estimates depend on identification assumptions; neither method was uniformly less biased under injected confounding, and low-dose nonsignificance does not establish absence of risk.",
-      "hashtags": [
-        "#CausalMachineLearning",
-        "#RadiationEpidemiology",
-        "#CancerMortality",
-        "#RadiationRisk",
-        "#LifeSpanStudy"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-14-medrxiv-causal_machine_learning_for_radiation_risk_estimation_a_proof_of_principle_application_to",
-      "paper_title": "Causal Machine Learning for Radiation Risk Estimation: A Proof-of-Principle Application to Mortality in Japanese Atomic-Bomb Survivors",
-      "paper_date": "2026-12-14",
-      "paper_category": "Precision Oncology",
-      "generated_at": "2026-12-20T13:00:10",
+      "generated_at": "2026-12-21T16:30:26",
       "generator": "openai"
     }
   }

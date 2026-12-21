@@ -1,0 +1,267 @@
+[
+  {
+    "id": "2026-12-14-medrxiv-flahyrecovery_is_an_ai_gene_expression_based_immune_profiling_biomarker_for_decision_suppo",
+    "doi": "10.64898/2026.11.12.26367994",
+    "date": "2026-12-14",
+    "title": "FlahyRecovery is an AI & gene expression based immune profiling biomarker for decision support in precision oncology",
+    "authors": "Singh, P.; No Last Name, S.; Mason, C.; Singh, J.",
+    "abstract": "BackgroundAccurate characterization of the tumor microenvironment (TME) is crucial for inferring tumor biology, subsequent tumor behavior, and predicting therapeutic response. Current characterization methods are inadequate in capturing the complexity of immune signaling networks, hindering robust clinical decision making. To address this, we have developed FlahyRecovery - an artificial intelligence (AI) and gene expression based immune profiling biomarker, implemented via a supervised classification machine learning model, that integrates response prediction and prognostic insights to personalize treatment design, particularly immunotherapy. MethodsGene expression data of 7424 tumor specimens across 14 cancers was annotated specimen wise into three immune subtypes: Elevated Immunity (Hot) with high cytotoxic T-cell infiltration, Suppressed Immunity (Cold) marked by immune exclusion and stromal dominance, and Moderate Immunity (Intermediate) exhibiting mixed features. Following annotation validation, an AI model was trained and tested on the annotated data to classify new tumor specimens into the three immune subtypes - Elevated Immunity (Hot), Suppressed Immunity (Cold) and Moderate Immunity (Intermediate) based on the expression of a panel of 1275 genes involved in immune cell signaling and immune signal transduction. ResultsIn a multi-tumor validation cohort (N=1337), the subtyping model showed a sensitivity of 79%, a specificity of 89%, and a one-vs-rest AUC of 0.93. Elevated Immunity tumors correlated with prolonged survival and immunotherapy response, while Suppressed Immunity tumors correlated with treatment resistance and need for combination therapy. ConclusionArtificial intelligence can be effectively used to process tumor biology digitized via next-generation sequencing, to accurately mark the TME from an immunological perspective. Its clinical utility is in identifying patients who can benefit from immunotherapies, identifying treatment resistance mechanisms, and informing combination treatment regimes.",
+    "category": "Precision Oncology",
+    "source": "medRxiv",
+    "published": "2026-12-14",
+    "updated": "2026-12-14",
+    "primary_category": "oncology",
+    "categories": [
+      "oncology"
+    ],
+    "links": [
+      {
+        "title": "medRxiv",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.11.12.26367994v2"
+      },
+      {
+        "title": "PDF",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.11.12.26367994v2.full.pdf"
+      }
+    ],
+    "score": 87,
+    "infographic": {
+      "key_insight": "FlahyRecovery uses AI and gene expression to classify tumors into three immune subtypes for precision oncology decision support, rather than drug discovery.",
+      "clinical_relevance": "Immune subtyping may help inform immunotherapy research and treatment planning, but reported associations do not establish treatment benefit.",
+      "method": [
+        "Annotated 7,424 tumor specimens across 14 cancers as Elevated, Suppressed, or Moderate Immunity.",
+        "Trained a supervised classifier using expression of 1,275 immune-related genes.",
+        "Evaluated subtype classification in a multi-tumor validation cohort."
+      ],
+      "evidence_signal": "In 1,337 validation specimens, the model achieved 79% sensitivity, 89% specificity, and a one-vs-rest AUC of 0.93; Elevated Immunity was associated with longer survival and immunotherapy response.",
+      "watch_item": "The abstract does not establish prospective clinical utility or demonstrate that model-guided treatment improves patient outcomes.",
+      "hashtags": [
+        "#PrecisionOncology",
+        "#TumorMicroenvironment",
+        "#Immunotherapy",
+        "#GeneExpression",
+        "#AIInOncology"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-14-medrxiv-flahyrecovery_is_an_ai_gene_expression_based_immune_profiling_biomarker_for_decision_suppo",
+      "paper_title": "FlahyRecovery is an AI & gene expression based immune profiling biomarker for decision support in precision oncology",
+      "paper_date": "2026-12-14",
+      "paper_category": "Precision Oncology",
+      "generated_at": "2026-12-20T13:00:02",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-15-medrxiv-oncoite_machine_learning_to_predict_personalized_treatment_outcomes_in_advanced_non_small",
+    "doi": "10.64898/2026.12.14.26369855",
+    "date": "2026-12-15",
+    "title": "OncoITE: Machine learning to predict personalized treatment outcomes in advanced non-small cell lung cancer",
+    "authors": "Schweisthal, J.; Ciora, O.-A.; Frauen, D.; Kurz, C.; Dowling, O.; Pattipaka, T.; Feuerriegel, S.",
+    "abstract": "Advanced non-small cell lung cancer (aNSCLC) is characterized by substantial clinical, pathological, and genomic heterogeneity, making personalized treatment strategies necessary to optimize patient outcomes. Yet, it is often unclear which treatment strategy will have the best predicted treatment outcome. Machine learning (ML) has strong potential in the challenge of predicting treatment outcomes in aNSCLC. Here, we develop OncoITE, a machine learning framework to predict individual-level treatment effects in aNSCLC. Methodologically, OncoITE predicts individual-level treatment effects by generating counterfactual predictions of time-to-next-treatment (TTNT) and overall survival (OS) across first-line treatment strategies, including chemotherapy, immunotherapy, targeted therapy, and combination regimens. OncoITE combines treatment-specific random survival forests within a T-learner architecture to account for heterogeneity in the treatment response across demographic, clinical, pathological, and genomic factors, thereby predicting the relative effectiveness of various treatment options for different endpoints. We applied OncoITE to a deidentified US-based NSCLC clinicogenomic database comprising real-world data from patients with aNSCLC (N = 9, 812). In a model-based analysis, patients whose observed first-line treatment was concordant with the OncoITE-selected treatment strategy showed a higher predicted TTNT under the observed treatment than discordant patients (median 332.3 vs. 187.2 days; difference 145.1 days; p < 0.001). A model-based counterfactual evaluation suggests that, compared to era-averaged 2013-2020 treatment practice, OncoITE-selected treatment strategies were estimated to increase the median predicted TTNT by 29.7%, corresponding to 67.5 days. OncoITE also identified patient clinical and molecular characteristics associated with differences in predicted benefit across treatment strategies. These findings suggest that OncoITE can provide personalized predictions of treatment outcomes and generate hypotheses about treatment effect heterogeneity, including mutation-specific treatment effectiveness and predictive biomarkers for identifying clinically relevant subgroups for further study. Legal noticeThis manuscript, including contributions from Novartis International AG, presents a new machine learning framework for analyzing patient heterogeneity, predictive biomarker discovery, and generating hypotheses about treatment effect heterogeneity in cancer. It does not constitute clinical advice, validated clinical treatment recommendations, or evidence, and should not be interpreted as supporting off-label therapeutic use. Any clinical application, implementation, or use would require independent external validation, prospective clinical evaluation, and appropriate medical, regulatory, and compliance review.",
+    "category": "Target Biology",
+    "source": "medRxiv",
+    "published": "2026-12-15",
+    "updated": "2026-12-15",
+    "primary_category": "health informatics",
+    "categories": [
+      "health informatics"
+    ],
+    "links": [
+      {
+        "title": "medRxiv",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.12.14.26369855v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.12.14.26369855v1.full.pdf"
+      }
+    ],
+    "score": 78,
+    "infographic": {
+      "key_insight": "OncoITE predicts personalized outcomes across first-line treatments for advanced non-small cell lung cancer, generating hypotheses about which patients may benefit from different strategies.",
+      "clinical_relevance": "The framework may inform future treatment-personalization research, but its predicted benefits are not established clinical improvements.",
+      "method": [
+        "Combines treatment-specific random survival forests in a T-learner architecture.",
+        "Generates counterfactual predictions of time-to-next-treatment and overall survival.",
+        "Uses demographic, clinical, pathological and genomic characteristics."
+      ],
+      "evidence_signal": "In real-world data from 9,812 patients, model-based evaluation estimated a 29.7% increase in median predicted time-to-next-treatment (67.5 days) versus era-averaged 2013–2020 treatment practice.",
+      "watch_item": "Observational counterfactual estimates may be affected by confounding and require prospective validation before clinical use.",
+      "hashtags": [
+        "#OncoITE",
+        "#NSCLC",
+        "#MachineLearning",
+        "#PrecisionOncology",
+        "#RealWorldData"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-15-medrxiv-oncoite_machine_learning_to_predict_personalized_treatment_outcomes_in_advanced_non_small",
+      "paper_title": "OncoITE: Machine learning to predict personalized treatment outcomes in advanced non-small cell lung cancer",
+      "paper_date": "2026-12-15",
+      "paper_category": "Target Biology",
+      "generated_at": "2026-12-20T13:00:04",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-15-medrxiv-cohort_profile_the_porto_alegre_longitudinal_study_of_aging_and_neurodegenerative_diseases",
+    "doi": "10.64898/2026.12.13.26370352",
+    "date": "2026-12-15",
+    "title": "Cohort profile: the Porto Alegre Longitudinal Study of Aging and Neurodegenerative Diseases (PORTO-AD), a self-sustained research cohort in memory care, southern Brazil",
+    "authors": "Borelli, W. V.; Bieger, A.; Senger, J. E.; Palmeira, A. L. R.; Haubrich, C. H.; da Silva, T. M.; Kochhann, R.; Dagnino, M.; Telo, B. J.; Zimmer, E. R.; Rosa-Neto, P.; Nasi, L. A.; Martins, S. C. O.",
+    "abstract": "PurposeThe Porto Alegre Longitudinal Study of Aging and Neurodegenerative Diseases (PORTO-AD) was established to test whether structured, harmonisable, longitudinal research data and biobanking can be generated within routine secondary care for cognitive disorders, without a dedicated research grant. ParticipantsPORTO-AD is based at the Memory Center of Hospital Moinhos de Vento, a philanthropic, private secondary-care service in Porto Alegre, southern Brazil. All patients aged 18 years or older seen since the service opened in October 2023 are enrolled. As of 28 October 2026, 547 participants had been enrolled (mean age 70.7 years; 66% women; median 16 years of schooling; 95% White ancestry). Assessment is embedded in the clinical pathway and includes cognitive and functional screening (MMSE, MoCA, QDRS and FAQ), vascular risk factors and comorbidities, diagnosis, and additional datasets that comprise a neuropsychological battery (n=176), an imaging repository (MRI n=248; amyloid PET n=130) and a biorepository of blood (n=126) and cerebrospinal fluid (n=12). Findings to dateThe cohort is reported at baseline. The syndromic spectrum is mostly mild cognitive impairment and dementia, with a frequent vascular risk profile. As a realised proof of concept, the Brazilian-Portuguese QDRS was validated within the cohort and entered routine screening in April 2026. Future plansStructured follow-up waves are planned at 3 and 5 years after baseline, conducted by a clinical fellow within routine care. The cohort is open to collaboration and harmonisation; de-identified data and samples are available on request, subject to ethics approval and a transfer agreement. RegistrationResearch Ethics Committee of Hospital Moinhos de Vento, #6.308.735 (CAAE 73731323.7.0000.5330). Strengths and limitations of this studyO_LIConsecutive enrolment of every patient referred to a secondary-care memory service removes the volunteer selection of research-clinic cohorts and describes who actually reaches specialist cognitive care in a middle-income country. C_LIO_LIData collection is embedded in routine care through a structured case-report form based on the NACC Uniform Data Set v3, with adjudicated syndromic, a biorepository of blood and CSF based on the TRIAD cohort, and clinical neuroimaging. C_LIO_LIThe cohort is self-sustained, without a dedicated research grant, so the model is replicable in similar secondary-care settings. C_LIO_LIThe service is private-pay and single-site, so the sample is highly educated and predominantly of self-reported White ancestry, limiting generalisation to the public system and to admixed, low-education populations. C_LIO_LIComplementary investigations and the Clinical Dementia Rating are obtained on clinical indication, so biomarker and staging data are not missing at random, and no follow-up wave has yet been completed. C_LI",
+    "category": "Target Biology",
+    "source": "medRxiv",
+    "published": "2026-12-15",
+    "updated": "2026-12-15",
+    "primary_category": "neurology",
+    "categories": [
+      "neurology"
+    ],
+    "links": [
+      {
+        "title": "medRxiv",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.12.13.26370352v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.12.13.26370352v1.full.pdf"
+      }
+    ],
+    "score": 46,
+    "infographic": {
+      "key_insight": "PORTO-AD describes a memory-care cohort integrating structured research data and biobanking into routine care without a dedicated research grant—not AI cancer drug discovery.",
+      "clinical_relevance": "The cohort provides infrastructure for studying cognitive disorders and neurodegenerative disease in a Brazilian secondary-care setting.",
+      "method": [
+        "Consecutive enrollment of adult patients attending a Porto Alegre memory service.",
+        "Routine cognitive, functional and clinical assessments linked to neuropsychological, imaging and biospecimen datasets.",
+        "Structured follow-up planned at 3 and 5 years after baseline."
+      ],
+      "evidence_signal": "The abstract reports baseline enrollment of 547 participants, with MRI for 248, amyloid PET for 130, blood samples for 126 and cerebrospinal fluid for 12.",
+      "watch_item": "The single-center, predominantly White and highly educated cohort may not represent Brazil’s broader population; longitudinal outcomes are not yet reported.",
+      "hashtags": [
+        "#PORTOAD",
+        "#Neurodegeneration",
+        "#CognitiveAging",
+        "#CohortResearch",
+        "#Biobanking"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-15-medrxiv-cohort_profile_the_porto_alegre_longitudinal_study_of_aging_and_neurodegenerative_diseases",
+      "paper_title": "Cohort profile: the Porto Alegre Longitudinal Study of Aging and Neurodegenerative Diseases (PORTO-AD), a self-sustained research cohort in memory care, southern Brazil",
+      "paper_date": "2026-12-15",
+      "paper_category": "Target Biology",
+      "generated_at": "2026-12-20T13:00:06",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-15-medrxiv-ai_based_analysis_of_perioperative_voice_changes_and_detection_of_postoperative_vocal_fold",
+    "doi": "10.64898/2026.12.13.26370340",
+    "date": "2026-12-15",
+    "title": "AI-based analysis of perioperative voice changes and detection of postoperative vocal fold dysfunction following thyroid and parathyroid surgery: protocol for the RecurrSens prospective longitudinal observational study",
+    "authors": "Kiessler, M.; Fuchtmann, J.; Scala, L.; Lakhal, F. Y.; Berlet, M.; Mikl, A.; Wegener, L.; Wilhelm, D.; Friess, H.; Chiapponi, C.",
+    "abstract": "Introduction Postoperative vocal fold paralysis is a clinically relevant complication of thyroid and parathyroid surgery. Artificial intelligence (AI)-based voice analysis represents a promising approach for noninvasive detection. However, nonspecific surgery-related voice alterations pose a particular challenge in the perioperative setting, limiting the applicability of models developed using conventional voice disorder datasets. The RecurrSens study aims to establish a clinically characterized perioperative voice dataset to facilitate the development of AI-based diagnostic and prognostic tools tailored to this setting. Methods and analysis RecurrSens is a prospective longitudinal observational study with a planned multicenter expansion. Patients undergoing elective thyroid or parathyroid surgery complete standardized voice recording tasks using a dedicated web application before surgery and on postoperative days 1, 2, and 7. Voice recordings are linked to laryngoscopic findings, patient-reported outcomes, and detailed demographic, clinical, and perioperative data. Participants with postoperative vocal fold paralysis undergo additional weekly voice recordings for 3 months. The study aims to recruit a minimum of 100 participants with postoperative vocal fold paralysis, corresponding to an estimated total sample size of approximately 2,000-3,400 participants. The collected data will support the development and internal evaluation of AI-based models for the detection of postoperative vocal fold paralysis and the prediction of functional recovery. Ethics and dissemination The study was approved by the Ethics Committee of the Technical University of Munich (2026-194-S-KH). Study findings will be disseminated through national and international scientific conferences and peer-reviewed publications. Controlled scientific reuse of the dataset will be facilitated subject to participant consent and applicable data protection regulations. Trial registration German Clinical Trials Register (DRKS00042144).",
+    "category": "Precision Oncology",
+    "source": "medRxiv",
+    "published": "2026-12-15",
+    "updated": "2026-12-15",
+    "primary_category": "surgery",
+    "categories": [
+      "surgery"
+    ],
+    "links": [
+      {
+        "title": "medRxiv",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.12.13.26370340v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.12.13.26370340v1.full.pdf"
+      }
+    ],
+    "score": 46,
+    "infographic": {
+      "key_insight": "RecurrSens is a study protocol to build a perioperative voice dataset for AI detection of vocal fold paralysis after thyroid or parathyroid surgery, not cancer drug discovery.",
+      "clinical_relevance": "AI-based voice analysis could support noninvasive detection of postoperative vocal fold dysfunction and prediction of recovery.",
+      "method": [
+        "Prospective longitudinal observational study with planned multicenter expansion.",
+        "Web-based voice recordings before surgery and on postoperative days 1, 2, and 7, linked to laryngoscopy and clinical data.",
+        "Additional weekly recordings for 3 months in participants with postoperative vocal fold paralysis."
+      ],
+      "evidence_signal": "The protocol targets at least 100 participants with postoperative vocal fold paralysis among approximately 2,000–3,400 participants for model development and internal evaluation; no performance results are reported.",
+      "watch_item": "Nonspecific surgery-related voice changes may complicate detection, and diagnostic performance remains unestablished.",
+      "hashtags": [
+        "#MedicalAI",
+        "#VoiceAnalysis",
+        "#ThyroidSurgery",
+        "#VocalFoldParalysis",
+        "#StudyProtocol"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-15-medrxiv-ai_based_analysis_of_perioperative_voice_changes_and_detection_of_postoperative_vocal_fold",
+      "paper_title": "AI-based analysis of perioperative voice changes and detection of postoperative vocal fold dysfunction following thyroid and parathyroid surgery: protocol for the RecurrSens prospective longitudinal observational study",
+      "paper_date": "2026-12-15",
+      "paper_category": "Precision Oncology",
+      "generated_at": "2026-12-20T13:00:08",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-14-medrxiv-causal_machine_learning_for_radiation_risk_estimation_a_proof_of_principle_application_to",
+    "doi": "10.1101/2025.09.03.25335009",
+    "date": "2026-12-14",
+    "title": "Causal Machine Learning for Radiation Risk Estimation: A Proof-of-Principle Application to Mortality in Japanese Atomic-Bomb Survivors",
+    "authors": "Shuryak, I.; Liu, Z.; Wang, E.; Wang, J.; Wu, X.; Ullrich, R. L.; Brenner, A. V.; Misumi, M.; Brenner, D. J.",
+    "abstract": "The Life Span Study (LSS) of Japanese atomic-bomb survivors has been analyzed extensively, with persistent uncertainty at low radiation doses. Most analyses use regression models with prespecified parametric dose-response relations, such as linear, linear-quadratic, threshold, or hormesis. Modern flexible causal machine learning (CML), such as Causal Forest Double/Debiased Machine Learning (CF-DML), aims to estimate causal effects without reliance on a prespecified parametric dose-response form. As a proof of principle and, to our knowledge, the first application of CML in radiation epidemiology, we apply CF-DML to all-cause and solid cancer mortality in the public LSS person-year dataset, comparing it to a Poisson generalized linear model (GLM), the fields established parametric benchmark. For both endpoints, conditional on identification assumptions, the CF-DML analysis supports an increase in mortality over the full dose range. For example, the average treatment effect at 1 Gy versus zero dose was 0.191 on the log-rate scale (approximate bootstrap range 0.144 to 0.238), which is compatible in magnitude with Poisson-based parametric analyses of this dataset. By contrast, no statistically significant increase in all-cause mortality was detected at doses below 0.05 Gy (50 mGy). We report extensive sensitivity and refutation analyses characterizing how the estimates respond to potential unmeasured confounding. CF-DML and the Poisson GLM showed broadly comparable overall susceptibility to confounding, with complementary strengths: under scenarios that injected dose-mortality confounding, neither approach was uniformly less biased, while the Poisson GLM was more stable under covariate omission. This study suggests that CF-DML analysis is tractable and useful for large-scale radiation databases, with particular potential advantages for the richer, multimodal datasets that are becoming increasingly available in radiation epidemiology. We emphasize that these CML approaches are not designed to validate or disprove any particular dose-response model such as linear no-threshold, linear-quadratic, or hormesis; rather, CML represents a new complementary approach that may reduce reliance on any single prespecified parametric dose-response model.",
+    "category": "Precision Oncology",
+    "source": "medRxiv",
+    "published": "2026-12-14",
+    "updated": "2026-12-14",
+    "primary_category": "epidemiology",
+    "categories": [
+      "epidemiology"
+    ],
+    "links": [
+      {
+        "title": "medRxiv",
+        "url": "https://www.medrxiv.org/content/10.1101/2025.09.03.25335009v2"
+      },
+      {
+        "title": "PDF",
+        "url": "https://www.medrxiv.org/content/10.1101/2025.09.03.25335009v2.full.pdf"
+      }
+    ],
+    "score": 41,
+    "infographic": {
+      "key_insight": "In a proof-of-principle radiation epidemiology study—not cancer drug discovery—causal machine learning supported increased mortality across the full radiation-dose range, conditional on causal identification assumptions.",
+      "clinical_relevance": "The approach may complement population-level radiation risk estimation, but does not establish individual treatment guidance or a safe low-dose threshold.",
+      "method": [
+        "Applied Causal Forest Double/Debiased Machine Learning to public Japanese atomic-bomb survivor person-year data.",
+        "Compared all-cause and solid cancer mortality estimates with a Poisson generalized linear model.",
+        "Evaluated sensitivity to unmeasured confounding and covariate omission."
+      ],
+      "evidence_signal": "The reported average effect at 1 Gy versus zero dose was 0.191 on the log-rate scale (approximate bootstrap range: 0.144–0.238); no statistically significant all-cause mortality increase was detected below 50 mGy.",
+      "watch_item": "Observational causal estimates depend on identification assumptions; neither method was uniformly less biased under injected confounding, and low-dose nonsignificance does not establish absence of risk.",
+      "hashtags": [
+        "#CausalMachineLearning",
+        "#RadiationEpidemiology",
+        "#CancerMortality",
+        "#RadiationRisk",
+        "#LifeSpanStudy"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-14-medrxiv-causal_machine_learning_for_radiation_risk_estimation_a_proof_of_principle_application_to",
+      "paper_title": "Causal Machine Learning for Radiation Risk Estimation: A Proof-of-Principle Application to Mortality in Japanese Atomic-Bomb Survivors",
+      "paper_date": "2026-12-14",
+      "paper_category": "Precision Oncology",
+      "generated_at": "2026-12-20T13:00:10",
+      "generator": "openai"
+    }
+  }
+]
