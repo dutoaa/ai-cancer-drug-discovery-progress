@@ -1,19 +1,19 @@
 {
-  "key_insight": "An EHR-only machine learning phenotype identified active cancer cases across 11 cancer types; the study concerns case identification, not drug discovery.",
-  "clinical_relevance": "The approach could support research cohort identification, trial recruitment, and cancer surveillance without requiring registry data at deployment.",
+  "key_insight": "An EHR-only machine learning phenotype identified active cancer cases across 11 cancer types; this study addresses case identification, not drug discovery.",
+  "clinical_relevance": "The approach could support research cohort identification, trial recruitment, and cancer surveillance without registry data at the point of use.",
   "method": [
-    "Linked UNC Health EHR data with hospital and state cancer registries to define training labels.",
+    "Used linked EHR and cancer registry data to define training labels.",
     "Trained XGBoost using healthcare utilization, treatment, and EHR density features.",
-    "Used a 70/15/15 patient-level training, validation, and test split."
+    "Evaluated performance with a 70/15/15 patient-level train/validation/test split."
   ],
-  "evidence_signal": "Among 26,427 episodes, held-out testing yielded AUROC 0.92, precision 0.81, recall 0.86, and F1 0.83.",
-  "watch_item": "External validation is needed, and patients labeled negative because they lacked registry entries may include unrecorded cancer cases.",
+  "evidence_signal": "Using 26,427 episodes from UNC Health, the model achieved held-out test AUROC of 0.92, precision of 0.81, recall of 0.86, and F1 of 0.83.",
+  "watch_item": "Patients with cancer codes but no registry entry were labeled negative, potentially misclassifying cancers missed by registry ascertainment.",
   "hashtags": [
-    "#PrecisionOncology",
-    "#MachineLearning",
     "#CancerResearch",
+    "#MachineLearning",
+    "#ComputablePhenotyping",
     "#EHR",
-    "#ComputablePhenotyping"
+    "#PrecisionOncology"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "Who actually has cancer?: A machine learning phenotype for accurate identification of cancer cases in the EHR",
   "paper_date": "2026-12-16",
   "paper_category": "Precision Oncology",
-  "generated_at": "2026-12-21T16:30:24",
+  "generated_at": "2026-12-22T14:45:20",
   "generator": "openai"
 }
