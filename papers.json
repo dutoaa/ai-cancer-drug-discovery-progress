@@ -1,372 +1,372 @@
 [
   {
-    "id": "2026-12-16-medrxiv-deep_learning_of_seeg_high_frequency_oscillations_predicts_postsurgical_seizure_outcomes_b",
-    "doi": "10.64898/2026.12.16.26370483",
-    "date": "2026-12-16",
-    "title": "Deep Learning of SEEG High-Frequency Oscillations Predicts Postsurgical Seizure Outcomes Best in Lesional Epilepsy",
-    "authors": "Gupta, S.; Dicicco, M.; Chen, Y.; Chakraborti, G.; Knowles, L.; Mikell, C.; Wang, S.; Staba, R. J.; Engel, J.; Fried, I.; Wu, C.; Duric, P.; Hopp, J.; Qwareeq, Y.; Rastegar, V.; Alizadeh, M.; Sperling, M.; Weiss, S. A.",
-    "abstract": "Background and ObjectivesHigh-frequency oscillations (HFOs) predict post-operative seizure outcome at the group level, yet individual patient-level prognostic data are lacking. We developed and externally validated a deep learning model using HFO and inter-ictal epileptiform spike (IES) features to predict post-operative seizure outcome across demographic, etiological and clinical subgroups. MethodsWe analyzed 121 patients (11,842 stereo-EEG [SEEG] contacts) with drug-resistant focal epilepsy undergoing surgery at 3 centers. Two 3-branch convolutional neural networks (CNNs) fused 39 contact-level non-REM sleep HFO/IES features, 3 stereotactic coordinates, patient-level HFO/IES statistics, and resection status to predict persistent post-operative seizures (Engel II-IV) via 5-fold cross-validation (CV; N=121) or external validation (China, N=72; US, N=49). Subgroup comparisons used unpaired DeLong z-tests for AUROC and two-sample stratified bootstrap tests for standardized area under the precision-recall curve (AUPRC) gain and contingency metrics, alongside SHapley Additive exPlanations (SHAP) and sampling analyses. ResultsFifty-three patients (43.8%) had persistent seizures. In 5-fold cross-validation (CV), the model predicting non-seizure freedom achieved an AUROC of 0.688 [95% CI 0.586-0.780], AUPRC of 0.669, class-weight-corrected O/E of 0.98 [0.80-1.20], and calibration slope of 0.47 [0.20-0.74]. In geographic external validation, the model achieved an AUROC of 0.695 [0.538- 0.833] and an AUPRC of 0.717. Model performance was highest in patients with MRI-visible or pathology-confirmed lesions. In 5-fold CV, MRI-lesional cases (N=70 vs. 51) yielded higher AUPRC (0.792 vs. 0.540, p=0.032) and F1 (0.725 vs. 0.485, p=0.030), while combined-lesional cases (N=90 vs. 31) showed higher specificity (0.940 vs. 0.278, p=0.007) and positive predictive value (PPV; 0.864 vs. 0.500, p=0.042). Five-fold CV performance was also higher in patients with malformations of cortical development (accuracy 0.792 vs. 0.647, p=0.048) and mesial temporal sclerosis (F1 0.857 vs. 0.595, p=0.023). Similarly, in geographic external validation, the CNN performed best in MRI-lesional cases (N=27 vs. 22), with higher AUPRC (0.920 vs. 0.420, p=0.01) and F1 score (0.890 vs. 0.462, p=0.003). DiscussionDeep learning using HFO/IES features to predict post-operative seizure outcome achieves geographic external validation and performs most accurately in MRI-lesional and pathology-confirmed lesional epilepsy, indicating these biomarkers best delineate structurally anchored epileptogenic networks. Take Home PointsO_LIDeep learning of interictal sleep stereo-EEG high-frequency oscillations and spikes predicts postoperative seizure recurrence and generalizes across international epilepsy surgery centers. C_LIO_LIPrognostic performance is substantially higher in MRI-visible and pathology-confirmed lesional epilepsies than in non-lesional cases, where epileptogenic networks are often diffuse or undersampled. C_LIO_LIExplainable AI attributions show that resecting contacts enriched in high-power ripples-- and delta-wave-coupled ripples in cortical dysplasia--drives predictions toward postoperative seizure freedom. C_LIO_LIClassification accuracy is independent of sleep recording duration and implanted contact count, ruling out confounding from routine clinical stereo-EEG sampling differences. C_LIO_LISub-unity calibration slopes and institutional outcome-rate differences require local intercept updating (plus slope recalibration in larger cohorts) and prospective human-in-the-loop clinical trials. C_LI",
+    "id": "2026-12-17-medrxiv-foundation_model_based_whole_slide_image_analysis_in_prediction_of_metastatic_risk_and_cli",
+    "doi": "10.64898/2026.12.15.26370499",
+    "date": "2026-12-17",
+    "title": "Foundation model-based whole-slide image analysis in prediction of metastatic risk and clinical outcomes in cutaneous squamous cell carcinoma",
+    "authors": "Heiskanen, L.; Salman, S. A.; Huvila, J.; Knuutila, J. S.; Nissinen, L.; Kahari, V.-M.; Ruusuvuori, P.; Riihila, P.",
+    "abstract": "BackgroundCutaneous squamous cell carcinoma (CSCC) is the most common skin cancer with metastatic potential. However, accurately identifying primary tumors at high risk of metastasis at the time of diagnosis remains challenging. ObjectivesTo evaluate whether foundation model-based whole-slide image (WSI) analysis can predict metastatic risk and patient outcomes in CSCC using routinely collected tumor specimens. MethodsWe applied UNI2, a foundation model, together with attention-based multiple instance learning (ABMIL) for analysis of WSIs of primary CSCCs, including 58 non-metastatic CSCCs and 54 metastatic CSCCs. We assessed the ability of the models to predict metastatic risk and patient prognosis. WSI-based predictions were subsequently combined with clinical data to improve predictive performance, and prognostically relevant tissue features were characterized. ResultsThe model distinguished metastatic from non-metastatic CSCCs with high performance (Area under the curve (AUC)=0.858, accuracy=0.753, sensitivity=0.775, specificity=0.733). Similar performance was observed when identifying rapidly metastatic tumors among all CSCCs. Across four independent models, attention heatmaps consistently highlighted prognostically relevant regions within the tumor microenvironment, underscoring the contribution of microenvironmental features to metastatic risk stratification. The addition of model-predicted metastatic status to an AJCC-8 T-stage T3 or higher (OR=96.00, 95%CI 12.98-2116.28, P<0.0001) significantly improved metastatic risk stratification compared with AJCC-8 staging alone (OR=13.42, 95%CI 4.00-52.65, P<0.0001). Furthermore, model-predicted metastatic status combined with established prognostic factors - Clarks level or AJCC-8 stage - was significantly associated with poor clinical outcomes when two risk factors were present (P=0.0006 and 0.0020, respectively). ConclusionsTogether, these findings demonstrate that foundation model-assisted histopathological image analysis captures clinically and biologically relevant information beyond conventional clinicopathological assessment. This approach may improve metastatic risk stratification at the time of primary CSCC diagnosis and support more individualized patient management.",
+    "category": "Precision Oncology",
+    "source": "medRxiv",
+    "published": "2026-12-17",
+    "updated": "2026-12-17",
+    "primary_category": "dermatology",
+    "categories": [
+      "dermatology"
+    ],
+    "links": [
+      {
+        "title": "medRxiv",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.12.15.26370499v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.12.15.26370499v1.full.pdf"
+      }
+    ],
+    "score": 65,
+    "infographic": {
+      "key_insight": "Foundation model–based analysis of routine pathology slides predicted metastatic risk in cutaneous squamous cell carcinoma, supporting risk stratification rather than drug discovery.",
+      "clinical_relevance": "Combining image-based predictions with established staging may improve identification of high-risk primary tumors, pending further validation.",
+      "method": [
+        "Analyzed primary-tumor whole-slide images using UNI2 and attention-based multiple instance learning.",
+        "Combined image-based predictions with clinical staging and prognostic factors.",
+        "Used attention heatmaps to identify tissue regions associated with predictions."
+      ],
+      "evidence_signal": "In 112 tumors (54 metastatic, 58 non-metastatic), the model achieved AUC 0.858, accuracy 75.3%, sensitivity 77.5%, and specificity 73.3%.",
+      "watch_item": "The small, nearly balanced cohort and lack of external validation described in the abstract limit conclusions about routine-care performance.",
+      "hashtags": [
+        "#PrecisionOncology",
+        "#CutaneousSCC",
+        "#ComputationalPathology",
+        "#FoundationModels",
+        "#MetastaticRisk"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-17-medrxiv-foundation_model_based_whole_slide_image_analysis_in_prediction_of_metastatic_risk_and_cli",
+      "paper_title": "Foundation model-based whole-slide image analysis in prediction of metastatic risk and clinical outcomes in cutaneous squamous cell carcinoma",
+      "paper_date": "2026-12-17",
+      "paper_category": "Precision Oncology",
+      "generated_at": "2026-12-23T14:33:11",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-18-medrxiv-evaluating_large_language_models_for_clinical_decision_support_in_resource_constrained_set",
+    "doi": "10.64898/2026.12.16.26370656",
+    "date": "2026-12-18",
+    "title": "Evaluating large language models for clinical decision support in resource-constrained settings: protocol for a multicountry prospective observational platform study with a primary healthcare use case (silentMOOVE)",
+    "authors": "Keitel, K.; Kulinkina, A. V.; Klein, L.; Sasu, D.; Arni, T.; Ntracha, A.; Subramanian, L.; Kachimanga, C.; Trapence, C.; Mwalwanda, S.; Masanja, N.; Mahende, M. K.; Lwambura, S.; Karume, A. K.; Njonjo, N.; Inwani, I.; Boor, C.; Rousset, V.; Ahumuza, P.; Henriet, M.; Duron, B.; Woodbury, S.; Sonnay, Y.; Srinath, S.; Szekely, R.; Mace, A.; Ohene-Kwofie, D.; Baldan, R.; Mhalu, G.; Hartley, M.-A.",
+    "abstract": "IntroductionLarge language models (LLMs) show promise for improving clinical decision-making in low-resource primary healthcare (PHC) settings. However, most LLMs are developed and evaluated in high-resource settings and evidence on their safety and contextual appropriateness in sub-Saharan Africa remains limited. silentMOOVE evaluates model-generated care plans using prospectively collected patient data without exposing treating clinicians or patients to model recommendations. This manuscript describes the platform protocol and its first use case in PHC across Tanzania, Kenya and Malawi. Methods and analysisThis multicountry, multicentre prospective observational study includes mixed-methods implementation feasibility research. The core protocol defines shared procedures, supplemented by use case and country specifications. PHC recruitment targets 1,000 patients per country in Kenya, Malawi and Tanzania, with telephone follow-up at days 7 and 28. Clinical vignettes are generated from de-identified data collected at the index visit. The LLMs generating care plans do not have access to the clinician-recorded diagnoses, management plans or follow-up outcomes. Independent clinical experts and at least three LLMs-as-judges (LaJs) evaluate LLM outputs alongside clinician care plans across five criteria. PHC expert review combines random and targeted sampling, with 210 vignettes per country in two batches of 105. Primary analyses will assess mean performance scores and non-inferiority of rated safety using mixed-effects models. Implementation research examines workflow fit, acceptability and readiness for future integration. Ethics and disseminationThe core protocol and use case appendices have ethical approval in Switzerland (HREC000776 / 06.05.2026), Tanzania (IHI/IRB/No: 25-2026; NIMR/HQ/R.8a/Vol.IX/5437), Kenya (P887/12/2025) and Malawi (P02/26/0096). Written informed consent is obtained. Findings will be disseminated through open-access publications, clinical and policy networks, and governed data and code sharing. Study registrationPan African Clinical Trials Registry: PACTR202609612814760. ClinicalTrials.gov Registry: NCT07914140 Strengths and limitations of this studyO_LIThis platform protocol applies common evaluation methods across clinical domains, with primary healthcare in Kenya, Malawi and Tanzania as the first use case. C_LIO_LIProspectively collected routine-care data, with telephone follow-up at days 7 and 28, extend evaluation beyond hypothetical clinical scenarios. C_LIO_LIMasked within-vignette comparisons assess open-source and proprietary model outputs and routine clinician care plans, using common criteria and local clinical expertise. C_LIO_LIEnriched expert-review sampling, incomplete documentation, subjective ratings and LLM-as-a-judge bias may affect estimates, and human plans may remain recognisable despite masking. C_LIO_LISilent evaluation cannot establish clinical effectiveness, non-inferiority in patient outcomes or the safety of real-time clinician-LLM interaction. C_LI",
     "category": "Clinical Translation",
     "source": "medRxiv",
-    "published": "2026-12-16",
-    "updated": "2026-12-16",
-    "primary_category": "neurology",
+    "published": "2026-12-18",
+    "updated": "2026-12-18",
+    "primary_category": "primary care research",
     "categories": [
-      "neurology"
+      "primary care research"
     ],
     "links": [
       {
         "title": "medRxiv",
-        "url": "https://www.medrxiv.org/content/10.64898/2026.12.16.26370483v1"
+        "url": "https://www.medrxiv.org/content/10.64898/2026.12.16.26370656v1"
       },
       {
         "title": "PDF",
-        "url": "https://www.medrxiv.org/content/10.64898/2026.12.16.26370483v1.full.pdf"
+        "url": "https://www.medrxiv.org/content/10.64898/2026.12.16.26370656v1.full.pdf"
       }
     ],
-    "score": 55,
+    "score": 52,
     "infographic": {
-      "key_insight": "A deep learning model using stereo-EEG features predicted persistent seizures after epilepsy surgery, with stronger performance in patients with identifiable lesions—not a cancer drug discovery study.",
-      "clinical_relevance": "The findings suggest potential for individualized postsurgical seizure-risk estimation, but do not establish readiness for clinical decision-making.",
+      "key_insight": "silentMOOVE is a study protocol—not cancer drug discovery research—for evaluating LLM-generated primary care plans in resource-constrained settings.",
+      "clinical_relevance": "The study will assess whether LLM care plans are safe and contextually appropriate without exposing patients or treating clinicians to model recommendations.",
       "method": [
-        "Analyzed 121 patients with drug-resistant focal epilepsy and 11,842 stereo-EEG contacts across 3 centers.",
-        "Used convolutional neural networks combining high-frequency oscillation and spike features, electrode coordinates, patient-level statistics, and resection status.",
-        "Evaluated performance using 5-fold cross-validation, geographic external validation, and subgroup comparisons."
+        "Recruit 1,000 primary care patients per country in Kenya, Malawi and Tanzania, with follow-up at days 7 and 28.",
+        "Generate care plans from de-identified clinical vignettes, withholding clinician diagnoses, management plans and follow-up outcomes from the LLMs.",
+        "Compare LLM and clinician plans using independent clinical experts and at least three LLM judges across five criteria."
       ],
-      "evidence_signal": "AUROC was 0.688 in cross-validation and 0.695 in geographic external validation; MRI-lesional cases had higher cross-validation AUPRC than nonlesional cases (0.792 vs. 0.540; p=0.032).",
-      "watch_item": "Modest discrimination, a cross-validation calibration slope of 0.47, and small subgroups warrant caution before clinical implementation; the supplied abstract is also truncated.",
+      "evidence_signal": "Planned expert review covers 210 vignettes per country; mixed-effects analyses will assess mean performance scores and non-inferiority of rated safety, with no outcome results reported in the abstract.",
+      "watch_item": "Silent evaluation cannot establish how LLM recommendations would affect clinician behavior or patient outcomes during live use.",
       "hashtags": [
-        "#EpilepsyResearch",
-        "#DeepLearning",
-        "#StereoEEG",
-        "#SeizureOutcomes",
-        "#ClinicalTranslation"
+        "#ClinicalAI",
+        "#PrimaryHealthCare",
+        "#LLMEvaluation",
+        "#GlobalHealth",
+        "#StudyProtocol"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
-      "paper_id": "2026-12-16-medrxiv-deep_learning_of_seeg_high_frequency_oscillations_predicts_postsurgical_seizure_outcomes_b",
-      "paper_title": "Deep Learning of SEEG High-Frequency Oscillations Predicts Postsurgical Seizure Outcomes Best in Lesional Epilepsy",
-      "paper_date": "2026-12-16",
+      "paper_id": "2026-12-18-medrxiv-evaluating_large_language_models_for_clinical_decision_support_in_resource_constrained_set",
+      "paper_title": "Evaluating large language models for clinical decision support in resource-constrained settings: protocol for a multicountry prospective observational platform study with a primary healthcare use case (silentMOOVE)",
+      "paper_date": "2026-12-18",
       "paper_category": "Clinical Translation",
-      "generated_at": "2026-12-22T14:45:11",
+      "generated_at": "2026-12-23T14:33:13",
       "generator": "openai"
     }
   },
   {
-    "id": "2026-12-16-medrxiv-defining_data_driven_synovial_pathotypes_in_psoriatic_arthritis_through_multi_modal_histol",
-    "doi": "10.64898/2026.11.06.26367442",
-    "date": "2026-12-16",
-    "title": "Defining data-driven synovial pathotypes in psoriatic arthritis through multi-modal histology and machine learning (The PSYNOVIUM Study)",
-    "authors": "Hum, R. M.; Christofi, M.; Smith, S. L.; Tan, Y.; Shukla, R.; Marshall, L. M.; Smith, M.; Williams, A.; Orozco, G.; Viatte, S.; Buch, M.; Barton, A.; Ho, P.; Martin, P.",
-    "abstract": "BackgroundSynovial inflammation in psoriatic arthritis (PsA) lacks a validated histological classification framework. Current approaches apply rheumatoid arthritis (RA) synovial pathotypes to PsA, which overlooks immunobiological differences between the diseases and limits the predictive power of tissue stratification. We aimed to define data-driven, PsA-specific synovial pathotypes to facilitate tissue-driven precision medicine. MethodsIn this cross-sectional study, ultrasound-guided synovial biopsies were obtained from 61 patients with PsA (n=22), seropositive RA (n=23), seronegative RA (n=10), and other inflammatory arthritides (n=6). Sections underwent multi-modal staining, including H&E, picrosirius red, and immunohisto-chemistry for CD3, CD20, CD68, CD138, and CD31. Whole-slide digital image analysis and automated pixel classifiers quantified cellular and stromal metrics. Unsupervised hierarchical clustering identified intrinsic PsA pathotypes, which were correlated with clinical disease activity, radiographic osteoarthritis (OA), and longitudinal treatment responses. FindingsWhile a subset of PsA patients shared an inflammatory signature with seropositive RA, unsupervised clustering of the PsA cohort revealed three distinct, novel pathotypes: Dense Myeloid (macrophage-driven), Fibro-Stromal (fibrosis and pauci-immune), and Angio-Lymphoid (hypervascular with significant CD138+ plasma cell infiltration). Pathotypes were independent of treatment and concurrent radiographic knee OA. The Fibro-Stromal pathotype correlated with significantly higher cutaneous psoriasis severity. Longitudinally, patients with the Fibro-Stromal pathotype exhibited a trend toward lower treatment response (44%) following standard interventions (methotrexate or TNF inhibitors) compared to the Dense Myeloid (50%) and Angio-Lymphoid (80%) pathotypes. InterpretationWe present the first computationally derived synovial pathotypes specific to PsA, revealing distinct plasma cell and fibrotic architectures not captured by RA-centric models. To enable clinical translation, we distilled these findings into a pragmatic, four-marker diagnostic decision tree (CD31, CD68, CD138, and picrosirius red) designed for routine histopathology workflows, providing a staging ground for biomarker-stratified clinical trials in PsA. FundingFunding from the NIHR Biomedical Research Centre: Manchester, Arthritis UK, the Wellcome Trust, Brit-PACT, the National Psoriasis Foundation, and the Medical Research Council. Research in contextO_ST_ABSEvidence before this studyC_ST_ABSThe potential clinical utility of tissue-based patient stratification is well established in rheumatoid arthritis (RA), where baseline synovial pathotypes (lympho-myeloid, diffuse-myeloid, and pauciimmune) have guided targeted biologic therapy in landmark precision medicine trials. However, psoriatic arthritis (PsA) exhibits a fundamentally distinct synovial microenvironment, characterised by unique vascular architecture, altered stromal fibroblast phenotypes, and distinct immune infiltrates intertwined with the IL-23/IL-17 cytokine axis. Consequently, attempting to classify PsA synovial tissue using established RA-derived scoring systems risks misrepresenting intrinsic disease biology. There is currently no validated, disease-specific histological classification system for PsA, which forces therapeutic decision-making to rely on an empirical, trial-and-error approach rather than underlying target tissue pathobiology. Added value of this studyTo our knowledge, this is the first study to define data-driven, computationally derived synovial pathotypes entirely specific to PsA. By leveraging multi-modal digital pathology and unsupervised machine learning, we deconstructed the PsA synovium into three biologically distinct pathotypes: Dense Myeloid, Fibro-Stromal, and Angio-Lymphoid. We demonstrated that the highly inflammatory PsA microenvironment is distinctly driven by CD138+ plasma cells rather than the CD20+ B cells typically observed in RA. Furthermore, we identified a striking tissue-level divergence: patients with the highly fibrotic, pauci-immune Fibro-Stromal pathotype exhibited the most severe cutaneous psoriasis and demonstrated a trend toward higher failure rates on standard therapies, independent of concurrent osteoarthritis. Crucially, we translated these high-dimensional computational findings into a pragmatic, four-marker diagnostic decision tree (incorporating CD31, CD68, CD138, and picrosirius red). Implications of all the available evidenceThis study establishes that PsA synovial pathology requires a dedicated, disease-specific classification framework. The proposed diagnostic decision tree can be integrated into routine clinical histopathology workflows without the immediate need for advanced spatial or single-cell transcriptomics. Furthermore, the correlation between the Fibro-Stromal pathotype, severe skin disease, and poor joint response to standard therapies provides a biological rationale for stratifying this specific subgroup towards early IL-17 or IL-23 inhibitor intervention alongside conventional synthetic disease-modifying antirheumatic drugs. Ultimately, these novel PsA pathotypes provide the vital staging ground required to design and execute biomarker-stratified, tissue-driven clinical trials, paving the way for precision medicine in PsA.",
-    "category": "Therapeutic Discovery",
+    "id": "2026-12-17-medrxiv-ai_based_analysis_of_perioperative_voice_changes_and_detection_of_postoperative_vocal_fold",
+    "doi": "10.64898/2026.12.13.26370340",
+    "date": "2026-12-17",
+    "title": "AI-based analysis of perioperative voice changes and detection of postoperative vocal fold dysfunction following thyroid and parathyroid surgery: protocol for the RecurrSens prospective longitudinal observational study",
+    "authors": "Kiessler, M.; Fuchtmann, J.; Scala, L.; Lakhal, F. Y.; Berlet, M.; Mikl, A.; Wegener, L.; Wilhelm, D.; Friess, H.; Chiapponi, C.",
+    "abstract": "IntroductionPostoperative vocal fold paralysis is a clinically relevant complication of thyroid and parathyroid surgery. Artificial intelligence (AI)-based voice analysis represents a promising approach for noninvasive detection. However, nonspecific surgery-related voice alterations pose a particular challenge in the perioperative setting, limiting the applicability of models developed using conventional voice disorder datasets. The RecurrSens study aims to establish a clinically characterized perioperative voice dataset to facilitate the development of AI-based diagnostic and prognostic tools tailored to this setting. Methods and analysisRecurrSens is a prospective longitudinal observational study with a planned multicenter expansion. Patients undergoing elective thyroid or parathyroid surgery complete standardized voice recording tasks using a dedicated web application before surgery and on postoperative days 1, 2, and 7. Voice recordings are linked to laryngoscopic findings, patient-reported outcomes, and detailed demographic, clinical, and perioperative data. Participants with postoperative vocal fold paralysis undergo additional weekly voice recordings for 3 months. The study aims to recruit a minimum of 100 participants with postoperative vocal fold paralysis, corresponding to an estimated total sample size of approximately 2,000-3,400 participants. The collected data will support the development and internal evaluation of AI-based models for the detection of postoperative vocal fold paralysis and the prediction of functional recovery. Ethics and disseminationThe study was approved by the Ethics Committee of the Technical University of Munich (2026-194-S-KH). Study findings will be disseminated through national and international scientific conferences and peer-reviewed publications. Controlled scientific reuse of the dataset will be facilitated subject to participant consent and applicable data protection regulations. Trial registrationGerman Clinical Trials Register (DRKS00042144). Strengths and limitations of this studyO_LIThe prospective study design enables the investigation of postoperative vocal fold paralysis against a background of nonspecific surgery-related voice alterations. C_LIO_LIIndividual preoperative baseline recordings and longitudinal assessments support the development of both diagnostic and prognostic voice biomarkers. C_LIO_LIStandardized voice recordings are linked to detailed clinical and perioperative data and laryngoscopic reference findings. C_LIO_LIVariability in recording devices, acoustic environments, and laryngoscopic assessments may introduce additional sources of heterogeneity. C_LIO_LIThe low incidence of postoperative vocal fold paralysis results in substantial class imbalance and necessitates recruitment of a large patient cohort. C_LI",
+    "category": "Clinical Translation",
     "source": "medRxiv",
-    "published": "2026-12-16",
-    "updated": "2026-12-16",
-    "primary_category": "rheumatology",
+    "published": "2026-12-17",
+    "updated": "2026-12-17",
+    "primary_category": "surgery",
     "categories": [
-      "rheumatology"
+      "surgery"
     ],
     "links": [
       {
         "title": "medRxiv",
-        "url": "https://www.medrxiv.org/content/10.64898/2026.11.06.26367442v2"
+        "url": "https://www.medrxiv.org/content/10.64898/2026.12.13.26370340v2"
       },
       {
         "title": "PDF",
-        "url": "https://www.medrxiv.org/content/10.64898/2026.11.06.26367442v2.full.pdf"
+        "url": "https://www.medrxiv.org/content/10.64898/2026.12.13.26370340v2.full.pdf"
       }
     ],
     "score": 49,
     "infographic": {
-      "key_insight": "Computational analysis identified three psoriatic arthritis synovial pathotypes—Dense Myeloid, Fibro-Stromal, and Angio-Lymphoid—in a study of inflammatory arthritis, not cancer drug discovery.",
-      "clinical_relevance": "These tissue patterns could inform future precision-treatment research in psoriatic arthritis but are not validated for treatment selection.",
+      "key_insight": "RecurrSens is a study protocol—not an AI cancer drug discovery study—designed to support AI detection of postoperative vocal fold paralysis and prediction of recovery.",
+      "clinical_relevance": "Noninvasive voice analysis could help identify vocal fold dysfunction after thyroid or parathyroid surgery, but clinical performance remains unproven.",
       "method": [
-        "Collected ultrasound-guided synovial biopsies from 61 patients, including 22 with psoriatic arthritis.",
-        "Combined multi-modal histology with automated whole-slide image quantification.",
-        "Used unsupervised hierarchical clustering to identify pathotypes and explore clinical associations."
+        "Prospective longitudinal voice recordings before surgery and on postoperative days 1, 2, and 7.",
+        "Link recordings to laryngoscopy, patient-reported outcomes, and clinical and perioperative data.",
+        "Collect additional weekly recordings for 3 months in participants with postoperative vocal fold paralysis."
       ],
-      "evidence_signal": "In the 22-patient psoriatic arthritis cohort, reported longitudinal treatment response rates were 44% for Fibro-Stromal, 50% for Dense Myeloid, and 80% for Angio-Lymphoid, described as a trend.",
-      "watch_item": "The small discovery cohort and exploratory response comparisons require independent prospective validation before clinical implementation.",
+      "evidence_signal": "The protocol targets at least 100 participants with postoperative vocal fold paralysis among approximately 2,000–3,400 participants for model development and internal evaluation; no performance results are reported.",
+      "watch_item": "Nonspecific surgery-related voice changes may complicate detection, and the planned internal evaluation will not establish generalizability across clinical settings.",
       "hashtags": [
-        "#PsoriaticArthritis",
-        "#SynovialPathotypes",
-        "#DigitalPathology",
-        "#MachineLearning",
-        "#PrecisionMedicine"
+        "#VoiceAI",
+        "#ThyroidSurgery",
+        "#ParathyroidSurgery",
+        "#VocalFoldParalysis",
+        "#StudyProtocol"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
-      "paper_id": "2026-12-16-medrxiv-defining_data_driven_synovial_pathotypes_in_psoriatic_arthritis_through_multi_modal_histol",
-      "paper_title": "Defining data-driven synovial pathotypes in psoriatic arthritis through multi-modal histology and machine learning (The PSYNOVIUM Study)",
-      "paper_date": "2026-12-16",
-      "paper_category": "Therapeutic Discovery",
-      "generated_at": "2026-12-22T14:45:13",
+      "paper_id": "2026-12-17-medrxiv-ai_based_analysis_of_perioperative_voice_changes_and_detection_of_postoperative_vocal_fold",
+      "paper_title": "AI-based analysis of perioperative voice changes and detection of postoperative vocal fold dysfunction following thyroid and parathyroid surgery: protocol for the RecurrSens prospective longitudinal observational study",
+      "paper_date": "2026-12-17",
+      "paper_category": "Clinical Translation",
+      "generated_at": "2026-12-23T14:33:15",
       "generator": "openai"
     }
   },
   {
-    "id": "2026-12-16-medrxiv-distinct_profiles_of_ghrelin_dysregulation_in_a_cross_sectional_study_of_parkinson_s_disea",
-    "doi": "10.64898/2026.12.15.26370151",
-    "date": "2026-12-16",
-    "title": "Distinct profiles of ghrelin dysregulation in a cross-sectional study of Parkinson's disease, Lewy body dementias, and Alzheimer's disease",
-    "authors": "Austin-Muttitt, K.; David, B.; Sassi, M.; Lirani-Silva, E.; Bailey, L.; Stoneman, J.; Mohamed, B.; Thomas, F.; Donaghy, P.; Yarnall, A. J.; Morgan, A. H.; Davies, J. S.",
-    "abstract": "The development of blood-based biomarkers of age-related neurodegenerative diseases has the potential to rapidly enhance our understanding of disease mechanisms and the development of new therapies where there is significant unmet need. However, readily accessible circulating biomarkers that distinguish neurodegenerative disease states are currently lacking. In this study, we conducted a multi-site clinical trial to determine whether circulating profiles of both the acylated and unacylated isoforms of the stomach hormone, ghrelin, across a baseline fasting timepoint and three post-prandial timepoints (5, 60 and 180 minute) could distinguish Parkinsons disease (PD) from Parkinsons disease dementia (PDD) (primary aim), and whether it distinguishes between similar but distinct dementias, including dementia with Lewy bodies (DLB) and Alzheimers disease (AD) (secondary aim) (ClinicalTrials.gov ID: NCT05381090). 84 participants completed the trial and following quality control, 78 were analysed (17 in PD, 10 in PDD, 17 in DLB, 14 in AD, and 20 in control groups). We report that the acylated to unacylated ghrelin (AG:UAG) ratio was reduced in PDD compared to PD and was linked to cognitive impairment. This finding was validated via pooled analysis with an independent cohort (total 36 in PD, 18 in PDD). Notably, AG:UAG distinguished PDD from DLB and AD; a classification model trained on AG and UAG was 76% accurate in separating PDD from DLB. In summary, circulating ghrelin profiles could help identify individuals at-risk of cognitive decline and stratify PD, PDD and DLB for clinical trials. Excitingly, we suggest the possibility of disease modifying therapies targeting the ghrelin system to slow or prevent cognitive decline in Lewy body disease.",
-    "category": "Target Biology",
+    "id": "2026-12-18-medrxiv-risk_stratified_cost_effectiveness_of_surveillance_and_prevention_strategies_across_the_ba",
+    "doi": "10.64898/2026.06.12.26355512",
+    "date": "2026-12-18",
+    "title": "Risk-Stratified Cost-Effectiveness of Surveillance and Prevention Strategies Across the Barrett's Esophagus Dysplasia Spectrum",
+    "authors": "Kowada, A.",
+    "abstract": "ObjectiveTo evaluate the cost-effectiveness of risk-stratified esophageal adenocarcinoma (EAC) prevention strategies for patients with Barretts esophagus (BE) and to identify which patient groups benefit most from surveillance, endoscopic eradication therapy (EET), or no surveillance. DesignIncidence-based Markov state-transition models were developed for four entry phenotypes: short-segment BE (SSBE), nondysplastic BE (NDBE), low-grade dysplasia (LGD), and high-grade dysplasia (HGD). Models were calibrated to contemporary U.S. epidemiologic data and conducted from a healthcare payer perspective over a lifetime horizon, with annual cycles and 3% discounting applied to costs and quality-adjusted life years (QALYs). One-way and probabilistic sensitivity analyses were performed across wide parameter ranges, and the willingness-to-pay (WTP) threshold was US$100,000 per QALY gained. Markov cohort analyses were also conducted. SettingUnited States. PopulationA hypothetical cohort of 50-year-old patients with BE stratified by dysplasia grade. InterventionsStandard endoscopy, artificial intelligence (AI)-assisted endoscopy, Cytosponge with endoscopic confirmation, upfront EET followed by annual endoscopy (upfront EET; LGD and HGD only), and no surveillance. Surveillance intervals of 1, 2, 3, 4, 5, and 10 years were evaluated. Main Outcome MeasuresCosts, QALYs, incremental cost-effectiveness ratios (ICERs), and EAC-related deaths. ResultsFor patients with HGD, upfront EET dominated all alternative strategies, yielding the highest health benefit while reducing overall costs. upfront EET had a 99.98% probability of being cost-effective and prevented 42,091 EAC-related deaths per 100,000 patients with BE. Among patients with LGD, annual AI-assisted endoscopy was the preferred strategy, generating 16.41 QALYs at a cost of US$21,092 and an ICER of US$53,882 per QALY gained. Sensitivity analyses identified annual EAC incidence in LGD and post-EET recurrence rates as key drivers of cost-effectiveness; upfront EET became preferred when annual EAC incidence exceeded 0.0154 and post-EET recurrence remained below 0.0096. In NDBE and SSBE, annual AI-assisted endoscopy yielded ICERs of US$322,313 and US$1,143,904 per QALY gained, respectively, both exceeding the WTP threshold. ConclusionsThe cost-effectiveness of preventive strategies for BE varies substantially by dysplasia grade and baseline risk of progression to EAC. These findings support risk-stratified surveillance and prevention strategies and highlight the importance of aligning management decisions with individual progression risk to enhance the value and efficiency of EAC prevention.",
+    "category": "Precision Oncology",
     "source": "medRxiv",
-    "published": "2026-12-16",
-    "updated": "2026-12-16",
-    "primary_category": "neurology",
+    "published": "2026-12-18",
+    "updated": "2026-12-18",
+    "primary_category": "health economics",
     "categories": [
-      "neurology"
+      "health economics"
     ],
     "links": [
       {
         "title": "medRxiv",
-        "url": "https://www.medrxiv.org/content/10.64898/2026.12.15.26370151v1"
+        "url": "https://www.medrxiv.org/content/10.64898/2026.06.12.26355512v3"
       },
       {
         "title": "PDF",
-        "url": "https://www.medrxiv.org/content/10.64898/2026.12.15.26370151v1.full.pdf"
+        "url": "https://www.medrxiv.org/content/10.64898/2026.06.12.26355512v3.full.pdf"
       }
     ],
-    "score": 49,
+    "score": 46,
     "infographic": {
-      "key_insight": "A lower acylated-to-unacylated ghrelin (AG:UAG) ratio distinguished Parkinson’s disease dementia (PDD) from Parkinson’s disease (PD) and was associated with cognitive impairment.",
-      "clinical_relevance": "Circulating ghrelin profiles may support future biomarker development and clinical-trial stratification in neurodegenerative disease, but are not established diagnostic tools.",
+      "key_insight": "Modeling favored upfront endoscopic eradication therapy for high-grade dysplasia and annual AI-assisted endoscopy for low-grade dysplasia in Barrett’s esophagus.",
+      "clinical_relevance": "The findings suggest dysplasia grade could guide resource allocation for esophageal cancer prevention—not AI cancer drug discovery.",
       "method": [
-        "Multi-site, cross-sectional study comparing PD, PDD, dementia with Lewy bodies (DLB), Alzheimer’s disease and controls.",
-        "Measured circulating acylated and unacylated ghrelin while fasting and 5, 60 and 180 minutes after a meal.",
-        "Evaluated group differences, pooled findings with an independent cohort and tested AG/UAG-based classification."
+        "Lifetime Markov models of hypothetical 50-year-old U.S. patients across four Barrett’s esophagus phenotypes.",
+        "Compared surveillance technologies and intervals, eradication therapy, and no surveillance.",
+        "Evaluated costs and quality-adjusted life years with sensitivity analyses at a $100,000/QALY threshold."
       ],
-      "evidence_signal": "Analyses included 78 participants; pooled PD/PDD analysis included 54 participants, and an AG/UAG classifier achieved 76% accuracy separating PDD from DLB.",
-      "watch_item": "Small groups and a cross-sectional design limit generalizability and cannot establish prediction of cognitive decline or therapeutic benefit.",
+      "evidence_signal": "In the models, upfront eradication therapy had a 99.98% probability of cost-effectiveness for high-grade dysplasia; annual AI-assisted endoscopy had an ICER of $53,882/QALY for low-grade dysplasia.",
+      "watch_item": "These are assumption-dependent modeled findings, not clinical trial results, and the supplied abstract omits complete results for lower-risk groups.",
       "hashtags": [
-        "#Ghrelin",
-        "#ParkinsonsDisease",
-        "#LewyBodyDementia",
-        "#Neurodegeneration",
+        "#BarrettsEsophagus",
+        "#EsophagealCancer",
+        "#AIAssistedEndoscopy",
+        "#CostEffectiveness",
+        "#PrecisionPrevention"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-18-medrxiv-risk_stratified_cost_effectiveness_of_surveillance_and_prevention_strategies_across_the_ba",
+      "paper_title": "Risk-Stratified Cost-Effectiveness of Surveillance and Prevention Strategies Across the Barrett's Esophagus Dysplasia Spectrum",
+      "paper_date": "2026-12-18",
+      "paper_category": "Precision Oncology",
+      "generated_at": "2026-12-23T14:33:18",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-18-medrxiv-exhaled_breath_condensate_metabolomics_identifies_cadaverine_linked_to_hyper_inflammation",
+    "doi": "10.64898/2026.12.16.26370605",
+    "date": "2026-12-18",
+    "title": "Exhaled Breath Condensate Metabolomics Identifies Cadaverine linked to Hyper-inflammation and Poor Outcomes in Alcohol-Associated Liver Disease",
+    "authors": "Bindal, V.; Sarin, S. K.; Pandey, S.; Sharma, N.; tripathi, G.; Sevak, j. k.; Sharma, V.; Magar, Y.; Sharma, N.; mathew, B.; Yadav, S.; yadav, p.; Muduli, r. R.; majumdar, t.; yadav, m.; Ahlawat, S.; Maiwall, R.; Sharma, S.; Maras, J. S.",
+    "abstract": "Background and Aims: Severe alcohol associated hepatitis (SAH) is characterized by systemic inflammation, multi organ dysfunction, and high mortality. We investigated whether exhaled breath condensate (EBC) metabolomics captures distinct metabolic signatures reflecting systemic hyperinflammation and enables non invasive outcome prediction in SAH. Methods: Paired EBC and plasma samples from patients with SAH (n=120; 81 survivors and 39 non survivors), alcohol associated cirrhosis (AC; n=120), and healthy controls (HC; n=181) were profiled using UHPLC HRMS. Dietary and demographic influences on healthy EBC metabolomes were assessed. Machine learning using a 70 to 30 training and testing framework identified candidate biomarkers, which were validated in an independent SAH cohort (n=36; 25 survivors and 11 non survivors). The combined SAH cohort (n=156) underwent Cox regression and Kaplan Meier survival analyses to evaluate associations with 30 day mortality. Results: EBC metabolomics identified 338 MS/MS confirmed metabolites. In healthy controls, age and sex had minimal effects, whereas dietary influences affected 64 metabolites (18.9%), primarily associated with energy metabolism, amino acid metabolism, and antioxidant responses (p less than 0.05). SAH patients exhibited a distinct breath metabolic profile with strong EBC plasma concordance (r2 greater than 0.85, p less than 0.05). A metabolite panel comprising cadaverine (FC greater than 5), pantothenic acid (FC greater than 3), xylitol 5 phosphate, citrulline, and galactose 6 phosphate discriminated SAH from AC (FC greater than 1.5, p less than 0.05) and was associated with acute kidney injury, hepatic encephalopathy, and coagulopathy (B greater than 1.5, p less than 0.05). EBC cadaverine levels greater than 680 micromolar and citrulline levels greater than 655 pg per mL were associated with increased 30 day mortality (AUC greater than 0.90, log rank p less than 0.05), with machine learning accuracy, sensitivity, and specificity exceeding 98 percent. Plasma cadaverine levels showed concordance with EBC levels and were significantly elevated in non survivors, with levels greater than 70 ng per mL (p less than 0.05, AUC greater than 0.9, Youden index greater than 63.02 ng per mL). Ex vivo exposure to cadaverine (20 to 300 ng per mL) induced neutrophil activation, degranulation, adhesion and migration, cytokine release, TLR2 and CD36 expression, and reactive oxygen species production, comparable to LPS and PMA stimulation (p less than 0.05), supporting its potential role in neutrophil mediated inflammation and early mortality in SAH. Conclusion: EBC metabolomics provides a promising non invasive approach for early mortality risk stratification in SAH. Cadaverine emerges as a potential breath biomarker linking metabolic dysregulation with neutrophil activation and adverse clinical outcomes.",
+    "category": "Precision Oncology",
+    "source": "medRxiv",
+    "published": "2026-12-18",
+    "updated": "2026-12-18",
+    "primary_category": "gastroenterology",
+    "categories": [
+      "gastroenterology"
+    ],
+    "links": [
+      {
+        "title": "medRxiv",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.12.16.26370605v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.12.16.26370605v1.full.pdf"
+      }
+    ],
+    "score": 46,
+    "infographic": {
+      "key_insight": "Exhaled breath cadaverine was associated with hyperinflammation and 30-day mortality in severe alcohol-associated hepatitis; this is liver-disease biomarker research, not AI cancer drug discovery.",
+      "clinical_relevance": "Breath metabolomics may support future noninvasive risk assessment, but its use for clinical decisions remains investigational.",
+      "method": [
+        "Profiled paired breath condensate and plasma using UHPLC-HRMS.",
+        "Applied machine learning with a 70/30 training–testing split and an independent 36-patient validation cohort.",
+        "Evaluated 30-day mortality associations using Cox regression and Kaplan–Meier analyses."
+      ],
+      "evidence_signal": "The study included 120 initial hepatitis patients, 120 cirrhosis patients, and 181 healthy controls; it reported mortality AUC above 0.90 for elevated breath cadaverine and citrulline.",
+      "watch_item": "The independent validation cohort was small, and the supplied abstract is truncated; reported performance and thresholds need confirmation before clinical implementation.",
+      "hashtags": [
+        "#BreathMetabolomics",
+        "#AlcoholAssociatedHepatitis",
+        "#Cadaverine",
+        "#MachineLearning",
         "#BiomarkerResearch"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
-      "paper_id": "2026-12-16-medrxiv-distinct_profiles_of_ghrelin_dysregulation_in_a_cross_sectional_study_of_parkinson_s_disea",
-      "paper_title": "Distinct profiles of ghrelin dysregulation in a cross-sectional study of Parkinson's disease, Lewy body dementias, and Alzheimer's disease",
-      "paper_date": "2026-12-16",
-      "paper_category": "Target Biology",
-      "generated_at": "2026-12-22T14:45:15",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-12-16-medrxiv-adsmoe_a_mixture_of_experts_based_transformer_autoencoder_for_discovering_multimodal_alzhe",
-    "doi": "10.64898/2026.11.16.26368224",
-    "date": "2026-12-16",
-    "title": "ADSMoE: A mixture-of-experts-based transformer autoencoder for discovering multimodal Alzheimer's disease subtypes",
-    "authors": "Meng, W.; Pan, J.; Yin, M.; Zhuang, P.; Gong, K.; Lin, M.; Xu, J.; Burns, M.; Wu, Y.; Yin, R.",
-    "abstract": "INTRODUCTIONAlzheimers disease (AD) exhibits substantial biological and clinical heterogeneity, posing critical challenges for advancing precision medicine. Existing data-driven approaches often rely on modality-specific clustering or predefined biomarker trajectories, limiting their ability to discover disease subtypes from incomplete, heterogeneous real-world data. METHODSIn this study, we introduce ADSMoE, a mixture-of-experts (MoE)-based multimodal representation learning framework that jointly identifies AD subtypes while accommodating incomplete modality combinations. ADSMoE integrates a Fleximodal MoE encoder with a novel subtype-specific MoE decoder to capture complementary disease characteristics through expert specialization. Using data from 6,771 participants across three independent cohorts, we trained ADSMoE on ADNI and externally validated subtypes in NACC and UKB without model retraining. RESULTSADSMoE identified four AD subtypes with distinct neuroimaging patterns, genetic and proteomic associations, and clinical characteristics. Subtype 1 showed relative cortical preservation and lower p-tau despite high cardiovascular comorbidity. Subtype 2 was oldest, with occipital preservation. Subtype 3 had the highest polygenic risk, widespread atrophy, and greatest cognitive impairment. Subtype 4 showed temporal sparing, parietal-occipital reductions, higher smoking and psychiatric histories, and lower Apo C-I/CEA16. Genetic associations included BIN1 and FRMD4A, while protein associations included STAU1, DCC, and VTI1A. Benchmarking analyses demonstrated robust subtype discovery. External validation showed consistent clinical profiles and genotype differences in NACC and overlapping genetic and proteomic signals in UKB. DISCUSSIONADSMoE advances AD subtyping by uncovering biologically and clinically meaningful AD heterogeneity from incomplete multimodal data, providing a scalable framework for disease stratification, biomarker discovery, and future precision medicine applications in AD.",
-    "category": "Target Biology",
-    "source": "medRxiv",
-    "published": "2026-12-16",
-    "updated": "2026-12-16",
-    "primary_category": "health informatics",
-    "categories": [
-      "health informatics"
-    ],
-    "links": [
-      {
-        "title": "medRxiv",
-        "url": "https://www.medrxiv.org/content/10.64898/2026.11.16.26368224v2"
-      },
-      {
-        "title": "PDF",
-        "url": "https://www.medrxiv.org/content/10.64898/2026.11.16.26368224v2.full.pdf"
-      }
-    ],
-    "score": 41,
-    "infographic": {
-      "key_insight": "ADSMoE identified four biologically and clinically distinct Alzheimer’s disease subtypes; this study concerns disease stratification, not cancer drug discovery.",
-      "clinical_relevance": "The subtypes may inform future biomarker research and precision medicine, but clinical utility for treatment selection remains unestablished.",
-      "method": [
-        "Multimodal transformer autoencoder accommodates incomplete modality combinations.",
-        "Mixture-of-experts encoder learns complementary disease features.",
-        "Subtype-specific mixture-of-experts decoder supports subtype discovery."
-      ],
-      "evidence_signal": "Using 6,771 participants across ADNI, NACC, and UKB, researchers trained on ADNI and externally validated without retraining, reporting consistent clinical profiles and overlapping genetic and proteomic signals.",
-      "watch_item": "External validation supports reproducibility, but the abstract does not establish prospective clinical benefit or treatment-response prediction.",
-      "hashtags": [
-        "#AlzheimersResearch",
-        "#DiseaseSubtyping",
-        "#MultimodalAI",
-        "#MixtureOfExperts",
-        "#BiomarkerDiscovery"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-16-medrxiv-adsmoe_a_mixture_of_experts_based_transformer_autoencoder_for_discovering_multimodal_alzhe",
-      "paper_title": "ADSMoE: A mixture-of-experts-based transformer autoencoder for discovering multimodal Alzheimer's disease subtypes",
-      "paper_date": "2026-12-16",
-      "paper_category": "Target Biology",
-      "generated_at": "2026-12-22T14:45:17",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-12-16-medrxiv-health_insurance_migration_and_social_inequalities_in_cervical_and_breast_cancer_screening",
-    "doi": "10.64898/2026.12.15.26370544",
-    "date": "2026-12-16",
-    "title": "Health insurance, migration, and social inequalities in cervical and breast cancer screening among Colombian women: A cross-sectional analysis of the 2025 National Demographic and Health Survey",
-    "authors": "Galvis-Acevedo, S.; Londono-Gallego, J. L.; Jaramillo-Aguirre, L. S.",
-    "abstract": "Cervical and breast cancer screening coverage in Colombia remains below international targets, and little is known about how health insurance, Venezuelan migration, armed-conflict victimization, and disability shape access at the national level. We analyzed data from the 2025 Colombian National Demographic and Health Survey (ENDS 2025), a nationally representative household survey conducted between May 2024 and January 2025. For cervical screening, we included women aged 25-65 years who had initiated vaginal sexual intercourse and had not undergone hysterectomy (n = 25,067); for mammography, we included women aged 50-69 years (n = 16,750). The outcomes were not being up to date with cervical screening (no cytology, human papillomavirus test, or visual inspection within the past three years) and having no mammogram within the past three years. We estimated weighted prevalences and prevalence ratios (PRs) using Poisson regression, accounting for the complex survey design. Overall, 20.4% (95% CI: 19.1-21.8) of women were not up to date with cervical screening, and 42.4% (95% CI: 39.8-45.0) had no recent mammogram. In adjusted analyses, being uninsured (PR 1.91; 95% CI: 1.61-2.27) and being enrolled in the subsidized insurance scheme (PR 1.27; 1.17-1.37) were associated with not being up to date with cervical screening, as were being born in Venezuela (PR 1.27; 1.09-1.49), having no schooling or only primary education (PR 1.63; 1.47-1.81), and self-identifying as Indigenous (PR 1.24; 1.09-1.41). The gap among migrant women depended on the insurance scheme: it was not observed among women in the contributory scheme (PR 0.94; 0.55-1.59), but it was present among those in the subsidized scheme (PR 1.26; 1.04-1.53) and among uninsured women (PR 1.45; 1.09-1.92). A similar pattern was observed for mammography (uninsured, PR 1.66; 1.43-1.92; born in Venezuela, PR 1.17; 1.02-1.34). Armed-conflict victimization and disability were not independently associated with either outcome. Inequalities in cancer screening in Colombia follow the structure of the health insurance system and overlap with migration status, education, and ethnicity. Expanding effective health insurance enrollment among Venezuelan migrant women and strengthening organized screening within the subsidized scheme could reduce these gaps.",
-    "category": "Target Biology",
-    "source": "medRxiv",
-    "published": "2026-12-16",
-    "updated": "2026-12-16",
-    "primary_category": "public and global health",
-    "categories": [
-      "public and global health"
-    ],
-    "links": [
-      {
-        "title": "medRxiv",
-        "url": "https://www.medrxiv.org/content/10.64898/2026.12.15.26370544v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://www.medrxiv.org/content/10.64898/2026.12.15.26370544v1.full.pdf"
-      }
-    ],
-    "score": 41,
-    "infographic": {
-      "key_insight": "In Colombia, gaps in cervical and breast cancer screening were associated with insurance coverage and Venezuelan birth, with additional cervical screening inequalities linked to education and Indigenous identity.",
-      "clinical_relevance": "The findings may inform more equitable screening access, particularly for uninsured women and Venezuelan-born women outside the contributory insurance scheme.",
-      "method": [
-        "Cross-sectional analysis of Colombia’s nationally representative ENDS 2025 household survey.",
-        "Included 25,067 women eligible for cervical screening and 16,750 women aged 50–69 for mammography.",
-        "Estimated weighted prevalences and adjusted prevalence ratios using Poisson regression accounting for survey design."
-      ],
-      "evidence_signal": "Overall, 20.4% were not up to date with cervical screening and 42.4% had no mammogram within three years; uninsured women had higher adjusted prevalences of both gaps (PR 1.91 and 1.66, respectively).",
-      "watch_item": "This observational screening-access study—not AI drug discovery research—identifies associations rather than causal effects.",
-      "hashtags": [
-        "#CancerScreening",
-        "#HealthEquity",
-        "#Colombia",
-        "#MigrantHealth",
-        "#HealthInsurance"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-16-medrxiv-health_insurance_migration_and_social_inequalities_in_cervical_and_breast_cancer_screening",
-      "paper_title": "Health insurance, migration, and social inequalities in cervical and breast cancer screening among Colombian women: A cross-sectional analysis of the 2025 National Demographic and Health Survey",
-      "paper_date": "2026-12-16",
-      "paper_category": "Target Biology",
-      "generated_at": "2026-12-22T14:45:19",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-12-16-medrxiv-who_actually_has_cancer_a_machine_learning_phenotype_for_accurate_identification_of_cancer",
-    "doi": "10.64898/2026.12.15.26370557",
-    "date": "2026-12-16",
-    "title": "Who actually has cancer?: A machine learning phenotype for accurate identification of cancer cases in the EHR",
-    "authors": "Lash, S.; Baggett, C. D.; Zipple, I. W.; Reeder-Hayes, K.; Wood, W. A.; Fuchs, J.; Leese, P. J.; Nag, S.; Oyinbo, A.; Nandahakumar, S.; Johnson, C. T.; Critchley, C.; Elston Lafata, J.; Troester, M. A.; Krishnamurthy, A.; Thompson, C. A.; Pfaff, E.",
-    "abstract": "ObjectiveComputable phenotyping is widely used to identify patient cohorts in clinical data, but simple approaches (e.g., ICD-10 code matching) are unreliable for cancer, given its heterogeneity and a high frequency of spurious codes in patient records. Manually abstracted cancer registries offer accurate case ascertainment but suffer from reporting lag and incomplete EHR linkage, limiting their use for timely research. We developed and validated a cancer-type-agnostic machine learning phenotype that accurately identifies active cancer cases from EHR data alone, without registry data at the point of use. Materials and MethodsUsing linked data from the UNC Health EHR, a UNC hospital-based cancer registry, and the North Carolina Central Cancer Registry, we built a Positive Class of registry-confirmed cancer cases (12,537 episodes; 12,195 patients) across 11 cancer types and a Negative Class of patients with cancer ICD-10 codes but no registry entry (13,890 episodes; 9,992 patients). EHR-derived features capturing utilization, treatment, and EHR density metrics trained an XGBoost classifier on a 70/15/15 patient-level split, evaluated by AUROC, precision, recall, and F1 score. ResultsThe model achieved an AUROC of 0.92, precision of 0.81, recall of 0.86, and F1 score of 0.83 on the held-out test set. Cancer-related healthcare utilization and EHR density index (drug and procedure residual) features contributed most to classification. ConclusionThis EHR-only phenotype accurately identifies cancer cases without registry dependence and offers a scalable tool for trial recruitment, cohort identification, and cancer surveillance.",
-    "category": "Precision Oncology",
-    "source": "medRxiv",
-    "published": "2026-12-16",
-    "updated": "2026-12-16",
-    "primary_category": "health informatics",
-    "categories": [
-      "health informatics"
-    ],
-    "links": [
-      {
-        "title": "medRxiv",
-        "url": "https://www.medrxiv.org/content/10.64898/2026.12.15.26370557v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://www.medrxiv.org/content/10.64898/2026.12.15.26370557v1.full.pdf"
-      }
-    ],
-    "score": 41,
-    "infographic": {
-      "key_insight": "An EHR-only machine learning phenotype identified active cancer cases across 11 cancer types; this study addresses case identification, not drug discovery.",
-      "clinical_relevance": "The approach could support research cohort identification, trial recruitment, and cancer surveillance without registry data at the point of use.",
-      "method": [
-        "Used linked EHR and cancer registry data to define training labels.",
-        "Trained XGBoost using healthcare utilization, treatment, and EHR density features.",
-        "Evaluated performance with a 70/15/15 patient-level train/validation/test split."
-      ],
-      "evidence_signal": "Using 26,427 episodes from UNC Health, the model achieved held-out test AUROC of 0.92, precision of 0.81, recall of 0.86, and F1 of 0.83.",
-      "watch_item": "Patients with cancer codes but no registry entry were labeled negative, potentially misclassifying cancers missed by registry ascertainment.",
-      "hashtags": [
-        "#CancerResearch",
-        "#MachineLearning",
-        "#ComputablePhenotyping",
-        "#EHR",
-        "#PrecisionOncology"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-16-medrxiv-who_actually_has_cancer_a_machine_learning_phenotype_for_accurate_identification_of_cancer",
-      "paper_title": "Who actually has cancer?: A machine learning phenotype for accurate identification of cancer cases in the EHR",
-      "paper_date": "2026-12-16",
+      "paper_id": "2026-12-18-medrxiv-exhaled_breath_condensate_metabolomics_identifies_cadaverine_linked_to_hyper_inflammation",
+      "paper_title": "Exhaled Breath Condensate Metabolomics Identifies Cadaverine linked to Hyper-inflammation and Poor Outcomes in Alcohol-Associated Liver Disease",
+      "paper_date": "2026-12-18",
       "paper_category": "Precision Oncology",
-      "generated_at": "2026-12-22T14:45:20",
+      "generated_at": "2026-12-23T14:33:20",
       "generator": "openai"
     }
   },
   {
-    "id": "2026-12-16-medrxiv-self_reported_health_symptoms_risk_perceptions_and_willingness_to_participate_in_biospecim",
-    "doi": "10.64898/2026.12.16.26370505",
-    "date": "2026-12-16",
-    "title": "Self-Reported Health Symptoms, Risk Perceptions, and Willingness to Participate in Biospecimen and Neuroimaging Research in Artisanal Gold Mining-Impacted Communities in Ghana",
-    "authors": "Piersson, A. D.; Zubatoure, J. A.; Effah, E. K.; Lopez, A. R.; Quartei, S. T.; Amlalo, J. G.; Tadokera, R.; Asamani, M.; Dotse, S.-Q.",
-    "abstract": "Artisanal and small-scale mining (ASGM) drives environmental contamination and neurotoxic exposure in Ghana, yet community risk perception and research readiness are poorly characterised. In this study, we conducted a cross-sectional study to assess symptom burden, perceived vulnerability, and biomarker/neuroimaging participation willingness among Obuasi (Ashanti Region, n = 297) and Tarkwa (Western Region, n = 301) residents in Ghana using structured questionnaires. Overall, the most frequent problems were stomach cramps/pain (56.2%) and fatigue (51.2%). Slightly less than half of respondents reported frequent illness attributed to contaminated water (48%) and food (47.8%). Paradoxically, most respondents perceived low personal vulnerability to related diseases. Most respondents perceived high symptoms associated with heavy metal exposures to health and wellbeing (62.9%) and prioritized routine water/food testing (70.6%) as the most preferred government intervention. Slightly more than half of participants were willing to provide urine (55.7%) and blood (52.3%), undergo brain imaging (65.7%), and permit data use for artificial intelligence. Gastrointestinal symptoms (pain, vomiting, diarrhoea) reduced willingness for urine/blood/hair samples; vomiting and cramps lowered nail donation. Fatigue, conversely, increased brain imaging/artificial intelligence consent. Frequent food-related illness ([&ge;]2 episodes/12 months) further decreased urine/blood/nail willingness. Perceived vulnerability to water/food-borne disease, and unsafe food perception, boosted willingness to provide biospecimen. In Obuasi, food/water contamination concern predicted lower willingness to provide urine (absent in Tarkwa). In Obuasi, concerns about food and water contamination were associated with lower willingness to provide urine samples; this association was not observed in Tarkwa. Concern about water source contamination increased willingness to volunteer nail sample. The community differences reveal ASGM experience heterogeneity yet strong neuroscience research openness. Tailored risk communication to communities and biomarkers/neuroimaging study design may be crucial to guide participation.",
-    "category": "Target Biology",
+    "id": "2026-12-18-medrxiv-photoacoustic_imaging_of_intestinal_physiological_biomarkers_in_infants_and_children",
+    "doi": "10.64898/2026.09.14.26362277",
+    "date": "2026-12-18",
+    "title": "Photoacoustic imaging of intestinal physiological biomarkers in infants and children",
+    "authors": "Wright, P.; Paige, L.; Norona, S.; Welch, C. D.; Zeller, K. A.; Weis, V. G.; Weis, J. A.",
+    "abstract": "BackgroundA major hallmark of necrotizing enterocolitis (NEC) is intestinal hypoxia, but detection of this feature is difficult. Photoacoustic imaging (PAI) is an emerging imaging method to noninvasively visualize intestinal oxygenation and microvasculature and is promising for improved NEC detection. Prior to clinical translation of PAI for NEC detection, initial studies must be performed in a pediatric population to assess safety and feasibility. MethodsUnder IRB approval, eighteen healthy pediatric participants underwent PAI scans before and after eating a lipid-rich snack. PAI was acquired in each abdominal quadrant with intestinal regions-of-interest (ROI) manually drawn on each image series to measure averaged values of deoxygenated hemoglobin (Hb), oxygenated hemoglobin (HbO2), total hemoglobin (HbT), and oxygen saturation (sO2). ResultsMinor temporary erythema and pressure from safety goggles in some participants were the only adverse events reported. Pre-/post-prandial changes for HbT, HbO2, Hb, and sO2 were assessed for each abdominal region and age cohort. Results showed significant post-prandial hyperemia in the intestines with no changes in bowel oxygenation. ConclusionsPAI shows strong preliminary evidence as a safe and feasible imaging modality for evaluating intestinal blood flow in pediatric patients to detect physiological changes in bowel microvasculature and shows strong potential as a quantitative biomarker for assessment and monitoring of intestinal vascular health. New and NoteworthyThis study provides preliminary evidence supporting the safety and feasibility of photoacoustic imaging (PAI) for noninvasive assessment of intestinal microvascular physiology in infants and children. We demonstrate that PAI detects significant postprandial increases in intestinal hemoglobin content without changes in oxygen saturation, consistent with physiological hyperemia. These findings establish a foundation for the clinical translation of PAI to assess intestinal vascular health and potentially improve detection of pediatric gastrointestinal diseases.",
+    "category": "Clinical Translation",
     "source": "medRxiv",
-    "published": "2026-12-16",
-    "updated": "2026-12-16",
-    "primary_category": "public and global health",
+    "published": "2026-12-18",
+    "updated": "2026-12-18",
+    "primary_category": "radiology and imaging",
     "categories": [
-      "public and global health"
+      "radiology and imaging"
     ],
     "links": [
       {
         "title": "medRxiv",
-        "url": "https://www.medrxiv.org/content/10.64898/2026.12.16.26370505v1"
+        "url": "https://www.medrxiv.org/content/10.64898/2026.09.14.26362277v2"
       },
       {
         "title": "PDF",
-        "url": "https://www.medrxiv.org/content/10.64898/2026.12.16.26370505v1.full.pdf"
+        "url": "https://www.medrxiv.org/content/10.64898/2026.09.14.26362277v2.full.pdf"
+      }
+    ],
+    "score": 46,
+    "infographic": {
+      "key_insight": "Photoacoustic imaging detected meal-related increases in intestinal hemoglobin content without changes in oxygen saturation in healthy infants and children.",
+      "clinical_relevance": "This preliminary pediatric imaging study—not AI cancer drug discovery research—supports further investigation of noninvasive intestinal vascular assessment, potentially relevant to necrotizing enterocolitis.",
+      "method": [
+        "Scanned 18 healthy pediatric participants before and after a lipid-rich snack.",
+        "Acquired photoacoustic images in all four abdominal quadrants.",
+        "Manually outlined intestinal regions to quantify hemoglobin measures and oxygen saturation."
+      ],
+      "evidence_signal": "The study reported significant post-meal intestinal hyperemia, unchanged oxygen saturation, and only minor temporary erythema and pressure from safety goggles in some participants.",
+      "watch_item": "The small, healthy cohort establishes preliminary feasibility but does not demonstrate diagnostic accuracy for necrotizing enterocolitis.",
+      "hashtags": [
+        "#PhotoacousticImaging",
+        "#PediatricResearch",
+        "#IntestinalHealth",
+        "#Microvasculature",
+        "#ClinicalTranslation"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-18-medrxiv-photoacoustic_imaging_of_intestinal_physiological_biomarkers_in_infants_and_children",
+      "paper_title": "Photoacoustic imaging of intestinal physiological biomarkers in infants and children",
+      "paper_date": "2026-12-18",
+      "paper_category": "Clinical Translation",
+      "generated_at": "2026-12-23T14:33:22",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-17-medrxiv-real_world_impact_of_artificial_intelligence_automated_retinal_image_analysis_systems_aria",
+    "doi": "10.64898/2026.12.16.26370617",
+    "date": "2026-12-17",
+    "title": "Real-world impact of Artificial Intelligence Automated Retinal Image Analysis Systems (ARIAS) on diabetic retinopathy (DR) progression and missed cases of referable DR",
+    "authors": "Adhikari, N. G.; Shakespeare, R.; Olvera-Barrios, A.; Chambers, R.; Bolter, L.; Anderson, J.; Webster, L.; Mann, S. S.; Warwick, A.; Fajtl, J.; Welikala, R.; Barman, S. A.; Egan, C.; Tufail, A.; Owen, C. G.; Rudnicka, A. R.",
+    "abstract": "BackgroundAutomated retinal image analysis systems (ARIAS) are effective for detecting diabetic retinopathy (DR), but the impact of extending recall to 2-years for ARIAS test-negatives has not been assessed. MethodsEight ARIAS processed images, in shadow mode, from 114 432 individuals attending routine digital screening at the multiethnic North-East London (NEL) diabetic eye screening programme (DESP) between Jan-2021 to Dec-2024. Impact was measured as DR treatments received within 24 months that would not have occurred under 2-year recall of ARIAS test-negatives. Progression rates to referable DR were determined for all individuals with no-referable DR at baseline (usual DESP pathway without ARIAS), and validated internally (all registered NEL encounters, 2012-2024) and externally (multiethnic South-East London DESP, 2012-2023). Progression rates were also determined for those who were also ARIAS test-negative at baseline. FindingsCompared with current care without ARIAS, two-year recall of ARIAS test-negatives would have resulted in 0-10 missed or delayed DR treatments per 114 432 individuals screened, depending on the ARIAS. There was no evidence of ethnic inequity. Progression to proliferative DR was low, even among those with mild/background DR in both eyes at baseline (0{middle dot}56% [95% CI 0{middle dot}43-0{middle dot}73] over two years, human-only pathway). Both validation datasets confirmed these rates. Progression to referable DR was lower in the subset who were also ARIAS test-negative at baseline. For all individuals with no-referable DR at baseline, the proportion progressing to proliferative DR after 1-year following usual DESP pathway was higher/similar to the proportion progressing after 2-years in the subset with no-referable DR that were ARIAS test-negative at baseline. InterpretationRisk of missed or delayed treatment under two-year recall of ARIAS test-negative is low overall and across ethnic groups, supporting real-world use of ARIAS in diabetic eye screening to extend re-screening intervals and create capacity. FundingWellcome Trust (2022, 224390/Z/21/Z). Research in contextO_ST_ABSEvidence before this studyC_ST_ABSDiabetic retinopathy (DR) is a progressive microvascular complication of diabetes and a major cause of preventable visual impairment. We searched PubMed from 2019 to 2026, for studies conducted in humans using the following search terms: (\"Diabetic Retinopathy\"[Mesh] OR \"diabetic retinopathy\"[tiab]) AND (\"Disease Progression\"[Mesh] OR \"disease progression\"[tiab] OR progression[tiab] OR \"progression rate\"[tiab] OR (progression[tiab] AND proliferative[tiab] AND \"diabetic retinopathy\"[tiab])) AND (\"Incidence\"[Mesh] OR incidence[tiab] OR \"natural history\"[tiab] OR \"longitudinal study\"[tiab] OR \"cohort study\"[tiab] OR \"observational study\"[tiab] OR \"follow-up study\"[tiab]), excluding treatment, therapy, intervention, and clinical trial studies. Previous longitudinal studies have shown that DR progression is strongly associated with baseline retinopathy severity, with substantially higher risks of progression to sight-threatening or proliferative DR among people with existing non-proliferative disease than among those with no retinopathy. However, reported progression rates vary considerably between studies because of differences in study populations, baseline retinopathy severity, grading systems, follow-up duration, and definitions of progression. Contemporary evidence describing real-world progression from specific non-referable diabetic retinopathy grades over short screening intervals in large, routinely screened populations remains comparatively limited. Evidence is also limited on longitudinal analysis around the safety of automated retinal image analysis systems (ARIAS) in routine screening, particularly regarding screening recall, subsequent progression and treatment among people classified as test negative. Added value of this studyWe assessed the impact of ARIAS on potential missed treatment opportunities if ARIAS were to be used to triage test-positives for human grading and test-negatives for screening recall in 2-years. Using real-world data from diverse population of 114 432 individuals undergoing routine digital screening for DR, images were processed, in shadow mode, through eight ARIAS algorithms. Individuals were followed-up for 24 months after baseline to ascertain DR treatments received after baseline that would not have occurred under 2-year recall of ARIAS test-negatives. Progression rates to referable DR were determined for all individuals with no-referable DR at baseline (final agreed human grade) and validated against two large multiethnic screening centres of all individuals registered since 2012. Compared with current screening care pathways without ARIAS, two-year recall of ARIAS test-negatives would have resulted in 0-10 missed or delayed DR treatments per 114 432 individuals screened, depending on the ARIAS, over the subsequent 24 months ([&le;]0{middle dot}009%). There was no evidence of ethnic inequity. Compared with usual DESP care pathways those also classified as ARIAS test-negative had lower progression rates to referable DR over the next 1 and 2 years. For all individuals with no-referable DR at baseline, the proportion progressing to proliferative DR after 1-year following usual DESP care pathways was higher/similar to the proportion progressing for proliferative DR after 2-years in those with no-referable DR that were also ARIAS test-negative at baseline. Implications of all the available evidenceOur findings suggest that ARIAS can identify those at low short-term risk of presence or development of referable DR requiring treatment, while substantially reducing the volume of screening encounters needing human grading. Although a proportion of referable disease would have been missed, this resulted in an even smaller proportion of missed/delayed treatment opportunities ([&le;]0.009%) over a 2-year follow-up period. The low 2-year progression rates to referable DR observed among ARIAS test-negative patients, whose human final grade was mild DR at baseline suggest that extending recall to 2 years for ARIAS test negative encounters is safe. This could further reduce screening appointments beyond reductions already achieved through existing biennial screening pathways. These findings support the use of ARIAS not only as a triage tool but also for extended screening intervals from 1 to 2 years. Nevertheless, on-going surveillance after implementation will be important. O_FIG O_LINKSMALLFIG WIDTH=200 HEIGHT=105 SRC=\"FIGDIR/small/26370617v1_ufig1.gif\" ALT=\"Figure 1\"> View larger version (30K): org.highwire.dtl.DTLVardef@2c502aorg.highwire.dtl.DTLVardef@1431028org.highwire.dtl.DTLVardef@1d9d7aborg.highwire.dtl.DTLVardef@de4588_HPS_FORMAT_FIGEXP M_FIG C_FIG",
+    "category": "Clinical Translation",
+    "source": "medRxiv",
+    "published": "2026-12-17",
+    "updated": "2026-12-17",
+    "primary_category": "ophthalmology",
+    "categories": [
+      "ophthalmology"
+    ],
+    "links": [
+      {
+        "title": "medRxiv",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.12.16.26370617v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.12.16.26370617v1.full.pdf"
       }
     ],
     "score": 41,
     "infographic": {
-      "key_insight": "Residents of two mining-impacted Ghanaian communities reported substantial symptom burdens and openness to biospecimen and brain-imaging research despite generally low perceived personal disease vulnerability.",
-      "clinical_relevance": "Findings may inform community engagement for environmental exposure and neuroscience studies, not AI cancer drug discovery or clinical treatment.",
+      "key_insight": "This diabetic eye screening study—not cancer drug discovery—estimated that two-year recall for AI-negative results would miss or delay few diabetic retinopathy treatments.",
+      "clinical_relevance": "AI-guided recall intervals could free screening capacity while maintaining low treatment-delay risk, subject to system-specific evaluation.",
       "method": [
-        "Cross-sectional questionnaire survey in Obuasi and Tarkwa, Ghana.",
-        "Included 598 residents: 297 in Obuasi and 301 in Tarkwa.",
-        "Assessed self-reported symptoms, risk perceptions, and willingness to participate in research."
+        "Eight automated retinal image analysis systems assessed images from 114,432 people in shadow mode without changing care.",
+        "Researchers estimated treatments missed or delayed within 24 months under two-year recall for AI-negative results.",
+        "Retinopathy progression estimates were validated in historical North-East and South-East London screening datasets."
       ],
-      "evidence_signal": "Stomach pain or cramps affected 56.2% and fatigue 51.2%; willingness was 55.7% for urine sampling, 52.3% for blood sampling, and 65.7% for brain imaging.",
-      "watch_item": "Cross-sectional self-reports cannot establish exposure-related causation or confirm that stated willingness translates into participation.",
+      "evidence_signal": "Estimated missed or delayed treatments ranged from 0–10 per 114,432 people screened, depending on the AI system, with no evidence of ethnic inequity.",
+      "watch_item": "Two-year AI-guided recall was modeled rather than implemented prospectively, so real-world safety requires monitoring.",
       "hashtags": [
-        "#EnvironmentalHealth",
-        "#Ghana",
-        "#ArtisanalMining",
-        "#ResearchParticipation",
-        "#Neuroimaging"
+        "#DiabeticRetinopathy",
+        "#RetinalScreening",
+        "#MedicalAI",
+        "#ClinicalTranslation",
+        "#HealthEquity"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
-      "paper_id": "2026-12-16-medrxiv-self_reported_health_symptoms_risk_perceptions_and_willingness_to_participate_in_biospecim",
-      "paper_title": "Self-Reported Health Symptoms, Risk Perceptions, and Willingness to Participate in Biospecimen and Neuroimaging Research in Artisanal Gold Mining-Impacted Communities in Ghana",
-      "paper_date": "2026-12-16",
-      "paper_category": "Target Biology",
-      "generated_at": "2026-12-22T14:45:22",
+      "paper_id": "2026-12-17-medrxiv-real_world_impact_of_artificial_intelligence_automated_retinal_image_analysis_systems_aria",
+      "paper_title": "Real-world impact of Artificial Intelligence Automated Retinal Image Analysis Systems (ARIAS) on diabetic retinopathy (DR) progression and missed cases of referable DR",
+      "paper_date": "2026-12-17",
+      "paper_category": "Clinical Translation",
+      "generated_at": "2026-12-23T14:33:23",
       "generator": "openai"
     }
   }

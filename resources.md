@@ -1,60 +1,60 @@
 # AI Medicine Progress Public Resources
 
-Generated: 2026-12-22
+Generated: 2026-12-23
 Public site: https://dutoaa.github.io/ai-cancer-drug-discovery-progress/
 
-## 1. Deep Learning of SEEG High-Frequency Oscillations Predicts Postsurgical Seizure Outcomes Best in Lesional Epilepsy
+## 1. Foundation model-based whole-slide image analysis in prediction of metastatic risk and clinical outcomes in cutaneous squamous cell carcinoma
 
-- Date: 2026-12-16
-- Category: Clinical Translation
-- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.12.16.26370483v1
-- PDF: https://www.medrxiv.org/content/10.64898/2026.12.16.26370483v1.full.pdf
-- Infographic JSON: https://dutoaa.github.io/ai-cancer-drug-discovery-progress/infographics/2026-12-16-medrxiv-deep_learning_of_seeg_high_frequency_oscillations_predicts_postsurgical_seizure_outcomes_b_infographic.json
-
-## 2. Defining data-driven synovial pathotypes in psoriatic arthritis through multi-modal histology and machine learning (The PSYNOVIUM Study)
-
-- Date: 2026-12-16
-- Category: Therapeutic Discovery
-- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.11.06.26367442v2
-- PDF: https://www.medrxiv.org/content/10.64898/2026.11.06.26367442v2.full.pdf
-- Infographic JSON: https://dutoaa.github.io/ai-cancer-drug-discovery-progress/infographics/2026-12-16-medrxiv-defining_data_driven_synovial_pathotypes_in_psoriatic_arthritis_through_multi_modal_histol_infographic.json
-
-## 3. Distinct profiles of ghrelin dysregulation in a cross-sectional study of Parkinson's disease, Lewy body dementias, and Alzheimer's disease
-
-- Date: 2026-12-16
-- Category: Target Biology
-- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.12.15.26370151v1
-- PDF: https://www.medrxiv.org/content/10.64898/2026.12.15.26370151v1.full.pdf
-- Infographic JSON: https://dutoaa.github.io/ai-cancer-drug-discovery-progress/infographics/2026-12-16-medrxiv-distinct_profiles_of_ghrelin_dysregulation_in_a_cross_sectional_study_of_parkinson_s_disea_infographic.json
-
-## 4. ADSMoE: A mixture-of-experts-based transformer autoencoder for discovering multimodal Alzheimer's disease subtypes
-
-- Date: 2026-12-16
-- Category: Target Biology
-- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.11.16.26368224v2
-- PDF: https://www.medrxiv.org/content/10.64898/2026.11.16.26368224v2.full.pdf
-- Infographic JSON: https://dutoaa.github.io/ai-cancer-drug-discovery-progress/infographics/2026-12-16-medrxiv-adsmoe_a_mixture_of_experts_based_transformer_autoencoder_for_discovering_multimodal_alzhe_infographic.json
-
-## 5. Health insurance, migration, and social inequalities in cervical and breast cancer screening among Colombian women: A cross-sectional analysis of the 2025 National Demographic and Health Survey
-
-- Date: 2026-12-16
-- Category: Target Biology
-- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.12.15.26370544v1
-- PDF: https://www.medrxiv.org/content/10.64898/2026.12.15.26370544v1.full.pdf
-- Infographic JSON: https://dutoaa.github.io/ai-cancer-drug-discovery-progress/infographics/2026-12-16-medrxiv-health_insurance_migration_and_social_inequalities_in_cervical_and_breast_cancer_screening_infographic.json
-
-## 6. Who actually has cancer?: A machine learning phenotype for accurate identification of cancer cases in the EHR
-
-- Date: 2026-12-16
+- Date: 2026-12-17
 - Category: Precision Oncology
-- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.12.15.26370557v1
-- PDF: https://www.medrxiv.org/content/10.64898/2026.12.15.26370557v1.full.pdf
-- Infographic JSON: https://dutoaa.github.io/ai-cancer-drug-discovery-progress/infographics/2026-12-16-medrxiv-who_actually_has_cancer_a_machine_learning_phenotype_for_accurate_identification_of_cancer_infographic.json
+- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.12.15.26370499v1
+- PDF: https://www.medrxiv.org/content/10.64898/2026.12.15.26370499v1.full.pdf
+- Infographic JSON: https://dutoaa.github.io/ai-cancer-drug-discovery-progress/infographics/2026-12-17-medrxiv-foundation_model_based_whole_slide_image_analysis_in_prediction_of_metastatic_risk_and_cli_infographic.json
 
-## 7. Self-Reported Health Symptoms, Risk Perceptions, and Willingness to Participate in Biospecimen and Neuroimaging Research in Artisanal Gold Mining-Impacted Communities in Ghana
+## 2. Evaluating large language models for clinical decision support in resource-constrained settings: protocol for a multicountry prospective observational platform study with a primary healthcare use case (silentMOOVE)
 
-- Date: 2026-12-16
-- Category: Target Biology
-- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.12.16.26370505v1
-- PDF: https://www.medrxiv.org/content/10.64898/2026.12.16.26370505v1.full.pdf
-- Infographic JSON: https://dutoaa.github.io/ai-cancer-drug-discovery-progress/infographics/2026-12-16-medrxiv-self_reported_health_symptoms_risk_perceptions_and_willingness_to_participate_in_biospecim_infographic.json
+- Date: 2026-12-18
+- Category: Clinical Translation
+- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.12.16.26370656v1
+- PDF: https://www.medrxiv.org/content/10.64898/2026.12.16.26370656v1.full.pdf
+- Infographic JSON: https://dutoaa.github.io/ai-cancer-drug-discovery-progress/infographics/2026-12-18-medrxiv-evaluating_large_language_models_for_clinical_decision_support_in_resource_constrained_set_infographic.json
+
+## 3. AI-based analysis of perioperative voice changes and detection of postoperative vocal fold dysfunction following thyroid and parathyroid surgery: protocol for the RecurrSens prospective longitudinal observational study
+
+- Date: 2026-12-17
+- Category: Clinical Translation
+- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.12.13.26370340v2
+- PDF: https://www.medrxiv.org/content/10.64898/2026.12.13.26370340v2.full.pdf
+- Infographic JSON: https://dutoaa.github.io/ai-cancer-drug-discovery-progress/infographics/2026-12-17-medrxiv-ai_based_analysis_of_perioperative_voice_changes_and_detection_of_postoperative_vocal_fold_infographic.json
+
+## 4. Risk-Stratified Cost-Effectiveness of Surveillance and Prevention Strategies Across the Barrett's Esophagus Dysplasia Spectrum
+
+- Date: 2026-12-18
+- Category: Precision Oncology
+- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.06.12.26355512v3
+- PDF: https://www.medrxiv.org/content/10.64898/2026.06.12.26355512v3.full.pdf
+- Infographic JSON: https://dutoaa.github.io/ai-cancer-drug-discovery-progress/infographics/2026-12-18-medrxiv-risk_stratified_cost_effectiveness_of_surveillance_and_prevention_strategies_across_the_ba_infographic.json
+
+## 5. Exhaled Breath Condensate Metabolomics Identifies Cadaverine linked to Hyper-inflammation and Poor Outcomes in Alcohol-Associated Liver Disease
+
+- Date: 2026-12-18
+- Category: Precision Oncology
+- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.12.16.26370605v1
+- PDF: https://www.medrxiv.org/content/10.64898/2026.12.16.26370605v1.full.pdf
+- Infographic JSON: https://dutoaa.github.io/ai-cancer-drug-discovery-progress/infographics/2026-12-18-medrxiv-exhaled_breath_condensate_metabolomics_identifies_cadaverine_linked_to_hyper_inflammation_infographic.json
+
+## 6. Photoacoustic imaging of intestinal physiological biomarkers in infants and children
+
+- Date: 2026-12-18
+- Category: Clinical Translation
+- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.09.14.26362277v2
+- PDF: https://www.medrxiv.org/content/10.64898/2026.09.14.26362277v2.full.pdf
+- Infographic JSON: https://dutoaa.github.io/ai-cancer-drug-discovery-progress/infographics/2026-12-18-medrxiv-photoacoustic_imaging_of_intestinal_physiological_biomarkers_in_infants_and_children_infographic.json
+
+## 7. Real-world impact of Artificial Intelligence Automated Retinal Image Analysis Systems (ARIAS) on diabetic retinopathy (DR) progression and missed cases of referable DR
+
+- Date: 2026-12-17
+- Category: Clinical Translation
+- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.12.16.26370617v1
+- PDF: https://www.medrxiv.org/content/10.64898/2026.12.16.26370617v1.full.pdf
+- Infographic JSON: https://dutoaa.github.io/ai-cancer-drug-discovery-progress/infographics/2026-12-17-medrxiv-real_world_impact_of_artificial_intelligence_automated_retinal_image_analysis_systems_aria_infographic.json
