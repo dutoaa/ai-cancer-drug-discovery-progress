@@ -1,60 +1,44 @@
 # AI Medicine Progress Public Resources
 
-Generated: 2026-12-23
+Generated: 2026-12-25
 Public site: https://dutoaa.github.io/ai-cancer-drug-discovery-progress/
 
-## 1. Foundation model-based whole-slide image analysis in prediction of metastatic risk and clinical outcomes in cutaneous squamous cell carcinoma
+## 1. Cell-oriented virtual spatial transcriptomics from hematoxylin and eosin stained slides and matched bulk RNA in a pan-cancer real-world cohort
 
-- Date: 2026-12-17
+- Date: 2026-12-21
 - Category: Precision Oncology
-- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.12.15.26370499v1
-- PDF: https://www.medrxiv.org/content/10.64898/2026.12.15.26370499v1.full.pdf
-- Infographic JSON: https://dutoaa.github.io/ai-cancer-drug-discovery-progress/infographics/2026-12-17-medrxiv-foundation_model_based_whole_slide_image_analysis_in_prediction_of_metastatic_risk_and_cli_infographic.json
+- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.12.18.26370668v1
+- PDF: https://www.medrxiv.org/content/10.64898/2026.12.18.26370668v1.full.pdf
+- Infographic JSON: https://dutoaa.github.io/ai-cancer-drug-discovery-progress/infographics/2026-12-21-medrxiv-cell_oriented_virtual_spatial_transcriptomics_from_hematoxylin_and_eosin_stained_slides_an_infographic.json
 
-## 2. Evaluating large language models for clinical decision support in resource-constrained settings: protocol for a multicountry prospective observational platform study with a primary healthcare use case (silentMOOVE)
+## 2. Large language model priors guide patient selection and phase III trial decisions
 
-- Date: 2026-12-18
-- Category: Clinical Translation
-- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.12.16.26370656v1
-- PDF: https://www.medrxiv.org/content/10.64898/2026.12.16.26370656v1.full.pdf
-- Infographic JSON: https://dutoaa.github.io/ai-cancer-drug-discovery-progress/infographics/2026-12-18-medrxiv-evaluating_large_language_models_for_clinical_decision_support_in_resource_constrained_set_infographic.json
+- Date: 2026-12-21
+- Category: Target Biology
+- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.12.17.26370786v1
+- PDF: https://www.medrxiv.org/content/10.64898/2026.12.17.26370786v1.full.pdf
+- Infographic JSON: https://dutoaa.github.io/ai-cancer-drug-discovery-progress/infographics/2026-12-21-medrxiv-large_language_model_priors_guide_patient_selection_and_phase_iii_trial_decisions_infographic.json
 
-## 3. AI-based analysis of perioperative voice changes and detection of postoperative vocal fold dysfunction following thyroid and parathyroid surgery: protocol for the RecurrSens prospective longitudinal observational study
+## 3. Predictive performance is not enough to identify cancer biomarkers
 
-- Date: 2026-12-17
-- Category: Clinical Translation
-- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.12.13.26370340v2
-- PDF: https://www.medrxiv.org/content/10.64898/2026.12.13.26370340v2.full.pdf
-- Infographic JSON: https://dutoaa.github.io/ai-cancer-drug-discovery-progress/infographics/2026-12-17-medrxiv-ai_based_analysis_of_perioperative_voice_changes_and_detection_of_postoperative_vocal_fold_infographic.json
+- Date: 2026-12-21
+- Category: Target Biology
+- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.12.18.26370845v1
+- PDF: https://www.medrxiv.org/content/10.64898/2026.12.18.26370845v1.full.pdf
+- Infographic JSON: https://dutoaa.github.io/ai-cancer-drug-discovery-progress/infographics/2026-12-21-medrxiv-predictive_performance_is_not_enough_to_identify_cancer_biomarkers_infographic.json
 
-## 4. Risk-Stratified Cost-Effectiveness of Surveillance and Prevention Strategies Across the Barrett's Esophagus Dysplasia Spectrum
+## 4. Benchmarking Agentic AI for Clinico-Genomic Data Analysis
 
-- Date: 2026-12-18
+- Date: 2026-12-21
 - Category: Precision Oncology
-- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.06.12.26355512v3
-- PDF: https://www.medrxiv.org/content/10.64898/2026.06.12.26355512v3.full.pdf
-- Infographic JSON: https://dutoaa.github.io/ai-cancer-drug-discovery-progress/infographics/2026-12-18-medrxiv-risk_stratified_cost_effectiveness_of_surveillance_and_prevention_strategies_across_the_ba_infographic.json
+- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.12.17.26370761v1
+- PDF: https://www.medrxiv.org/content/10.64898/2026.12.17.26370761v1.full.pdf
+- Infographic JSON: https://dutoaa.github.io/ai-cancer-drug-discovery-progress/infographics/2026-12-21-medrxiv-benchmarking_agentic_ai_for_clinico_genomic_data_analysis_infographic.json
 
-## 5. Exhaled Breath Condensate Metabolomics Identifies Cadaverine linked to Hyper-inflammation and Poor Outcomes in Alcohol-Associated Liver Disease
+## 5. Potential Clinical and Economic Consequences of Removing Colorectal Cancer Screening from Medicare Advantage Star Ratings
 
-- Date: 2026-12-18
+- Date: 2026-12-21
 - Category: Precision Oncology
-- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.12.16.26370605v1
-- PDF: https://www.medrxiv.org/content/10.64898/2026.12.16.26370605v1.full.pdf
-- Infographic JSON: https://dutoaa.github.io/ai-cancer-drug-discovery-progress/infographics/2026-12-18-medrxiv-exhaled_breath_condensate_metabolomics_identifies_cadaverine_linked_to_hyper_inflammation_infographic.json
-
-## 6. Photoacoustic imaging of intestinal physiological biomarkers in infants and children
-
-- Date: 2026-12-18
-- Category: Clinical Translation
-- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.09.14.26362277v2
-- PDF: https://www.medrxiv.org/content/10.64898/2026.09.14.26362277v2.full.pdf
-- Infographic JSON: https://dutoaa.github.io/ai-cancer-drug-discovery-progress/infographics/2026-12-18-medrxiv-photoacoustic_imaging_of_intestinal_physiological_biomarkers_in_infants_and_children_infographic.json
-
-## 7. Real-world impact of Artificial Intelligence Automated Retinal Image Analysis Systems (ARIAS) on diabetic retinopathy (DR) progression and missed cases of referable DR
-
-- Date: 2026-12-17
-- Category: Clinical Translation
-- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.12.16.26370617v1
-- PDF: https://www.medrxiv.org/content/10.64898/2026.12.16.26370617v1.full.pdf
-- Infographic JSON: https://dutoaa.github.io/ai-cancer-drug-discovery-progress/infographics/2026-12-17-medrxiv-real_world_impact_of_artificial_intelligence_automated_retinal_image_analysis_systems_aria_infographic.json
+- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.12.18.26370907v1
+- PDF: https://www.medrxiv.org/content/10.64898/2026.12.18.26370907v1.full.pdf
+- Infographic JSON: https://dutoaa.github.io/ai-cancer-drug-discovery-progress/infographics/2026-12-21-medrxiv-potential_clinical_and_economic_consequences_of_removing_colorectal_cancer_screening_from_infographic.json

@@ -1,0 +1,26 @@
+{
+  "key_insight": "Virtual ST predicts spatial gene expression from routine H&E tumor slides, with matched bulk RNA further improving accuracy.",
+  "clinical_relevance": "Predicted spatial HAVCR2 (TIM-3) heterogeneity was associated with shorter progression-free survival during pembrolizumab treatment in NSCLC, suggesting a research biomarker rather than a validated treatment-selection tool.",
+  "method": [
+    "Uses Virchow2 pathology foundation model features to predict whole-transcriptome spatial expression.",
+    "Centers predictions on segmented nuclei and aggregates them within a tunable radius.",
+    "Optionally incorporates matched bulk RNA to improve predictions."
+  ],
+  "evidence_signal": "Training and validation covered 387 tumors from 384 patients across nine cancer types; in held-out samples, over 4,500 genes achieved Spearman correlations above 0.56, while the 121-patient NSCLC analysis found a HAVCR2 heterogeneity association with progression-free survival (HR 1.77; p = 0.042).",
+  "watch_item": "Predicted expression is not directly measured spatial transcriptomics, and the outcome association needs independent prospective validation before clinical use.",
+  "hashtags": [
+    "#SpatialTranscriptomics",
+    "#ComputationalPathology",
+    "#PrecisionOncology",
+    "#TumorMicroenvironment",
+    "#ImmunotherapyBiomarkers"
+  ],
+  "model": "gpt-6.1-sol",
+  "service_tier": "ultrafast",
+  "paper_id": "2026-12-21-medrxiv-cell_oriented_virtual_spatial_transcriptomics_from_hematoxylin_and_eosin_stained_slides_an",
+  "paper_title": "Cell-oriented virtual spatial transcriptomics from hematoxylin and eosin stained slides and matched bulk RNA in a pan-cancer real-world cohort",
+  "paper_date": "2026-12-21",
+  "paper_category": "Precision Oncology",
+  "generated_at": "2026-12-25T14:27:38",
+  "generator": "openai"
+}
