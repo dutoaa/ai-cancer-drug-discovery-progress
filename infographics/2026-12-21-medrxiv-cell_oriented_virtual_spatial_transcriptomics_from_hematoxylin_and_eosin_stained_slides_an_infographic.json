@@ -1,19 +1,19 @@
 {
-  "key_insight": "Virtual ST predicts spatial gene expression from routine H&E tumor slides, with matched bulk RNA further improving accuracy.",
-  "clinical_relevance": "Predicted spatial HAVCR2 (TIM-3) heterogeneity was associated with shorter progression-free survival during pembrolizumab treatment in NSCLC, suggesting a research biomarker rather than a validated treatment-selection tool.",
+  "key_insight": "Virtual ST predicts spatial gene expression from routine H&E slides, with matched bulk RNA further improving accuracy.",
+  "clinical_relevance": "Predicted spatial HAVCR2 (TIM-3) heterogeneity was associated with shorter progression-free survival in pembrolizumab-treated NSCLC, suggesting a research biomarker rather than a validated treatment-selection tool.",
   "method": [
     "Uses Virchow2 pathology foundation model features to predict whole-transcriptome spatial expression.",
     "Centers predictions on segmented nuclei and aggregates them within a tunable radius.",
-    "Optionally incorporates matched bulk RNA to improve predictions."
+    "Optionally conditions predictions on matched bulk RNA."
   ],
-  "evidence_signal": "Training and validation covered 387 tumors from 384 patients across nine cancer types; in held-out samples, over 4,500 genes achieved Spearman correlations above 0.56, while the 121-patient NSCLC analysis found a HAVCR2 heterogeneity association with progression-free survival (HR 1.77; p = 0.042).",
-  "watch_item": "Predicted expression is not directly measured spatial transcriptomics, and the outcome association needs independent prospective validation before clinical use.",
+  "evidence_signal": "Training and validation included 387 tumors from 384 patients across nine cancer types; in held-out samples, the top quartile of 18,132 genes achieved Spearman correlations above 0.56.",
+  "watch_item": "The outcome association in 121 pembrolizumab-treated patients requires independent prospective validation before clinical use.",
   "hashtags": [
     "#SpatialTranscriptomics",
     "#ComputationalPathology",
     "#PrecisionOncology",
     "#TumorMicroenvironment",
-    "#ImmunotherapyBiomarkers"
+    "#CancerAI"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "Cell-oriented virtual spatial transcriptomics from hematoxylin and eosin stained slides and matched bulk RNA in a pan-cancer real-world cohort",
   "paper_date": "2026-12-21",
   "paper_category": "Precision Oncology",
-  "generated_at": "2026-12-25T14:27:38",
+  "generated_at": "2026-12-26T13:55:47",
   "generator": "openai"
 }

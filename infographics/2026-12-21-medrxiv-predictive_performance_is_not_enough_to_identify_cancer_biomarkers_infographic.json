@@ -1,19 +1,19 @@
 {
-  "key_insight": "Accurate cancer prediction and stable protein selection do not establish that a model has identified the proteins driving risk.",
-  "clinical_relevance": "AI-prioritized proteins need independent biological validation before being advanced as cancer biomarkers or therapeutic targets.",
+  "key_insight": "Accurate cancer-risk prediction and stable protein rankings do not establish that selected proteins drive risk.",
+  "clinical_relevance": "Prioritizing biomarkers or cancer drug targets requires biological validation beyond predictive performance.",
   "method": [
-    "Benchmarked Cox regression, ridge regression, boosted trees and pretrained ProLM embeddings across 15 incident cancers.",
-    "Compared prediction, protein-selection stability, agreement between methods and external biological evidence.",
-    "Used PyPlasmode simulations to test recovery of signal-driving proteins while preserving proteomic correlations and missingness."
+    "Compared Cox, ridge, boosted trees and pretrained ProLM embeddings across 15 incident cancers in 52,995 UK Biobank participants.",
+    "Evaluated prediction, protein-selection stability, agreement between methods and external biological evidence.",
+    "Used PyPlasmode simulations with known signal proteins while preserving proteomic correlations and missingness."
   ],
-  "evidence_signal": "Among 52,995 UK Biobank participants, methods achieved median AUCs of 0.694–0.738, but in simulations at hazard ratio 3.0, Cox recovered 65.0–96.7% of signal proteins versus below 10% for frozen ProLM.",
-  "watch_item": "Predictive accuracy and selection stability should not substitute for signal-recovery testing; simulated recovery does not establish causal biology in patients.",
+  "evidence_signal": "Median AUCs were 0.694–0.738; in simulations at hazard ratio 3.0, Cox recovered 65.0–96.7% of signal proteins across scenarios, versus under 10% for frozen ProLM.",
+  "watch_item": "Enrichment for approved or late-stage cancer therapeutic targets was modest—1.4–1.6 percentage points—and driven by myeloma, limiting broad drug-discovery claims.",
   "hashtags": [
     "#CancerBiomarkers",
     "#Proteomics",
-    "#AIInHealthcare",
-    "#TargetDiscovery",
-    "#ModelValidation"
+    "#MachineLearning",
+    "#TargetValidation",
+    "#CancerResearch"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "Predictive performance is not enough to identify cancer biomarkers",
   "paper_date": "2026-12-21",
   "paper_category": "Target Biology",
-  "generated_at": "2026-12-25T14:27:43",
+  "generated_at": "2026-12-26T13:55:58",
   "generator": "openai"
 }
