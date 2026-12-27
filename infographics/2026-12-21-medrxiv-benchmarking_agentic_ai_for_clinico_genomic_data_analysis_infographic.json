@@ -1,13 +1,13 @@
 {
-  "key_insight": "AI agents performed fully specified clinico-genomic analyses more reliably than they recognized research questions needing clarification.",
+  "key_insight": "In ChatBPC, AI models executed fully specified clinico-genomic analyses more reliably than they recognized underspecified research questions.",
   "clinical_relevance": "This benchmark supports evaluation of AI-assisted precision oncology research, not cancer drug discovery efficacy or clinical decision-making.",
   "method": [
-    "Created ChatBPC using research questions from six AACR Project GENIE BPC cohorts.",
-    "Tested whether models identified missing specifications in cohorts, outcomes, variables, and statistical plans without data or tools.",
-    "Evaluated sandboxed coding agents on fully specified, multistep analyses."
+    "Built 205 research questions using six AACR Project GENIE BPC cohorts.",
+    "Tested whether models identified missing cohort, outcome, variable, and statistical-plan details without data or tools.",
+    "Evaluated sandboxed coding agents on 53 fully specified, multistep analysis questions."
   ],
-  "evidence_signal": "Ten models were evaluated on 205 questions covering 7,397 unique patients; assess scores ranged from 54.1–90.2% and analyze scores from 25.5–100.0%.",
-  "watch_item": "Statistical analysis plan gaps were the least frequently detected ambiguity for every model, underscoring the need for expert review before execution.",
+  "evidence_signal": "Across 10 models and cohorts containing 7,397 unique patients, assess scores ranged from 54.1%–90.2% and analyze scores from 25.5%–100.0%.",
+  "watch_item": "Every model detected statistical-analysis-plan gaps least often, highlighting the need for human review of question specifications even when code execution performs well.",
   "hashtags": [
     "#PrecisionOncology",
     "#AgenticAI",
@@ -21,6 +21,6 @@
   "paper_title": "Benchmarking Agentic AI for Clinico-Genomic Data Analysis",
   "paper_date": "2026-12-21",
   "paper_category": "Precision Oncology",
-  "generated_at": "2026-12-26T13:56:00",
+  "generated_at": "2026-12-27T14:08:02",
   "generator": "openai"
 }

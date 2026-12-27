@@ -1,19 +1,19 @@
 {
-  "key_insight": "Accurate cancer-risk prediction and stable protein rankings do not establish that selected proteins drive risk.",
-  "clinical_relevance": "Prioritizing biomarkers or cancer drug targets requires biological validation beyond predictive performance.",
+  "key_insight": "Accurate cancer risk prediction and stable protein selection do not establish that a model has identified the proteins driving risk.",
+  "clinical_relevance": "Predictive protein panels need additional biological validation before being advanced as cancer biomarkers or therapeutic targets.",
   "method": [
-    "Compared Cox, ridge, boosted trees and pretrained ProLM embeddings across 15 incident cancers in 52,995 UK Biobank participants.",
+    "Compared Cox regression, ridge regression, boosted trees and pretrained ProLM embeddings across 15 incident cancers.",
     "Evaluated prediction, protein-selection stability, agreement between methods and external biological evidence.",
-    "Used PyPlasmode simulations with known signal proteins while preserving proteomic correlations and missingness."
+    "Used PyPlasmode simulations to test recovery of known signal-driving proteins while preserving data correlations and missingness."
   ],
-  "evidence_signal": "Median AUCs were 0.694–0.738; in simulations at hazard ratio 3.0, Cox recovered 65.0–96.7% of signal proteins across scenarios, versus under 10% for frozen ProLM.",
-  "watch_item": "Enrichment for approved or late-stage cancer therapeutic targets was modest—1.4–1.6 percentage points—and driven by myeloma, limiting broad drug-discovery claims.",
+  "evidence_signal": "Among 52,995 UK Biobank participants, median AUCs were similar across methods (0.694–0.738), yet in simulations at hazard ratio 3.0, Cox recovered 65.0–96.7% of driving proteins across signal types while frozen ProLM recovered under 10%.",
+  "watch_item": "Simulation recovery does not establish biological causality, and enrichment for established therapeutic targets was driven by myeloma.",
   "hashtags": [
     "#CancerBiomarkers",
     "#Proteomics",
-    "#MachineLearning",
-    "#TargetValidation",
-    "#CancerResearch"
+    "#ExplainableAI",
+    "#TargetDiscovery",
+    "#ModelValidation"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "Predictive performance is not enough to identify cancer biomarkers",
   "paper_date": "2026-12-21",
   "paper_category": "Target Biology",
-  "generated_at": "2026-12-26T13:55:58",
+  "generated_at": "2026-12-27T14:08:00",
   "generator": "openai"
 }

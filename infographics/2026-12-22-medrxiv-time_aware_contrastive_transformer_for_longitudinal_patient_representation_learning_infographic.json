@@ -1,19 +1,19 @@
 {
-  "key_insight": "TACT combines explicit temporal modeling with self-supervised contrastive learning to characterize cancer patient trajectories from irregular electronic health records.",
-  "clinical_relevance": "The approach may support research into cancer subgroups with distinct disease progression patterns, but does not establish drug efficacy or guide treatment selection.",
+  "key_insight": "TACT learns time-aware representations of cancer patient histories to distinguish disease trajectories and patient subgroups, rather than directly discover drugs.",
+  "clinical_relevance": "Its representations could support research into cancer heterogeneity and progression, but clinical utility remains unproven.",
   "method": [
-    "Time-aware transformer models temporal relationships between clinical events.",
-    "Sampling-based augmentation uses event structure and diagnosis and medication hierarchies.",
-    "Self-supervised contrastive learning builds patient representations without external task labels."
+    "Transformer explicitly models timing between irregular EHR events.",
+    "Fully self-supervised contrastive learning learns patient representations without external task labels.",
+    "Sampling-based augmentation uses clinical event structure and diagnosis and medication hierarchies."
   ],
-  "evidence_signal": "Evaluated on five years of data from 77,628 cancer patients, TACT reportedly outperformed a time-aware transformer baseline and an ablation variant on patient-representation and event-embedding metrics.",
-  "watch_item": "External validation and prospective clinical benefit are not reported in the abstract, leaving real-world generalizability uncertain.",
+  "evidence_signal": "Evaluated on five-year longitudinal data from 77,628 cancer patients, TACT outperformed a time-aware transformer baseline and an ablation variant on patient representation and event embedding metrics.",
+  "watch_item": "The abstract reports representation-level performance, not prospective clinical validation or demonstrated improvements in treatment outcomes.",
   "hashtags": [
     "#PrecisionOncology",
-    "#PatientRepresentationLearning",
-    "#ElectronicHealthRecords",
+    "#LongitudinalEHR",
     "#ContrastiveLearning",
-    "#TemporalAI"
+    "#PatientRepresentation",
+    "#ClinicalAI"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "Time-Aware Contrastive Transformer for Longitudinal Patient Representation Learning",
   "paper_date": "2026-12-22",
   "paper_category": "Precision Oncology",
-  "generated_at": "2026-12-26T13:56:03",
+  "generated_at": "2026-12-27T14:08:03",
   "generator": "openai"
 }

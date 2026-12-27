@@ -1,19 +1,19 @@
 {
-  "key_insight": "PRIMER combines large language model–derived biological hypotheses with Bayesian trial design to guide biomarker selection and phase III trial decisions.",
-  "clinical_relevance": "The approach could help cancer drug developers choose between stopping development, enrolling biomarker-positive patients, or testing both broad and biomarker-positive populations.",
+  "key_insight": "PRIMER uses large language model–derived biological priors to guide biomarker-based patient selection and phase III trial advancement decisions.",
+  "clinical_relevance": "This research could help cancer trial designers avoid diluting treatment benefit across broad populations, but it does not establish benefit for individual patients.",
   "method": [
-    "Read outcome-blinded protocols to generate pathway hypotheses.",
-    "Check hypotheses using reference tissue (PRIMER-Ref) or calibrate them with phase II patient data (PRIMER-IPD).",
-    "Use Bayesian design to recommend stopping, biomarker enrichment, or graphical co-primary testing."
+    "Read outcome-blinded protocols to generate biological pathway hypotheses.",
+    "Check hypotheses against reference tissue with PRIMER-Ref or calibrate using phase II patient data with PRIMER-IPD.",
+    "Use Bayesian design to recommend stopping, biomarker enrichment, or graphical co-primary testing of all patients and biomarker-positive patients."
   ],
-  "evidence_signal": "In a 13-program resampling benchmark, confirmatory success among advanced candidates was 39.9% with PRIMER-Ref and 39.2% with PRIMER-IPD versus 28.0% with standard gating; evaluation also covered 108 completed phase III trials, with predictions locked for 207 ongoing trials.",
-  "watch_item": "Retrospective and resampling results do not establish prospective benefit; the locked predictions require follow-up validation.",
+  "evidence_signal": "Across 13 resampled programs, confirmatory success among advanced candidates was 39.9% with PRIMER-Ref and 39.2% with PRIMER-IPD versus approximately 28% for comparators; in 108 post-training phase III trials, endpoint success varied from 86.6% for co-primary recommendations to 18.2% for futility-risk recommendations.",
+  "watch_item": "Retrospective and resampling results do not establish prospective utility; the locked predictions for 207 ongoing trials await outcome validation.",
   "hashtags": [
     "#AIOncology",
     "#ClinicalTrialDesign",
     "#Biomarkers",
-    "#LargeLanguageModels",
-    "#PrecisionOncology"
+    "#PrecisionOncology",
+    "#TranslationalResearch"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "Large language model priors guide patient selection and phase III trial decisions",
   "paper_date": "2026-12-21",
   "paper_category": "Target Biology",
-  "generated_at": "2026-12-26T13:55:53",
+  "generated_at": "2026-12-27T14:07:58",
   "generator": "openai"
 }
