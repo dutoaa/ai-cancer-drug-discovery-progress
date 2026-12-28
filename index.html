@@ -22,7 +22,7 @@
     <header>
       <div>
         <h1>AI Cancer Drug Discovery Research Papers - Daily Top 20</h1>
-        <p class="sub">Collected 2026-12-27. Ranked from recent arXiv and medRxiv AI cancer drug discovery papers, with OpenAI infographic summaries where credentials are available.</p>
+        <p class="sub">Collected 2026-12-28. Ranked from recent arXiv and medRxiv AI cancer drug discovery papers, with OpenAI infographic summaries where credentials are available.</p>
       </div>
       <nav class="actions">
         <a href="papers.json">Data JSON</a>
@@ -31,26 +31,7 @@
     </header>
     <section class="grid">
       <article class="paper">
-        <div class="meta"><span>Precision Oncology</span><span>medRxiv</span><strong>65</strong></div>
-        <p class="date">2026-12-21</p>
-        <h2>Cell-oriented virtual spatial transcriptomics from hematoxylin and eosin stained slides and matched bulk RNA in a pan-cancer real-world cohort</h2>
-        <p class="authors">Shah, Y.; Luo, T.; Aghdam, H.; Osinski, B.; Ronchi, C.; Hoeman, C. M.; Szydlo, S.; Chelsky, Z. L.; Jones, R. D.; Carey, M.; Chiou, A.; McWilliams, C.; Sasser, K.; Yousfi, R.; Guinney, J.; Lee, D.; Ho, C.-S.</p>
-        <p class="abstract">Spatial transcriptomics (ST) maps the tumor microenvironment (TME) and supports immuno-oncology biomarker discovery, but its cost and complexity limit its use in large clinical cohorts. Predicting spatial gene expression from routine hematoxylin and eosin (H&amp;E) slides offers a scalable alternative, yet existing models are largely trained on spot-based data, small cohorts, or targeted gene panels. Here, we present Virtual ST (VST), a model that predicts whole-transcriptome spatial expression from H&amp;E using Virchow2 pathology foundation model features, with optional conditioning on matched bulk RNA. We trained and validated VST on a pan-cancer Visium HD dataset comprising 387 formalin-fixed, paraffin-embedded tumor samples from 384 patients across nine cancer types. Predictions are centered on segmented nuclei and aggregated within a tunable radius. In held-out samples, the top quartile of 18,132 genes (&gt; 4,500 genes) achieved Spearman correlations &gt; 0.56. Predictions captured immune (CD3E, {rho} = 0.45; HAVCR2, {rho} = 0.36), tumor epithelial (KRT18, {rho} = 0.82; TACSTD2, {rho} = 0.56), and stromal (COL3A1, {rho} = 0.79) expression patterns. VST outperformed DeepSpot on held-out non-small cell lung cancer (NSCLC) samples and generalized to HEST benchmark tasks. Bulk RNA conditioning further improved accuracy in every cohort. Among 121 patients with NSCLC receiving first-line pembrolizumab, spatial heterogeneity of predicted HAVCR2 (TIM-3) expression was associated with shorter real-world progression-free survival (Hazard ratio (HR), 1.77, p = 0.042), whereas no association was detected for measured bulk HAVCR2 expression. VST enables scalable spatial characterization of the TME from routine H&amp;E in large clinical cohorts.</p>
-        <div class="links"><a href="https://www.medrxiv.org/content/10.64898/2026.12.18.26370668v1" target="_blank" rel="noreferrer">medRxiv</a> <a href="https://www.medrxiv.org/content/10.64898/2026.12.18.26370668v1.full.pdf" target="_blank" rel="noreferrer">PDF</a></div>
-        <section class="info">
-          <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> Virtual ST predicts spatial gene expression from routine tumor H&amp;E slides, with matched bulk RNA further improving accuracy.</p>
-          <p><b>Clinical relevance:</b> Predicted spatial HAVCR2 (TIM-3) heterogeneity was associated with shorter progression-free survival during pembrolizumab treatment in NSCLC, suggesting a research biomarker rather than a validated treatment-selection tool.</p>
-          <ul><li>Uses Virchow2 pathology foundation-model features to predict whole-transcriptome spatial expression.</li><li>Centers predictions on segmented nuclei and aggregates them within a tunable radius.</li><li>Optionally conditions predictions on matched bulk RNA.</li></ul>
-          <p><b>Evidence signal:</b> Trained and validated on 387 tumors from 384 patients across nine cancer types, VST achieved held-out Spearman correlations above 0.56 for over 4,500 genes; the survival association involved 121 pembrolizumab-treated patients with NSCLC (HR 1.77; p = 0.042).</p>
-          <p><b>Watch item:</b> Predicted expression is not a direct spatial measurement, and the reported outcome association requires independent validation before clinical use.</p>
-          <div class="tags"><span>#SpatialTranscriptomics</span> <span>#ComputationalPathology</span> <span>#PrecisionOncology</span> <span>#TumorMicroenvironment</span> <span>#AIBiomarkers</span></div>
-        </section>
-      </article>
-    
-
-      <article class="paper">
-        <div class="meta"><span>Precision Oncology</span><span>medRxiv</span><strong>52</strong></div>
+        <div class="meta"><span>Precision Oncology</span><span>medRxiv</span><strong>47</strong></div>
         <p class="date">2026-12-22</p>
         <h2>Uncertainty-Aware and Localization-Guided Deep Learning for Smartphone-Based Oral Cancer Screening</h2>
         <p class="authors">S, F.; Patnaik, K.; Birur, P.; Shetty, A.; Sunkavalli, C.; Vinod, P. K.</p>
@@ -58,75 +39,18 @@
         <div class="links"><a href="https://www.medrxiv.org/content/10.64898/2026.12.20.26370950v1" target="_blank" rel="noreferrer">medRxiv</a> <a href="https://www.medrxiv.org/content/10.64898/2026.12.20.26370950v1.full.pdf" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> For smartphone-based oral screening—not drug discovery—uncertainty estimation and lesion-localization supervision improved prediction reliability without materially changing classification accuracy.</p>
-          <p><b>Clinical relevance:</b> These methods could help flag uncertain screening results for specialist review, but require site-specific validation before clinical use.</p>
-          <ul><li>Trained an EfficientNet-B2 classifier on smartphone oral photographs.</li><li>Compared Monte Carlo dropout, deep ensembles, and heteroscedastic loss for uncertainty-based referral.</li><li>Added lesion-localization supervision to evaluate improvements in uncertainty estimates.</li></ul>
-          <p><b>Evidence signal:</b> Across 3,160 images from four screening cohorts, accuracy was 81%–82%; deep ensembles had the best calibration and needed the fewest referrals to reach 90% accuracy among retained cases.</p>
-          <p><b>Watch item:</b> In the least-represented cohort, no uncertainty method detected errors better than chance, underscoring the need to validate referral thresholds locally.</p>
-          <div class="tags"><span>#OralCancerScreening</span> <span>#MedicalAI</span> <span>#UncertaintyQuantification</span> <span>#SmartphoneImaging</span> <span>#AIValidation</span></div>
+          <p><b>Key insight:</b> Uncertainty estimation and lesion localization supervision improved the reliability of smartphone-based AI oral screening, rather than drug discovery.</p>
+          <p><b>Clinical relevance:</b> Flagging uncertain predictions could support specialist referral during community screening for oral potentially malignant disorders.</p>
+          <ul><li>Trained an EfficientNet-B2 classifier on 3,160 smartphone images from four screening cohorts.</li><li>Compared Monte Carlo dropout, deep ensembles, and heteroscedastic loss for uncertainty-based referral.</li><li>Evaluated lesion localization supervision for improving uncertainty estimates.</li></ul>
+          <p><b>Evidence signal:</b> Classification accuracy was similar across methods (81%–82%); deep ensembles had the best calibration and needed the fewest referrals to reach 90% accuracy among retained cases, while localization supervision reduced calibration error and high-confidence errors.</p>
+          <p><b>Watch item:</b> No uncertainty method detected errors better than chance in the least-represented cohort, highlighting the need for site-specific validation of referral thresholds.</p>
+          <div class="tags"><span>#OralCancerScreening</span> <span>#MedicalAI</span> <span>#UncertaintyQuantification</span> <span>#SmartphoneScreening</span> <span>#PrecisionOncology</span></div>
         </section>
       </article>
     
 
       <article class="paper">
-        <div class="meta"><span>Target Biology</span><span>medRxiv</span><strong>50</strong></div>
-        <p class="date">2026-12-21</p>
-        <h2>Large language model priors guide patient selection and phase III trial decisions</h2>
-        <p class="authors">Wu, C.; Xu, J.; Lin, L.; Zhang, Y.; Shen, X.; Zhang, J.; Yuan, Y.; Kopetz, S.</p>
-        <p class="abstract">About 40% to 50% of phase III trials fail, often because broad enrollment dilutes benefit in a biological subset. Uncalibrated biology can miss human resistance, whereas data-driven causal machine learning overfits small phase II cohorts. Here we present PRIMER, which uses large language models to read an outcome-blinded protocol, check pathway hypotheses on reference tissue without trial data (PRIMER-Ref), or calibrate them with phase II data (PRIMER-IPD). Bayesian trial design then recommends stopping, enrolling biomarker-positive patients, or testing all patients and biomarker-positive patients together via graphical co-primary testing. In a 13-program resampling benchmark, confirmatory success among advanced candidates rose from 28.0% for standard gating and 27.9% for causal machine learning to 39.9% with PRIMER-Ref and 39.2% with PRIMER-IPD. Across 108 phase III trials completed after model training, primary endpoint success separated from 86.6% for co-primary recommendations to 46.7% for enrichment and 18.2% for futility risk. We also locked predictions for 207 ongoing phase III trials.</p>
-        <div class="links"><a href="https://www.medrxiv.org/content/10.64898/2026.12.17.26370786v1" target="_blank" rel="noreferrer">medRxiv</a> <a href="https://www.medrxiv.org/content/10.64898/2026.12.17.26370786v1.full.pdf" target="_blank" rel="noreferrer">PDF</a></div>
-        <section class="info">
-          <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> PRIMER uses large language model–derived biological priors to guide biomarker-based patient selection and phase III trial advancement decisions.</p>
-          <p><b>Clinical relevance:</b> This research could help cancer trial designers avoid diluting treatment benefit across broad populations, but it does not establish benefit for individual patients.</p>
-          <ul><li>Read outcome-blinded protocols to generate biological pathway hypotheses.</li><li>Check hypotheses against reference tissue with PRIMER-Ref or calibrate using phase II patient data with PRIMER-IPD.</li><li>Use Bayesian design to recommend stopping, biomarker enrichment, or graphical co-primary testing of all patients and biomarker-positive patients.</li></ul>
-          <p><b>Evidence signal:</b> Across 13 resampled programs, confirmatory success among advanced candidates was 39.9% with PRIMER-Ref and 39.2% with PRIMER-IPD versus approximately 28% for comparators; in 108 post-training phase III trials, endpoint success varied from 86.6% for co-primary recommendations to 18.2% for futility-risk recommendations.</p>
-          <p><b>Watch item:</b> Retrospective and resampling results do not establish prospective utility; the locked predictions for 207 ongoing trials await outcome validation.</p>
-          <div class="tags"><span>#AIOncology</span> <span>#ClinicalTrialDesign</span> <span>#Biomarkers</span> <span>#PrecisionOncology</span> <span>#TranslationalResearch</span></div>
-        </section>
-      </article>
-    
-
-      <article class="paper">
-        <div class="meta"><span>Target Biology</span><span>medRxiv</span><strong>49</strong></div>
-        <p class="date">2026-12-21</p>
-        <h2>Predictive performance is not enough to identify cancer biomarkers</h2>
-        <p class="authors">Segal, B. M.; Fieggen, J.; Simond, G.; Belgrave, D.; Clifton, D.; Clifton, L.</p>
-        <p class="abstract">BackgroundCancer biomarker discovery yields many candidates, yet few reach clinical practice. Predictive models are used to prioritise proteins, but accurate prediction does not establish biological relevance. MethodsWe benchmarked four modelling approaches for 15 incident cancers using plasma proteomic data from 52,995 UK Biobank participants. We compared Cox and ridge regression, boosted trees, and ProLM, a proteomic foundation model used as a pretrained embedding, on prediction, stability and concordance of protein selections, and external biological evidence. We developed PyPlasmode, a Python library for simulating outcomes from specific proteins while preserving the correlation and missingness of the data, allowing direct tests of whether a modelling and explainability approach identifies the proteins driving a signal. ResultsPredictive performance did not determine protein identification. While methods achieved similar median areas under the receiver operating characteristic curve (AUC; 0.694-0.738), the median overlap in top 20 proteins was less than half between regression and boosted trees, and ProLM selected a largely distinct set. Nor did stable selection indicate identification: ProLMs top-20 selections were as stable as ridge regressions, yet shared a median of 35% of proteins between cancers. In simulations at a hazard ratio of 3.0, Cox recovered 96.7%, 65.0%, and 70.0% of sparse, correlated, and distributed signals, while frozen ProLMs recovery remained below 10%. Increasing the event rate tenfold improved recovery of correlated and distributed signals in regression by about 30 percentage points, while AUC improved by at most 0.031. Panels of the proteins driving the simulated risk outperformed full proteome models, yet selected panels could capture part of that risk without including them. Regression and boosted tree selections were enriched by 1.4 to 1.6 percentage points for targets of approved or late-stage cancer therapeutics, driven by myeloma. ConclusionsHigh predictive performance and stable selection do not show that a method has identified the proteins that drive risk. Before advancing a selection, researchers should test their modelling and explainability pipeline on outcomes simulated from known proteins in their own data, at the expected effect size and event rate, using tools such as PyPlasmode. New methods should be evaluated on identification as well as prediction.</p>
-        <div class="links"><a href="https://www.medrxiv.org/content/10.64898/2026.12.18.26370845v1" target="_blank" rel="noreferrer">medRxiv</a> <a href="https://www.medrxiv.org/content/10.64898/2026.12.18.26370845v1.full.pdf" target="_blank" rel="noreferrer">PDF</a></div>
-        <section class="info">
-          <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> Accurate cancer risk prediction and stable protein selection do not establish that a model has identified the proteins driving risk.</p>
-          <p><b>Clinical relevance:</b> Predictive protein panels need additional biological validation before being advanced as cancer biomarkers or therapeutic targets.</p>
-          <ul><li>Compared Cox regression, ridge regression, boosted trees and pretrained ProLM embeddings across 15 incident cancers.</li><li>Evaluated prediction, protein-selection stability, agreement between methods and external biological evidence.</li><li>Used PyPlasmode simulations to test recovery of known signal-driving proteins while preserving data correlations and missingness.</li></ul>
-          <p><b>Evidence signal:</b> Among 52,995 UK Biobank participants, median AUCs were similar across methods (0.694–0.738), yet in simulations at hazard ratio 3.0, Cox recovered 65.0–96.7% of driving proteins across signal types while frozen ProLM recovered under 10%.</p>
-          <p><b>Watch item:</b> Simulation recovery does not establish biological causality, and enrichment for established therapeutic targets was driven by myeloma.</p>
-          <div class="tags"><span>#CancerBiomarkers</span> <span>#Proteomics</span> <span>#ExplainableAI</span> <span>#TargetDiscovery</span> <span>#ModelValidation</span></div>
-        </section>
-      </article>
-    
-
-      <article class="paper">
-        <div class="meta"><span>Precision Oncology</span><span>medRxiv</span><strong>47</strong></div>
-        <p class="date">2026-12-21</p>
-        <h2>Benchmarking Agentic AI for Clinico-Genomic Data Analysis</h2>
-        <p class="authors">Thiriveedi, L. S. P.; Panageas, K. S.; Schrag, D.; Lavery, J. A.; AACR Project GENIE BPC Core Team, ; Kehl, K. L.</p>
-        <p class="abstract">Background and Scope Agentic coding systems based on large language models (LLMs) are increasingly deployed for data analysis tasks in cancer research, but benchmarks for evaluating their reliability and reproducibility are not widely available. Solution We created a benchmark (&quot;ChatBPC&quot;) of clinico-genomic research questions based on the American Association for Cancer Research (AACR) Project GENIE Biopharma Collaborative (BPC) datasets. In an &quot;assess&quot; task, models received a rulebook and a question, without data or tools, and judged whether each of four components (cohort denominator; outcome; independent variables and covariates; statistical analysis plan) needed clarification. In an &quot;analyze&quot; task, a coding agent in an isolated sandbox computed answers to fully specified multistep questions from the cohort data files. Evaluation Ten models, three of which constituted a development set to iteratively refine the question bank, were benchmarked. The benchmark comprised 205 questions across six cohorts including 7,397 unique patients; 53 questions were clear on all four components and formed the multistep analyze task, and 152 were ambiguous. Assess scores ranged from 54.1% to 90.2% and analyze scores from 25.5% to 100.0%. Gemini 4 Neon scored highest on both tasks (assess, 90.2%; analyze, 100.0%). Eight models scored 88.7% or higher on analyze, but their assess scores ranged from 62.6% to 90.2%. For every model, gaps in the statistical analysis plan were the least often detected. Relevance Current models executed fully specified clinico-genomic analyses more reliably than they recognized underspecified research questions. This benchmark provides a way to evaluate both capabilities for reproducible clinico-genomic research. How to Access/Use Benchmarking code: https://github.com/kenlkehl/clin-genomic-analysis-benchmark. Gold-standard answers: https://huggingface.co/datasets/kenlkehl/chatbpc-benchmark (login-gated). Public GENIE BPC data are available after registration through Synapse.</p>
-        <div class="links"><a href="https://www.medrxiv.org/content/10.64898/2026.12.17.26370761v1" target="_blank" rel="noreferrer">medRxiv</a> <a href="https://www.medrxiv.org/content/10.64898/2026.12.17.26370761v1.full.pdf" target="_blank" rel="noreferrer">PDF</a></div>
-        <section class="info">
-          <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> In ChatBPC, AI models executed fully specified clinico-genomic analyses more reliably than they recognized underspecified research questions.</p>
-          <p><b>Clinical relevance:</b> This benchmark supports evaluation of AI-assisted precision oncology research, not cancer drug discovery efficacy or clinical decision-making.</p>
-          <ul><li>Built 205 research questions using six AACR Project GENIE BPC cohorts.</li><li>Tested whether models identified missing cohort, outcome, variable, and statistical-plan details without data or tools.</li><li>Evaluated sandboxed coding agents on 53 fully specified, multistep analysis questions.</li></ul>
-          <p><b>Evidence signal:</b> Across 10 models and cohorts containing 7,397 unique patients, assess scores ranged from 54.1%–90.2% and analyze scores from 25.5%–100.0%.</p>
-          <p><b>Watch item:</b> Every model detected statistical-analysis-plan gaps least often, highlighting the need for human review of question specifications even when code execution performs well.</p>
-          <div class="tags"><span>#PrecisionOncology</span> <span>#AgenticAI</span> <span>#ClinicoGenomics</span> <span>#AIBenchmarking</span> <span>#ReproducibleResearch</span></div>
-        </section>
-      </article>
-    
-
-      <article class="paper">
-        <div class="meta"><span>Precision Oncology</span><span>medRxiv</span><strong>46</strong></div>
+        <div class="meta"><span>Precision Oncology</span><span>medRxiv</span><strong>41</strong></div>
         <p class="date">2026-12-22</p>
         <h2>Time-Aware Contrastive Transformer for Longitudinal Patient Representation Learning</h2>
         <p class="authors">Heinolainen, A.; Tran, L.; Arora, A.; Silen, S.; Renkonen, R.; Koskinen, M.</p>
@@ -134,31 +58,12 @@
         <div class="links"><a href="https://www.medrxiv.org/content/10.64898/2026.06.23.26356236v2" target="_blank" rel="noreferrer">medRxiv</a> <a href="https://www.medrxiv.org/content/10.64898/2026.06.23.26356236v2.full.pdf" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> TACT learns time-aware representations of cancer patient histories to distinguish disease trajectories and patient subgroups, rather than directly discover drugs.</p>
-          <p><b>Clinical relevance:</b> Its representations could support research into cancer heterogeneity and progression, but clinical utility remains unproven.</p>
-          <ul><li>Transformer explicitly models timing between irregular EHR events.</li><li>Fully self-supervised contrastive learning learns patient representations without external task labels.</li><li>Sampling-based augmentation uses clinical event structure and diagnosis and medication hierarchies.</li></ul>
-          <p><b>Evidence signal:</b> Evaluated on five-year longitudinal data from 77,628 cancer patients, TACT outperformed a time-aware transformer baseline and an ablation variant on patient representation and event embedding metrics.</p>
-          <p><b>Watch item:</b> The abstract reports representation-level performance, not prospective clinical validation or demonstrated improvements in treatment outcomes.</p>
-          <div class="tags"><span>#PrecisionOncology</span> <span>#LongitudinalEHR</span> <span>#ContrastiveLearning</span> <span>#PatientRepresentation</span> <span>#ClinicalAI</span></div>
-        </section>
-      </article>
-    
-
-      <article class="paper">
-        <div class="meta"><span>Precision Oncology</span><span>medRxiv</span><strong>35</strong></div>
-        <p class="date">2026-12-21</p>
-        <h2>Potential Clinical and Economic Consequences of Removing Colorectal Cancer Screening from Medicare Advantage Star Ratings</h2>
-        <p class="authors">Fendrick, A. M.; Imperiale, T. F.; Vahdat, V.; Estes, C.; Kisiel, J. B.; Limburg, P. J.</p>
-        <p class="abstract">The Centers for Medicare &amp; Medicaid Services (CMS) has proposed removing colorectal cancer (CRC) screening from Medicare Advantage Star Ratings. Evidence from other quality programs suggests that performance can decline once financial incentives are withdrawn. We used the CRC-AIM microsimulation model to estimate the lifetime clinical and economic effects of reduced screening participation in a population the size of current Medicare Advantage enrollment (35.2 million). A sustained 1% relative reduction in screening participation was projected to result in 2.6% more CRC cases, 3.0% more CRC deaths, and $1.57 billion in additional treatment expenditures. Removing the measure could slow recent progress in CRC incidence and mortality. These findings may inform public comment on the proposed rule.</p>
-        <div class="links"><a href="https://www.medrxiv.org/content/10.64898/2026.12.18.26370907v1" target="_blank" rel="noreferrer">medRxiv</a> <a href="https://www.medrxiv.org/content/10.64898/2026.12.18.26370907v1.full.pdf" target="_blank" rel="noreferrer">PDF</a></div>
-        <section class="info">
-          <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> A model projected that a sustained 1% relative decline in colorectal cancer screening participation could lead to 2.6% more cases, 3.0% more deaths, and $1.57 billion in additional lifetime treatment costs.</p>
-          <p><b>Clinical relevance:</b> Removing colorectal cancer screening from Medicare Advantage Star Ratings could undermine prevention gains if screening participation declines.</p>
-          <ul><li>Used the CRC-AIM microsimulation model.</li><li>Modeled a population of 35.2 million, matching current Medicare Advantage enrollment.</li><li>Estimated lifetime outcomes under a sustained 1% relative reduction in screening participation.</li></ul>
-          <p><b>Evidence signal:</b> The abstract reports modeled clinical and economic projections, not observed outcomes following removal of the screening measure.</p>
-          <p><b>Watch item:</b> The projected harms depend on an assumed sustained screening decline; the abstract does not establish whether removing the measure would cause that decline.</p>
-          <div class="tags"><span>#ColorectalCancer</span> <span>#CancerScreening</span> <span>#MedicareAdvantage</span> <span>#HealthPolicy</span> <span>#Microsimulation</span></div>
+          <p><b>Key insight:</b> TACT learns time-sensitive representations of cancer patient histories to characterize disease trajectories and patient heterogeneity, rather than directly discovering drugs.</p>
+          <p><b>Clinical relevance:</b> Its representations could support research into patient subgroups with distinct disease progression patterns, but clinical utility is not established by the abstract.</p>
+          <ul><li>Transformer explicitly models timing between irregular EHR events.</li><li>Fully self-supervised contrastive learning avoids reliance on external task labels.</li><li>Sampling-based augmentation uses clinical event structure and diagnosis and medication hierarchies.</li></ul>
+          <p><b>Evidence signal:</b> Evaluated on five-year longitudinal records from 77,628 cancer patients, TACT outperformed a time-aware transformer baseline and an ablation variant on patient representation and event embedding metrics.</p>
+          <p><b>Watch item:</b> The abstract does not report external validation or evidence that learned phenotypes improve clinical decisions or outcomes.</p>
+          <div class="tags"><span>#PrecisionOncology</span> <span>#PatientRepresentation</span> <span>#LongitudinalEHR</span> <span>#ContrastiveLearning</span> <span>#TemporalAI</span></div>
         </section>
       </article>
     </section>

@@ -1,19 +1,19 @@
 {
-  "key_insight": "For smartphone-based oral screening—not drug discovery—uncertainty estimation and lesion-localization supervision improved prediction reliability without materially changing classification accuracy.",
-  "clinical_relevance": "These methods could help flag uncertain screening results for specialist review, but require site-specific validation before clinical use.",
+  "key_insight": "Uncertainty estimation and lesion localization supervision improved the reliability of smartphone-based AI oral screening, rather than drug discovery.",
+  "clinical_relevance": "Flagging uncertain predictions could support specialist referral during community screening for oral potentially malignant disorders.",
   "method": [
-    "Trained an EfficientNet-B2 classifier on smartphone oral photographs.",
+    "Trained an EfficientNet-B2 classifier on 3,160 smartphone images from four screening cohorts.",
     "Compared Monte Carlo dropout, deep ensembles, and heteroscedastic loss for uncertainty-based referral.",
-    "Added lesion-localization supervision to evaluate improvements in uncertainty estimates."
+    "Evaluated lesion localization supervision for improving uncertainty estimates."
   ],
-  "evidence_signal": "Across 3,160 images from four screening cohorts, accuracy was 81%–82%; deep ensembles had the best calibration and needed the fewest referrals to reach 90% accuracy among retained cases.",
-  "watch_item": "In the least-represented cohort, no uncertainty method detected errors better than chance, underscoring the need to validate referral thresholds locally.",
+  "evidence_signal": "Classification accuracy was similar across methods (81%–82%); deep ensembles had the best calibration and needed the fewest referrals to reach 90% accuracy among retained cases, while localization supervision reduced calibration error and high-confidence errors.",
+  "watch_item": "No uncertainty method detected errors better than chance in the least-represented cohort, highlighting the need for site-specific validation of referral thresholds.",
   "hashtags": [
     "#OralCancerScreening",
     "#MedicalAI",
     "#UncertaintyQuantification",
-    "#SmartphoneImaging",
-    "#AIValidation"
+    "#SmartphoneScreening",
+    "#PrecisionOncology"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "Uncertainty-Aware and Localization-Guided Deep Learning for Smartphone-Based Oral Cancer Screening",
   "paper_date": "2026-12-22",
   "paper_category": "Precision Oncology",
-  "generated_at": "2026-12-27T14:07:56",
+  "generated_at": "2026-12-28T17:25:40",
   "generator": "openai"
 }
