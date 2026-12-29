@@ -1,68 +1,15 @@
 [
   {
-    "id": "2026-12-22-medrxiv-uncertainty_aware_and_localization_guided_deep_learning_for_smartphone_based_oral_cancer_s",
-    "doi": "10.64898/2026.12.20.26370950",
-    "date": "2026-12-22",
-    "title": "Uncertainty-Aware and Localization-Guided Deep Learning for Smartphone-Based Oral Cancer Screening",
-    "authors": "S, F.; Patnaik, K.; Birur, P.; Shetty, A.; Sunkavalli, C.; Vinod, P. K.",
-    "abstract": "Background: Artificial intelligence (AI)-based analysis of smartphone photographs offers an opportunity to support frontline health workers in screening for oral potentially malignant disorders (OPMDs) in communities without specialist access. However, reliable screening requires not only accurate classification but also the ability to identify predictions that may be incorrect and warrant specialist review. Objective: This study aimed to evaluate whether uncertainty quantification methods and lesion localization supervision can make a compact deep learning model for smartphone-based oral cancer screening more reliable. Methods: We trained an EfficientNet-B2 classifier on 3160 images from four screening cohorts and compared three uncertainty quantification methods (Monte Carlo dropout, deep ensembles, and heteroscedastic loss) for referring uncertain cases to a specialist. We further investigated whether incorporating a lesion localization head during training improves uncertainty estimates. Results: All three methods achieved similar classification accuracy (81%-82%). Deep ensembles showed the best calibration and required the fewest referrals to achieve 90% accuracy among retained cases, whereas the heteroscedastic model produced the most high-confidence errors. Localization supervision maintained comparable classification accuracy while reducing expected calibration error, improving the AUROC for detecting misclassifications, and reducing high-confidence errors. However, in the least-represented cohort, uncertainty estimates from none of the methods identified errors better than chance. Conclusions: These findings demonstrate the potential of uncertainty quantification and lesion localization supervision to improve the reliability of AI-assisted oral screening, while highlighting the need for site-specific validation of referral thresholds.",
+    "id": "2026-12-23-medrxiv-a_local_open_weight_language_model_compared_with_a_frontier_model_for_extracting_clinical",
+    "doi": "10.64898/2026.10.03.26364667",
+    "date": "2026-12-23",
+    "title": "A local open-weight language model compared with a frontier model for extracting clinical information from faxed referral packets",
+    "authors": "Tang, Z.",
+    "abstract": "Objectives Specialty referral packets often arrive by fax and must be organized manually. Commercial large language models (LLMs) can organize packet information, but protected health information (PHI) must be secured. We compared an open-weight pipeline running entirely on one consumer graphics card with a frontier model for extracting clinical information from faxed referral packets. Materials and Methods We rendered 200 synthetic colorectal cancer referral packets as faxes without a text layer. A local pipeline transcribed each packet with an optical character recognition model (OvisOCR3) and extracted structured data with an open-weight LLM (Inkling-2-Mini) and was compared with a frontier model. Twenty outcomes were scored against ground truth on 140 validation packets and compared by paired bootstrap. Results The local pipeline extracted laboratory values accurately in 99.8% of 7915 instances, 99.7% of dates, 99.9% of diagnoses, and 92.9% of procedures. Timeline recall was 95.4% and precision was 99.1%. Weighted accuracy was 0.993 (95% CI 0.991 - 0.994) for the local pipeline versus 0.995 for the frontier model (difference 0.27%; 95% CI -0.06 - 0.55). Neither system fabricated content. Median processing time was 53 seconds per packet, faster than the frontier model on all 20 timed packets. Discussion A local LLM was not significantly different from a frontier model, keeping PHI on site. Performance measured on synthetic packets from one clinical archetype, may degrade on real-world faxes. Conclusion An open-weight pipeline on consumer hardware accurately extracted multi-domain clinical information from synthetic faxed referrals with performance not significantly different from a frontier model.",
     "category": "Precision Oncology",
     "source": "medRxiv",
-    "published": "2026-12-22",
-    "updated": "2026-12-22",
-    "primary_category": "dentistry and oral medicine",
-    "categories": [
-      "dentistry and oral medicine"
-    ],
-    "links": [
-      {
-        "title": "medRxiv",
-        "url": "https://www.medrxiv.org/content/10.64898/2026.12.20.26370950v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://www.medrxiv.org/content/10.64898/2026.12.20.26370950v1.full.pdf"
-      }
-    ],
-    "score": 47,
-    "infographic": {
-      "key_insight": "Uncertainty estimation and lesion localization supervision improved the reliability of smartphone-based AI oral screening, rather than drug discovery.",
-      "clinical_relevance": "Flagging uncertain predictions could support specialist referral during community screening for oral potentially malignant disorders.",
-      "method": [
-        "Trained an EfficientNet-B2 classifier on 3,160 smartphone images from four screening cohorts.",
-        "Compared Monte Carlo dropout, deep ensembles, and heteroscedastic loss for uncertainty-based referral.",
-        "Evaluated lesion localization supervision for improving uncertainty estimates."
-      ],
-      "evidence_signal": "Classification accuracy was similar across methods (81%–82%); deep ensembles had the best calibration and needed the fewest referrals to reach 90% accuracy among retained cases, while localization supervision reduced calibration error and high-confidence errors.",
-      "watch_item": "No uncertainty method detected errors better than chance in the least-represented cohort, highlighting the need for site-specific validation of referral thresholds.",
-      "hashtags": [
-        "#OralCancerScreening",
-        "#MedicalAI",
-        "#UncertaintyQuantification",
-        "#SmartphoneScreening",
-        "#PrecisionOncology"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-22-medrxiv-uncertainty_aware_and_localization_guided_deep_learning_for_smartphone_based_oral_cancer_s",
-      "paper_title": "Uncertainty-Aware and Localization-Guided Deep Learning for Smartphone-Based Oral Cancer Screening",
-      "paper_date": "2026-12-22",
-      "paper_category": "Precision Oncology",
-      "generated_at": "2026-12-28T17:25:40",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-12-22-medrxiv-time_aware_contrastive_transformer_for_longitudinal_patient_representation_learning",
-    "doi": "10.64898/2026.06.23.26356236",
-    "date": "2026-12-22",
-    "title": "Time-Aware Contrastive Transformer for Longitudinal Patient Representation Learning",
-    "authors": "Heinolainen, A.; Tran, L.; Arora, A.; Silen, S.; Renkonen, R.; Koskinen, M.",
-    "abstract": "Learning high-quality longitudinal patient representations from irregular electronic health records (EHRs) is essential for understanding disease progression of time-evolving diseases, such as cancer, in a heterogeneous population. Longitudinal patient representation learning methods often rely on external labels for downstream tasks or do not model the temporal dynamics between medical events explicitly, which makes the learned disease trajectories clinically less relevant. In this work, we propose the Time-Aware-Contrastive-Transformer (TACT), a transformer-based model that integrates explicit temporal modeling with a fully self-supervised contrastive learning framework. We introduce a sampling-based data augmentation workflow that leverages the internal structure of clinical events together with the hierarchical taxonomies of diagnoses and medications to enrich representation learning. Evaluated on a real-world five-year timeseries of 77,628 cancer patients, TACT demonstrates robust performance across patient representation and event embedding metrics and outperforms both time-aware transformer baseline model and an ablation variant. Unlike the other models, TACT successfully combines contrastive learning with medical hierarchies, allowing it to track precise disease trajectories and discover clinically actionable patient phenotypes. TACT establishes a comprehensive framework for characterizing patient heterogeneity as it enables the identification of subgroups with distinct disease progression profiles.",
-    "category": "Precision Oncology",
-    "source": "medRxiv",
-    "published": "2026-12-22",
-    "updated": "2026-12-22",
+    "published": "2026-12-23",
+    "updated": "2026-12-23",
     "primary_category": "health informatics",
     "categories": [
       "health informatics"
@@ -70,38 +17,144 @@
     "links": [
       {
         "title": "medRxiv",
-        "url": "https://www.medrxiv.org/content/10.64898/2026.06.23.26356236v2"
+        "url": "https://www.medrxiv.org/content/10.64898/2026.10.03.26364667v2"
       },
       {
         "title": "PDF",
-        "url": "https://www.medrxiv.org/content/10.64898/2026.06.23.26356236v2.full.pdf"
+        "url": "https://www.medrxiv.org/content/10.64898/2026.10.03.26364667v2.full.pdf"
+      }
+    ],
+    "score": 47,
+    "infographic": {
+      "key_insight": "A local open-weight pipeline extracted clinical information from synthetic colorectal cancer referral faxes with accuracy not significantly different from a frontier model.",
+      "clinical_relevance": "This referral-processing study—not drug discovery research—suggests local AI could support oncology intake while keeping protected health information on site.",
+      "method": [
+        "Rendered 200 synthetic referral packets as fax images without a text layer.",
+        "Combined OvisOCR3 transcription with Inkling-2-Mini structured extraction on one consumer graphics card.",
+        "Compared 20 outcomes against ground truth on 140 validation packets using paired bootstrap."
+      ],
+      "evidence_signal": "Weighted accuracy was 0.993 for the local pipeline versus 0.995 for the frontier model, with no statistically significant difference; neither system fabricated content in the evaluation.",
+      "watch_item": "Results are limited to synthetic packets from one clinical archetype; performance and privacy safeguards require validation before real-world deployment.",
+      "hashtags": [
+        "#ClinicalAI",
+        "#OncologyInformatics",
+        "#ReferralProcessing",
+        "#LocalLLM",
+        "#HealthDataPrivacy"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-23-medrxiv-a_local_open_weight_language_model_compared_with_a_frontier_model_for_extracting_clinical",
+      "paper_title": "A local open-weight language model compared with a frontier model for extracting clinical information from faxed referral packets",
+      "paper_date": "2026-12-23",
+      "paper_category": "Precision Oncology",
+      "generated_at": "2026-12-29T15:33:40",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-23-medrxiv-testing_the_explainers_simulation_validated_attribution_maps_of_brain_age_in_normal_aging",
+    "doi": "10.64898/2026.12.22.26371258",
+    "date": "2026-12-23",
+    "title": "Testing the explainers: simulation-validated attribution maps of brain age in normal aging and Alzheimer's disease",
+    "authors": "Le, H. N.; Ishrat, S.; Sapkota, R.; Yaghooti, B.; Murad, T.; Thakuri, D. S.; Chand, G.; Alzheimer's Disease Neuroimaging Initiative,",
+    "abstract": "Brain age derived from structural MRI is a candidate biomarker of brain aging and neurodegeneration in mild cognitive impairment (MCI) and Alzheimer's disease (AD). However, the features driving deep learning predictions remain opaque, and explainable artificial intelligence (XAI) maps of these models are rarely validated. We trained a 3D EfficientNet-B1 on voxel-wise volumetric maps from 1,753 participants (1,078 cognitively normal [CN], 632 MCI/AD and 43 other diagnoses) with five-fold cross-validation (mean absolute error, 4.02 years; r = 0.784); the bias-corrected brain age gap increased with clinical stage (AD versus CN, +3.3 years). Seven XAI methods were tested on semi-synthetic data in which tissue was removed from whole brain regions of increasing extent (three patterns) or from 1-5 mm boxes within those regions (three patterns), scored with a rank-based metric against model-free null maps, and checked by model randomization. On the region patterns, the gradient map showed the largest model-dependent drop in ground-truth attribution (0.25-0.38, above its edge-based null), whereas the sensitivity of Integrated Gradients and DeepLIFT was largely explained by input intensity and their maps kept about half of their structure after all weights were re-initialized; KernelSHAP was not reproducible, and no method resolved 1 mm structure. The gradient map was therefore used to compare CN and MCI/AD participants at every brain voxel, adjusted for age, sex and cohort. CN participants showed higher attribution in the caudate, fornix, cingulate and medial frontal regions, and MCI/AD participants in the temporal pole, entorhinal cortex and inferior temporal gyrus; effects were small (|d| < 0.39) and present within each cohort. Among patients, lower attribution in the caudate, fornix and periventricular regions accompanied worse Clinical Dementia Rating Sum of Boxes, an association explained by diagnostic stage. With a simulation-validated map, an age-trained model showed distinct voxel-level attribution patterns across clinical groups without disease labels.",
+    "category": "Target Biology",
+    "source": "medRxiv",
+    "published": "2026-12-23",
+    "updated": "2026-12-23",
+    "primary_category": "radiology and imaging",
+    "categories": [
+      "radiology and imaging"
+    ],
+    "links": [
+      {
+        "title": "medRxiv",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.12.22.26371258v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.12.22.26371258v1.full.pdf"
+      }
+    ],
+    "score": 47,
+    "infographic": {
+      "key_insight": "Simulation-validated gradient maps revealed distinct brain-age attribution patterns in normal aging versus MCI/Alzheimer’s disease; this study concerns neuroimaging, not cancer drug discovery.",
+      "clinical_relevance": "These patterns may support research into neurodegeneration, but the study does not establish diagnostic utility or clinical readiness.",
+      "method": [
+        "Trained a 3D EfficientNet-B1 to predict brain age from structural MRI volumetric maps.",
+        "Tested seven attribution methods using simulated tissue removal, null maps and model randomization.",
+        "Compared gradient-map attributions across clinical groups, adjusting for age, sex and cohort."
+      ],
+      "evidence_signal": "Five-fold cross-validation in 1,753 participants yielded a brain-age MAE of 4.02 years (r = 0.784); regional attribution differences were small (|d| < 0.39).",
+      "watch_item": "No attribution method resolved 1 mm structure, and attribution differences should not be interpreted as causal disease mechanisms.",
+      "hashtags": [
+        "#BrainAge",
+        "#AlzheimersResearch",
+        "#ExplainableAI",
+        "#Neuroimaging",
+        "#AttributionValidation"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-23-medrxiv-testing_the_explainers_simulation_validated_attribution_maps_of_brain_age_in_normal_aging",
+      "paper_title": "Testing the explainers: simulation-validated attribution maps of brain age in normal aging and Alzheimer's disease",
+      "paper_date": "2026-12-23",
+      "paper_category": "Target Biology",
+      "generated_at": "2026-12-29T15:33:42",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-23-medrxiv-translating_whole_blood_bulk_transcriptomics_into_a_monocyte_single_cell_type_transcript_a",
+    "doi": "10.64898/2026.12.21.26371190",
+    "date": "2026-12-23",
+    "title": "Translating Whole-Blood Bulk Transcriptomics into a Monocyte Single-Cell-Type Transcript Abundance Assay (Direct LS-TA Bioassay) for Active Tuberculosis",
+    "authors": "Tang, N. L.-S.; Kwan, T.-K.; Tang, M. L. H.; Huang, D.; Wang, X.; Ma, S.-L.; Hui, M.; Lai, C. K. C.; Lui, G. C. Y.; Chan, P. K. S.; Hui, D. S. C.; Leung, K.-S.",
+    "abstract": "Differentiating active pulmonary tuberculosis (TB) from other causes of fever is an important diagnostic challenge, as highlighted by the World Health Organization (WHO) 's calls for host response biomarkers to control TB. However, conventional bulk transcriptomes of peripheral blood (PB) are limited by confounding from the highly variable cell counts of various cell-type present among individuals. No simple method is available to determine the gene expression of a single cell type of leukocyte in PB. This study evaluates the Direct Leukocyte Single Cell-Type Transcript Abundance (Direct LS-TA) assay to quantify monocyte-specific gene expression host responses directly in whole-blood samples without physical cell sorting. Ratio-based marker (RBB) has been shown to represent monocyte gene expression when the numerator and denominator genes are selected from monocyte-informative genes which are transcripts predominantly produced only by monocytes in PB. Six bulk transcriptome datasets were used to reveal specific host response RBBs of monocytes in active TB patients. Diagnostic performance was assessed by receiver operating characteristic (ROC) curve analysis and a machine learning algorithm was used to compare the newly proposed monocyte gene-set with other published gene-sets. RBBs in PB of a specified target gene as the numerator and PSAP gene as the denominator correlated with monocyte gene expression of the target gene in whole blood without separating the monocytes. Among these monocyte-informative target genes, WARS1, CALHM6, ATF3, and CXCL10 were significantly activated only in active TB but not after viral infection (p < 0.001). ROC analysis using these RBBs achieved over 90% area under curve (AUC) for TB. The performance of our single-cell type gene expression RBBs was also comparable to the performance of 10 previously reported gene-sets. Direct Monocyte LS-TA provides a robust, cell-sorting-free host-response bioassay for active TB directly from whole blood. This RBB approach not only provides a highly informative small gene-set that represents the host response specific to a single cell-type (monocytes), the assay could also be rapidly performed on commonly available qPCR machines at low cost to provide a quick triage for acute febrile illness.",
+    "category": "Target Biology",
+    "source": "medRxiv",
+    "published": "2026-12-23",
+    "updated": "2026-12-23",
+    "primary_category": "infectious diseases",
+    "categories": [
+      "infectious diseases"
+    ],
+    "links": [
+      {
+        "title": "medRxiv",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.12.21.26371190v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.12.21.26371190v1.full.pdf"
       }
     ],
     "score": 41,
     "infographic": {
-      "key_insight": "TACT learns time-sensitive representations of cancer patient histories to characterize disease trajectories and patient heterogeneity, rather than directly discovering drugs.",
-      "clinical_relevance": "Its representations could support research into patient subgroups with distinct disease progression patterns, but clinical utility is not established by the abstract.",
+      "key_insight": "Direct LS-TA uses whole-blood transcript ratios to estimate monocyte-specific gene expression without physically sorting cells, offering a potential host-response assay for active tuberculosis—not cancer drug discovery.",
+      "clinical_relevance": "The approach could support active pulmonary TB detection, but the abstract does not establish readiness for routine clinical use.",
       "method": [
-        "Transformer explicitly models timing between irregular EHR events.",
-        "Fully self-supervised contrastive learning avoids reliance on external task labels.",
-        "Sampling-based augmentation uses clinical event structure and diagnosis and medication hierarchies."
+        "Analyze six bulk blood transcriptome datasets for monocyte host-response markers.",
+        "Normalize monocyte-informative target transcripts to PSAP using ratio-based markers.",
+        "Evaluate discrimination using ROC analysis and compare gene sets with machine learning."
       ],
-      "evidence_signal": "Evaluated on five-year longitudinal records from 77,628 cancer patients, TACT outperformed a time-aware transformer baseline and an ablation variant on patient representation and event embedding metrics.",
-      "watch_item": "The abstract does not report external validation or evidence that learned phenotypes improve clinical decisions or outcomes.",
+      "evidence_signal": "WARS1, CALHM6, ATF3, and CXCL10 ratios showed activation in active TB but not after viral infection (p < 0.001), with reported ROC AUC above 0.90 and performance comparable to 10 published gene sets.",
+      "watch_item": "Prospective validation across diverse patients and alternative causes of fever is needed; transcript ratios estimate cell-type expression rather than directly measuring individual cells.",
       "hashtags": [
-        "#PrecisionOncology",
-        "#PatientRepresentation",
-        "#LongitudinalEHR",
-        "#ContrastiveLearning",
-        "#TemporalAI"
+        "#Tuberculosis",
+        "#HostResponse",
+        "#Transcriptomics",
+        "#Monocytes",
+        "#DiagnosticResearch"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
-      "paper_id": "2026-12-22-medrxiv-time_aware_contrastive_transformer_for_longitudinal_patient_representation_learning",
-      "paper_title": "Time-Aware Contrastive Transformer for Longitudinal Patient Representation Learning",
-      "paper_date": "2026-12-22",
-      "paper_category": "Precision Oncology",
-      "generated_at": "2026-12-28T17:25:43",
+      "paper_id": "2026-12-23-medrxiv-translating_whole_blood_bulk_transcriptomics_into_a_monocyte_single_cell_type_transcript_a",
+      "paper_title": "Translating Whole-Blood Bulk Transcriptomics into a Monocyte Single-Cell-Type Transcript Abundance Assay (Direct LS-TA Bioassay) for Active Tuberculosis",
+      "paper_date": "2026-12-23",
+      "paper_category": "Target Biology",
+      "generated_at": "2026-12-29T15:33:44",
       "generator": "openai"
     }
   }

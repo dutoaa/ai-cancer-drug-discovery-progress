@@ -1,0 +1,108 @@
+[
+  {
+    "id": "2026-12-22-medrxiv-uncertainty_aware_and_localization_guided_deep_learning_for_smartphone_based_oral_cancer_s",
+    "doi": "10.64898/2026.12.20.26370950",
+    "date": "2026-12-22",
+    "title": "Uncertainty-Aware and Localization-Guided Deep Learning for Smartphone-Based Oral Cancer Screening",
+    "authors": "S, F.; Patnaik, K.; Birur, P.; Shetty, A.; Sunkavalli, C.; Vinod, P. K.",
+    "abstract": "Background: Artificial intelligence (AI)-based analysis of smartphone photographs offers an opportunity to support frontline health workers in screening for oral potentially malignant disorders (OPMDs) in communities without specialist access. However, reliable screening requires not only accurate classification but also the ability to identify predictions that may be incorrect and warrant specialist review. Objective: This study aimed to evaluate whether uncertainty quantification methods and lesion localization supervision can make a compact deep learning model for smartphone-based oral cancer screening more reliable. Methods: We trained an EfficientNet-B2 classifier on 3160 images from four screening cohorts and compared three uncertainty quantification methods (Monte Carlo dropout, deep ensembles, and heteroscedastic loss) for referring uncertain cases to a specialist. We further investigated whether incorporating a lesion localization head during training improves uncertainty estimates. Results: All three methods achieved similar classification accuracy (81%-82%). Deep ensembles showed the best calibration and required the fewest referrals to achieve 90% accuracy among retained cases, whereas the heteroscedastic model produced the most high-confidence errors. Localization supervision maintained comparable classification accuracy while reducing expected calibration error, improving the AUROC for detecting misclassifications, and reducing high-confidence errors. However, in the least-represented cohort, uncertainty estimates from none of the methods identified errors better than chance. Conclusions: These findings demonstrate the potential of uncertainty quantification and lesion localization supervision to improve the reliability of AI-assisted oral screening, while highlighting the need for site-specific validation of referral thresholds.",
+    "category": "Precision Oncology",
+    "source": "medRxiv",
+    "published": "2026-12-22",
+    "updated": "2026-12-22",
+    "primary_category": "dentistry and oral medicine",
+    "categories": [
+      "dentistry and oral medicine"
+    ],
+    "links": [
+      {
+        "title": "medRxiv",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.12.20.26370950v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.12.20.26370950v1.full.pdf"
+      }
+    ],
+    "score": 47,
+    "infographic": {
+      "key_insight": "Uncertainty estimation and lesion localization supervision improved the reliability of smartphone-based AI oral screening, rather than drug discovery.",
+      "clinical_relevance": "Flagging uncertain predictions could support specialist referral during community screening for oral potentially malignant disorders.",
+      "method": [
+        "Trained an EfficientNet-B2 classifier on 3,160 smartphone images from four screening cohorts.",
+        "Compared Monte Carlo dropout, deep ensembles, and heteroscedastic loss for uncertainty-based referral.",
+        "Evaluated lesion localization supervision for improving uncertainty estimates."
+      ],
+      "evidence_signal": "Classification accuracy was similar across methods (81%–82%); deep ensembles had the best calibration and needed the fewest referrals to reach 90% accuracy among retained cases, while localization supervision reduced calibration error and high-confidence errors.",
+      "watch_item": "No uncertainty method detected errors better than chance in the least-represented cohort, highlighting the need for site-specific validation of referral thresholds.",
+      "hashtags": [
+        "#OralCancerScreening",
+        "#MedicalAI",
+        "#UncertaintyQuantification",
+        "#SmartphoneScreening",
+        "#PrecisionOncology"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-22-medrxiv-uncertainty_aware_and_localization_guided_deep_learning_for_smartphone_based_oral_cancer_s",
+      "paper_title": "Uncertainty-Aware and Localization-Guided Deep Learning for Smartphone-Based Oral Cancer Screening",
+      "paper_date": "2026-12-22",
+      "paper_category": "Precision Oncology",
+      "generated_at": "2026-12-28T17:25:40",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-22-medrxiv-time_aware_contrastive_transformer_for_longitudinal_patient_representation_learning",
+    "doi": "10.64898/2026.06.23.26356236",
+    "date": "2026-12-22",
+    "title": "Time-Aware Contrastive Transformer for Longitudinal Patient Representation Learning",
+    "authors": "Heinolainen, A.; Tran, L.; Arora, A.; Silen, S.; Renkonen, R.; Koskinen, M.",
+    "abstract": "Learning high-quality longitudinal patient representations from irregular electronic health records (EHRs) is essential for understanding disease progression of time-evolving diseases, such as cancer, in a heterogeneous population. Longitudinal patient representation learning methods often rely on external labels for downstream tasks or do not model the temporal dynamics between medical events explicitly, which makes the learned disease trajectories clinically less relevant. In this work, we propose the Time-Aware-Contrastive-Transformer (TACT), a transformer-based model that integrates explicit temporal modeling with a fully self-supervised contrastive learning framework. We introduce a sampling-based data augmentation workflow that leverages the internal structure of clinical events together with the hierarchical taxonomies of diagnoses and medications to enrich representation learning. Evaluated on a real-world five-year timeseries of 77,628 cancer patients, TACT demonstrates robust performance across patient representation and event embedding metrics and outperforms both time-aware transformer baseline model and an ablation variant. Unlike the other models, TACT successfully combines contrastive learning with medical hierarchies, allowing it to track precise disease trajectories and discover clinically actionable patient phenotypes. TACT establishes a comprehensive framework for characterizing patient heterogeneity as it enables the identification of subgroups with distinct disease progression profiles.",
+    "category": "Precision Oncology",
+    "source": "medRxiv",
+    "published": "2026-12-22",
+    "updated": "2026-12-22",
+    "primary_category": "health informatics",
+    "categories": [
+      "health informatics"
+    ],
+    "links": [
+      {
+        "title": "medRxiv",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.06.23.26356236v2"
+      },
+      {
+        "title": "PDF",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.06.23.26356236v2.full.pdf"
+      }
+    ],
+    "score": 41,
+    "infographic": {
+      "key_insight": "TACT learns time-sensitive representations of cancer patient histories to characterize disease trajectories and patient heterogeneity, rather than directly discovering drugs.",
+      "clinical_relevance": "Its representations could support research into patient subgroups with distinct disease progression patterns, but clinical utility is not established by the abstract.",
+      "method": [
+        "Transformer explicitly models timing between irregular EHR events.",
+        "Fully self-supervised contrastive learning avoids reliance on external task labels.",
+        "Sampling-based augmentation uses clinical event structure and diagnosis and medication hierarchies."
+      ],
+      "evidence_signal": "Evaluated on five-year longitudinal records from 77,628 cancer patients, TACT outperformed a time-aware transformer baseline and an ablation variant on patient representation and event embedding metrics.",
+      "watch_item": "The abstract does not report external validation or evidence that learned phenotypes improve clinical decisions or outcomes.",
+      "hashtags": [
+        "#PrecisionOncology",
+        "#PatientRepresentation",
+        "#LongitudinalEHR",
+        "#ContrastiveLearning",
+        "#TemporalAI"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-22-medrxiv-time_aware_contrastive_transformer_for_longitudinal_patient_representation_learning",
+      "paper_title": "Time-Aware Contrastive Transformer for Longitudinal Patient Representation Learning",
+      "paper_date": "2026-12-22",
+      "paper_category": "Precision Oncology",
+      "generated_at": "2026-12-28T17:25:43",
+      "generator": "openai"
+    }
+  }
+]

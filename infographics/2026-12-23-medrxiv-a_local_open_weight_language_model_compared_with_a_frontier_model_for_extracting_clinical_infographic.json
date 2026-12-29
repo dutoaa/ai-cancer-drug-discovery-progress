@@ -1,0 +1,26 @@
+{
+  "key_insight": "A local open-weight pipeline extracted clinical information from synthetic colorectal cancer referral faxes with accuracy not significantly different from a frontier model.",
+  "clinical_relevance": "This referral-processing study—not drug discovery research—suggests local AI could support oncology intake while keeping protected health information on site.",
+  "method": [
+    "Rendered 200 synthetic referral packets as fax images without a text layer.",
+    "Combined OvisOCR3 transcription with Inkling-2-Mini structured extraction on one consumer graphics card.",
+    "Compared 20 outcomes against ground truth on 140 validation packets using paired bootstrap."
+  ],
+  "evidence_signal": "Weighted accuracy was 0.993 for the local pipeline versus 0.995 for the frontier model, with no statistically significant difference; neither system fabricated content in the evaluation.",
+  "watch_item": "Results are limited to synthetic packets from one clinical archetype; performance and privacy safeguards require validation before real-world deployment.",
+  "hashtags": [
+    "#ClinicalAI",
+    "#OncologyInformatics",
+    "#ReferralProcessing",
+    "#LocalLLM",
+    "#HealthDataPrivacy"
+  ],
+  "model": "gpt-6.1-sol",
+  "service_tier": "ultrafast",
+  "paper_id": "2026-12-23-medrxiv-a_local_open_weight_language_model_compared_with_a_frontier_model_for_extracting_clinical",
+  "paper_title": "A local open-weight language model compared with a frontier model for extracting clinical information from faxed referral packets",
+  "paper_date": "2026-12-23",
+  "paper_category": "Precision Oncology",
+  "generated_at": "2026-12-29T15:33:40",
+  "generator": "openai"
+}
