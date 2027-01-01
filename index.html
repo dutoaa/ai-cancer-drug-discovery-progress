@@ -22,7 +22,7 @@
     <header>
       <div>
         <h1>AI Cancer Drug Discovery Research Papers - Daily Top 20</h1>
-        <p class="sub">Collected 2026-12-31. Ranked from recent arXiv and medRxiv AI cancer drug discovery papers, with OpenAI infographic summaries where credentials are available.</p>
+        <p class="sub">Collected 2027-01-01. Ranked from recent arXiv and medRxiv AI cancer drug discovery papers, with OpenAI infographic summaries where credentials are available.</p>
       </div>
       <nav class="actions">
         <a href="papers.json">Data JSON</a>
@@ -31,7 +31,7 @@
     </header>
     <section class="grid">
       <article class="paper">
-        <div class="meta"><span>Precision Oncology</span><span>medRxiv</span><strong>79</strong></div>
+        <div class="meta"><span>Precision Oncology</span><span>medRxiv</span><strong>74</strong></div>
         <p class="date">2026-12-29</p>
         <h2>Multimodal AI models for reducing overtreatment of grade group 2 prostate cancer</h2>
         <p class="authors">Anibal, J. T.; Le, A. V.-A.; Ji, G.; Coffey, B. D.; Fu, H.; Michael, P.; Millan, B.; Azar, W.; Gurram, S.; Gallagher, A.; Pinto, P. A.</p>
@@ -39,18 +39,37 @@
         <div class="links"><a href="https://www.medrxiv.org/content/10.64898/2026.12.28.26371631v1" target="_blank" rel="noreferrer">medRxiv</a> <a href="https://www.medrxiv.org/content/10.64898/2026.12.28.26371631v1.full.pdf" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> Combining tabular predictions with clinical notes and a pretrained language model improved prediction of one-year intervention in Grade Group 2 prostate cancer.</p>
-          <p><b>Clinical relevance:</b> This treatment-planning research—not drug discovery—could inform future decision support, but does not establish which patients can safely avoid treatment.</p>
-          <ul><li>Generate a reference prediction using a specialized tabular model.</li><li>Combine that prediction with standardized clinical notes.</li><li>Use a pretrained language model in a zero-shot setting to produce an adjusted probability.</li></ul>
-          <p><b>Evidence signal:</b> In 263 patients, the multimodal pipeline achieved an AUC of 0.86 versus 0.80 for XGBoost, 0.79 without clinical notes, and 0.81 for the language model without the reference prediction.</p>
-          <p><b>Watch item:</b> Predicting intervention is not the same as predicting biological progression; prospective validation is needed before claiming safe reductions in overtreatment.</p>
-          <div class="tags"><span>#ProstateCancer</span> <span>#PrecisionOncology</span> <span>#MultimodalAI</span> <span>#ClinicalDecisionSupport</span> <span>#ActiveSurveillance</span></div>
+          <p><b>Key insight:</b> A multimodal AI pipeline combining tabular predictions and clinical notes predicted one-year intervention in Grade Group 2 prostate cancer better than the evaluated comparators.</p>
+          <p><b>Clinical relevance:</b> The approach could support research into reducing overtreatment, but predicting intervention does not establish who can safely avoid treatment.</p>
+          <ul><li>Generate an initial prediction using a specialized tabular model.</li><li>Combine that prediction with standardized clinical notes.</li><li>Use a pretrained large language model to produce an adjusted probability.</li></ul>
+          <p><b>Evidence signal:</b> In 263 patients, the pipeline achieved an AUC of 0.86 versus 0.80 for XGBoost, 0.79 without clinical notes, and 0.81 for the LLM without the reference prediction.</p>
+          <p><b>Watch item:</b> The endpoint reflects intervention decisions rather than biological progression; external validation and prospective outcome studies are needed before clinical use.</p>
+          <div class="tags"><span>#PrecisionOncology</span> <span>#ProstateCancer</span> <span>#MultimodalAI</span> <span>#ActiveSurveillance</span> <span>#ClinicalAI</span></div>
         </section>
       </article>
     
 
       <article class="paper">
-        <div class="meta"><span>Target Biology</span><span>medRxiv</span><strong>61</strong></div>
+        <div class="meta"><span>Precision Oncology</span><span>medRxiv</span><strong>61</strong></div>
+        <p class="date">2026-12-30</p>
+        <h2>Confidence-Guided AI Primary Reading of Lung Cancer Screening CT: Clinical Validation of No Significant Change Determinations</h2>
+        <p class="authors">Henschke, C.; Yip, R.; Jirapatnakul, A.; Avila, R.; Krishnan, K.; Myers, K.; Markad, A.; Shindhe, R.; Leo, S.; DiNatale, D.; Paksashvili, N.; Liang, M.; Ainakulova, A.; Peng, Q.; Panina, A.; Yankelevitz, D.</p>
+        <p class="abstract">Background: Most annual lung cancer screening CT examinations show no clinically significant nodule change, yet each requires detailed radiologist reassessment. Purpose: To evaluate whether an artificial intelligence primary reading system, the I-ELCAP Automated Image Reading System-No Significant Change (AIRS-NSC), can identify follow-up screening CT examinations without clinically significant nodule change. Materials and Methods: In this retrospective analysis of a prospective study, participants with a first low-dose CT examination between January 2 and July 2, 2024, and a follow-up examination at least 90 days later were randomly selected. AIRS-NSC analyzed each follow-up examination with high or low confidence and, if high confidence, classified it as significant change (new/significantly growing/resolved nodule) or no significant change. Low-confidence and significant-change examinations were referred for radiologist review. The reference standard was the clinical interpretation by two radiologists, with senior radiologist adjudication of discrepancies with AIRS-NSC. Outcomes were the proportion of examinations classified as high-confidence no significant change and the proportion with missed significant change. Exact binomial 95% CIs were calculated. Results: Of 1,051 participants, 1,006 were evaluable (537 women; median age=64 years[IQR, 58-69]). AIRS-NSC classified 479 of 1,006 examinations (47.6%; 95% CI: 44.5%-50.8%) as having no significant nodule change with high confidence, missing significant change in one examination (0.1%; 95% CI: 0.003%-0.6%). Among high-confidence examinations, AIRS-NSC correctly classified 99.1% (106/107; 95% CI: 94.9%-100%) of examinations with significant nodule change and 65.7% (478/728; 95% CI: 62.1%-69.1%) of those without significant change, as determined by radiologists. Post hoc analysis showed that the single miss could be corrected using existing AIRS-NSC outputs. Both screen-detected lung cancers exhibiting significant nodule growth occurred in low-confidence examinations referred for radiologist review. Conclusion: An artificial intelligence primary reading system reliably established the absence of clinically significant nodule change in nearly half of lung cancer screening CT examinations.</p>
+        <div class="links"><a href="https://www.medrxiv.org/content/10.64898/2026.12.29.26371441v1" target="_blank" rel="noreferrer">medRxiv</a> <a href="https://www.medrxiv.org/content/10.64898/2026.12.29.26371441v1.full.pdf" target="_blank" rel="noreferrer">PDF</a></div>
+        <section class="info">
+          <h3>OpenAI Infographic Summary</h3>
+          <p><b>Key insight:</b> AIRS-NSC classified 47.6% of follow-up lung screening CT examinations as high-confidence no significant nodule change, with one missed significant change.</p>
+          <p><b>Clinical relevance:</b> This imaging study—not drug discovery research—suggests AI could help triage stable screening examinations while directing low-confidence or significant-change cases to radiologists.</p>
+          <ul><li>Retrospective analysis of prospectively collected screening CT data from 1,006 evaluable participants.</li><li>AI assigned confidence and classified high-confidence examinations by significant nodule change.</li><li>Results were compared with two radiologists’ interpretations, with senior radiologist adjudication of discrepancies.</li></ul>
+          <p><b>Evidence signal:</b> AI identified 479/1,006 examinations as high-confidence no significant change (47.6%; 95% CI, 44.5%–50.8%); one examination had missed significant change (0.1% of all examinations; 95% CI, 0.003%–0.6%), while both cancers showing significant growth were referred for review.</p>
+          <p><b>Watch item:</b> Retrospective evaluation and a post hoc correction of the single miss do not establish prospective safety or real-world workload reduction.</p>
+          <div class="tags"><span>#LungCancerScreening</span> <span>#MedicalAI</span> <span>#ChestCT</span> <span>#Radiology</span> <span>#ClinicalValidation</span></div>
+        </section>
+      </article>
+    
+
+      <article class="paper">
+        <div class="meta"><span>Target Biology</span><span>medRxiv</span><strong>56</strong></div>
         <p class="date">2026-12-29</p>
         <h2>Predicting Motor Outcome After Stroke: Utility and Limits of Corticospinal Tract Biomarkers</h2>
         <p class="authors">Rickers, E. S.; Paul, T.; Esser, F.; Hensel, L.; Rizor, E.; Binder, E.; Rehme, A. K.; Ringmaier, C.; Schoenberger, A.; Tscherpel, C.; Grefkes, C.; Grafton, S.; Fink, G. R.; Volz, L. J.</p>
@@ -58,37 +77,18 @@
         <div class="links"><a href="https://www.medrxiv.org/content/10.64898/2026.06.16.26355795v2" target="_blank" rel="noreferrer">medRxiv</a> <a href="https://www.medrxiv.org/content/10.64898/2026.06.16.26355795v2.full.pdf" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> In this stroke study—not cancer drug discovery—voxel-wise machine learning improved prediction of basic motor outcomes, but corticospinal tract biomarkers had limited, task-dependent predictive utility.</p>
-          <p><b>Clinical relevance:</b> Corticospinal tract damage alone may be insufficient for individualized motor prognosis after stroke, particularly for complex motor functions.</p>
-          <ul><li>Compared six conventional corticospinal tract lesion metrics with voxel-wise machine learning using clinical MRI.</li><li>Predicted basic and complex motor function at admission and more than 3 months after stroke in unseen patients.</li><li>Tested whether imaging biomarkers added predictive value beyond baseline motor scores.</li></ul>
-          <p><b>Evidence signal:</b> The study included 127 acute ischemic stroke patients, with follow-up outcomes in 92; conventional metrics correlated with motor scores but predicted poorly in unseen patients, while machine learning slightly improved basic outcome prediction beyond baseline scores.</p>
-          <p><b>Watch item:</b> Improvements were limited and did not extend to complex motor outcomes, cautioning against standalone use for individualized prognosis.</p>
+          <p><b>Key insight:</b> In this stroke study—not cancer drug discovery—voxel-wise machine learning improved prediction of basic motor outcomes, but CST biomarkers had limited, task-dependent predictive utility.</p>
+          <p><b>Clinical relevance:</b> CST damage alone provided limited information beyond initial impairment, underscoring the need for broader measures in research on individualized motor prognosis.</p>
+          <ul><li>Analyzed clinical MRI from 127 patients with acute ischemic stroke.</li><li>Compared six conventional CST-lesion metrics with voxel-wise machine learning.</li><li>Evaluated prediction of basic and complex motor function in unseen patients at admission and beyond 3 months.</li></ul>
+          <p><b>Evidence signal:</b> Follow-up included 92 patients; conventional metrics correlated with motor scores but predicted poorly in unseen patients, while machine learning slightly improved basic motor outcome prediction beyond baseline scores.</p>
+          <p><b>Watch item:</b> Prediction gains did not extend to complex motor outcomes, limiting generalization across motor tasks.</p>
           <div class="tags"><span>#StrokeResearch</span> <span>#MotorRecovery</span> <span>#CorticospinalTract</span> <span>#MachineLearning</span> <span>#Neuroimaging</span></div>
         </section>
       </article>
     
 
       <article class="paper">
-        <div class="meta"><span>Target Biology</span><span>medRxiv</span><strong>57</strong></div>
-        <p class="date">2026-12-25</p>
-        <h2>MIT MAESTRO Study Protocol and Biobank Development: A High-Dimensional, Multimodal Observational Study of Long COVID and Lyme Disease with Cross-Sectional and Longitudinal Assessments</h2>
-        <p class="authors">Kim, Y.; Hansen Colburn, P.; Singh, S.; Loeser, G.; Carrillo-Salinas, F. J.; Dixon, M.; Kuan, J.; Lee, B. T.; Linton, E.; Nair, J.; Subramaniam, A.; Arthur, M.; Bastos, V. C.; Feng, Q.; Kernfeld, E.; Kitjasateanphun, A.; Knapp, E.; Kremer, V.; Krishnan, M. M.; Lambert, H.; Livingston, A.; Ma, D.; Kaczmarek Michaels, K.; Molla, G.; Nahass, G. R.; Nguyen, R.; Pisani, G.; von Saltza, E.; Schultz, L.; Stewart, T.; Wangikar, N.; Prather, A.; Varga, G.; Griffith, L.; Hornig, M.; Urman, T.; Hunfalvay, M.; Joughin, B. A.; Lauffenburger, D. A.; Sinnott-Armstrong, N.; Heywood, J.; Pollack, B.; Ricciardi</p>
-        <p class="abstract">Introduction: Infection-associated chronic illnesses (IACI), including Long COVID and Long Lyme disease, cause overlapping, debilitating multisystem symptoms yet lack validated diagnostic tests, objective biomarkers, or effective treatments. Across complex chronic illnesses, lack of diagnostics and clinical trial failure stems from limited understanding of disease mechanisms, patient heterogeneity, and what to measure objectively. Sparse data exist on whether shared mechanistic subtypes span viral and bacterial triggers, how biological sex and endocrine context relate to non-recovery, and which objective features distinguish persistent illness from recovery. Methods and analysis: The MIT MAESTRO study is a high-dimensional, multimodal observational cohort study and modular biobank combining cross-sectional comparative analysis with longitudinal follow-up. Baseline enrollment started in March 2023, recruiting individuals living with Long COVID, Long Lyme, Acute Lyme, Suspected Lyme and controls. The study involves an initial in-person visit, with follow-up at approximately 6 and 12 months, and repeat, longitudinal, in-person visits in a matched subset. Data are collected using validated and study-developed patient-reported outcome (PRO) instruments to record the subjective participant-centered experience, paired with quantifiable objective biometrics from computerized cognitive testing, eye tracking, electroencephalography, nailfold capillaroscopy and earpiece-based cerebral blood flow proxies before and after an orthostatic challenge, skin electrical impedance spectroscopy, and a modular biobanked collection spanning seven body sites for multi-omic profiling. Multi-omic profiling includes proteomics, metabolomics, transcriptomics, genomics, epigenomics, glycomics, steroidomics, and both autoantibody and pathogen-antibody profiling. Designed as a transparent companion resource to forthcoming MAESTRO data releases, this protocol documents the full study workflow for data collection, biobank architecture, and operational caveats to consider. Objective features are assigned to one of 16 pre-defined mechanistic biological domains, with PROs held out, to quantify domain-level dysregulation relative to controls and explore cross-domain co-occurrence within shared or trigger-specific subgroups, alongside parallel unsupervised data dimension reduction and comparison to external reference datasets. Ethics and dissemination: Approved by the MIT Committee on the Use of Humans as Experimental Subjects (COUHES; Institutional Review Board protocol 2110000484). Written electronic informed consent was obtained from all participants.</p>
-        <div class="links"><a href="https://www.medrxiv.org/content/10.64898/2026.12.24.26371191v1" target="_blank" rel="noreferrer">medRxiv</a> <a href="https://www.medrxiv.org/content/10.64898/2026.12.24.26371191v1.full.pdf" target="_blank" rel="noreferrer">PDF</a></div>
-        <section class="info">
-          <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> MIT MAESTRO is an observational study and biobank designed to investigate biological mechanisms of Long COVID and Lyme-related illness, not AI-driven cancer drug discovery.</p>
-          <p><b>Clinical relevance:</b> The study aims to identify objective features and mechanistic subtypes of persistent illness, but this protocol does not establish diagnostic tests or treatments.</p>
-          <ul><li>Compare Long COVID, Long Lyme, Acute Lyme, Suspected Lyme and control groups.</li><li>Combine patient-reported outcomes with cognitive, physiological and multi-omic measurements.</li><li>Collect follow-up data at approximately 6 and 12 months, with repeat in-person assessments in a matched subset.</li></ul>
-          <p><b>Evidence signal:</b> Enrollment began in March 2023; the supplied abstract describes study procedures and seven-site biobanking but reports no participant counts or outcome results.</p>
-          <p><b>Watch item:</b> The observational design limits causal inference, and any candidate biomarkers will require independent validation.</p>
-          <div class="tags"><span>#LongCOVID</span> <span>#LymeDisease</span> <span>#MultiOmics</span> <span>#Biobank</span> <span>#ObservationalResearch</span></div>
-        </section>
-      </article>
-    
-
-      <article class="paper">
-        <div class="meta"><span>Target Biology</span><span>medRxiv</span><strong>56</strong></div>
+        <div class="meta"><span>Target Biology</span><span>medRxiv</span><strong>51</strong></div>
         <p class="date">2026-12-28</p>
         <h2>Complementary Vascular and Angiogenic Biomarker Pathways in Early- and Late-Onset Severe Preeclampsia: A Prospective Case-Control Comparison of Angiotensinogen/Vasorin and sFlt-1/PlGF</h2>
         <p class="authors">Murugesan, S.; Saravanakumar, L.; Powell, M. F.; Sturdivant, A. B.; Sinkey, R. G.; Tubinis, M. D.; Kaushik, T.; Liu, J.; Tita, A. N.; Jilling, T.; Berkowitz, D. E.</p>
@@ -96,18 +96,18 @@
         <div class="links"><a href="https://www.medrxiv.org/content/10.64898/2026.12.27.26371550v1" target="_blank" rel="noreferrer">medRxiv</a> <a href="https://www.medrxiv.org/content/10.64898/2026.12.27.26371550v1.full.pdf" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> In severe preeclampsia—not cancer—the vascular biomarker ratio AGT/VASN showed diagnostic discrimination comparable to the angiogenic ratio sFlt-1/PlGF.</p>
-          <p><b>Clinical relevance:</b> AGT/VASN may provide complementary biological information, but its added clinical value beyond established angiogenic testing remains unproven.</p>
-          <ul><li>Prospective case-control study of 79 singleton pregnancies: 50 severe preeclampsia cases and 29 normotensive controls.</li><li>Plasma immunoassays measured AGT, VASN, sFlt-1, and PlGF, with early- and late-onset subgroup analyses.</li><li>Evaluation included ROC analysis, covariate adjustment, and machine-learning classifiers using stratified 5-fold cross-validation.</li></ul>
-          <p><b>Evidence signal:</b> AGT/VASN achieved AUC 0.880 versus 0.899 for sFlt-1/PlGF (DeLong P = .331), with estimated PPVs of 23.4% and 23.8% at 5% prevalence.</p>
-          <p><b>Watch item:</b> The small delivery-admission cohort limits generalizability, and the truncated abstract does not report final machine-learning results or external validation.</p>
-          <div class="tags"><span>#Preeclampsia</span> <span>#MaternalHealth</span> <span>#VascularBiology</span> <span>#Biomarkers</span> <span>#MachineLearning</span></div>
+          <p><b>Key insight:</b> In severe preeclampsia—not cancer—AGT/VASN showed discrimination similar to sFlt-1/PlGF, suggesting a complementary vascular biomarker pathway.</p>
+          <p><b>Clinical relevance:</b> AGT/VASN merits further investigation as a preeclampsia biomarker, but these findings do not establish clinical utility or improved diagnosis.</p>
+          <ul><li>Prospective case-control study of 79 singleton pregnancies admitted for delivery: 50 severe preeclampsia cases and 29 normotensive controls.</li><li>Plasma immunoassays measured AGT, VASN, sFlt-1, and PlGF; analyses included ROC curves and covariate adjustment.</li><li>Multi-marker classifiers were evaluated using stratified five-fold cross-validation.</li></ul>
+          <p><b>Evidence signal:</b> AGT/VASN achieved AUC 0.880 versus 0.899 for sFlt-1/PlGF (DeLong P = .331), with 80.0% sensitivity and 86.2% specificity.</p>
+          <p><b>Watch item:</b> The small, delivery-admission cohort requires external validation; the supplied abstract is truncated and does not report final machine-learning results.</p>
+          <div class="tags"><span>#Preeclampsia</span> <span>#MaternalHealth</span> <span>#VascularBiology</span> <span>#BiomarkerResearch</span> <span>#MachineLearning</span></div>
         </section>
       </article>
     
 
       <article class="paper">
-        <div class="meta"><span>Target Biology</span><span>medRxiv</span><strong>51</strong></div>
+        <div class="meta"><span>Target Biology</span><span>medRxiv</span><strong>46</strong></div>
         <p class="date">2026-12-27</p>
         <h2>Identification of a Cerebral Neurophysiological Signature Preceding Vaso-Occlusive Crises in Sickle Cell Disease</h2>
         <p class="authors">Joo, P.; Lee, U.; Pucka, A. Q.; Harte, S. E.; Liu, Z.; Harris, R. E.; Wang, Y.</p>
@@ -117,16 +117,16 @@
           <h3>OpenAI Infographic Summary</h3>
           <p><b>Key insight:</b> Resting-state EEG revealed a candidate multivariable neural signature preceding vaso-occlusive crises in sickle cell disease—not cancer drug discovery.</p>
           <p><b>Clinical relevance:</b> If prospectively validated, this non-invasive signature could support research into earlier identification of heightened crisis vulnerability.</p>
-          <ul><li>Analyzed 132 EEG sessions from 43 participants across distant, pre-crisis, during-crisis, and post-crisis periods.</li><li>Measured frequency-band power, median frequency, connectivity, and their temporal variability.</li><li>Evaluated three classifiers using nested leave-one-subject-out cross-validation and label-permutation testing.</li></ul>
-          <p><b>Evidence signal:</b> Classification used 108 sessions from 35 participants, including 20 pre-crisis sessions; logistic regression achieved an AUC of 0.744 (95% CI 0.618–0.857; permutation p = 0.006).</p>
-          <p><b>Watch item:</b> The small pre-crisis sample and lack of reported external prospective validation limit conclusions about real-world crisis prediction.</p>
-          <div class="tags"><span>#SickleCellDisease</span> <span>#VasoOcclusiveCrisis</span> <span>#EEG</span> <span>#BiomarkerResearch</span> <span>#MachineLearning</span></div>
+          <ul><li>Analyzed 132 EEG sessions from 43 participants across distant, pre-crisis, crisis, and post-crisis periods.</li><li>Extracted frequency-band power, median frequency, connectivity, and temporal variability features.</li><li>Evaluated three classifiers using nested leave-one-subject-out cross-validation and label-permutation testing.</li></ul>
+          <p><b>Evidence signal:</b> Classification used 108 non-crisis sessions from 35 participants, including 20 pre-crisis sessions; logistic regression achieved AUC 0.744 (95% CI 0.618–0.857; permutation p = 0.006).</p>
+          <p><b>Watch item:</b> The small pre-crisis sample and lack of reported independent prospective validation limit conclusions about real-world prediction or clinical readiness.</p>
+          <div class="tags"><span>#SickleCellDisease</span> <span>#VasoOcclusiveCrisis</span> <span>#EEG</span> <span>#MachineLearning</span> <span>#BiomarkerResearch</span></div>
         </section>
       </article>
     
 
       <article class="paper">
-        <div class="meta"><span>Clinical Translation</span><span>medRxiv</span><strong>51</strong></div>
+        <div class="meta"><span>Clinical Translation</span><span>medRxiv</span><strong>46</strong></div>
         <p class="date">2026-12-27</p>
         <h2>Integrative prediction of ALS survival through tabular foundation model adaptation</h2>
         <p class="authors">Chen, Y.; Weinreich, M.; Strange, A.; Klimovski, H.; Magen, I.; Wang, Y.; Liu, A.; Gao, P.; Hornstein, E.; Shaw, P. J.; Cooper-Knock, J.; Zhang, S.</p>
@@ -134,12 +134,12 @@
         <div class="links"><a href="https://www.medrxiv.org/content/10.64898/2026.12.25.26371459v1" target="_blank" rel="noreferrer">medRxiv</a> <a href="https://www.medrxiv.org/content/10.64898/2026.12.25.26371459v1.full.pdf" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> PORTALS combines clinical features and plasma proteins to improve ALS survival prediction—not cancer drug discovery.</p>
-          <p><b>Clinical relevance:</b> The approach could support individualized ALS prognostic research and clinical trial stratification, but does not establish clinical benefit.</p>
-          <ul><li>Adapt a tabular foundation model for survival prediction.</li><li>Integrate clinical features with plasma proteomics.</li><li>Translate protein measurements across Olink, SomaScan and mass spectrometry.</li></ul>
-          <p><b>Evidence signal:</b> The abstract reports external validation across three independent cohorts comprising 714 patients, with C-index improvements of 4.6–9.6% and integrated Brier score reductions of up to 10.6% versus conventional prognostic models.</p>
-          <p><b>Watch item:</b> Prospective clinical utility and reliable proteomic harmonization across routine-care settings require further evaluation.</p>
-          <div class="tags"><span>#ALS</span> <span>#SurvivalPrediction</span> <span>#Proteomics</span> <span>#TabularFoundationModels</span> <span>#ClinicalAI</span></div>
+          <p><b>Key insight:</b> PORTALS combines clinical data and plasma proteins to improve ALS survival prediction; this study concerns prognosis, not cancer drug discovery.</p>
+          <p><b>Clinical relevance:</b> The approach could support individualized prognostic assessment and clinical trial stratification, but clinical utility requires further validation.</p>
+          <ul><li>Adapt a tabular foundation model for survival prediction.</li><li>Integrate clinical features with plasma proteomics.</li><li>Translate proteomic inputs across Olink, SomaScan and mass spectrometry.</li></ul>
+          <p><b>Evidence signal:</b> The abstract reports external validation in three independent cohorts comprising 714 patients total, with C-index improvements of 4.6–9.6% and integrated Brier score reductions of up to 10.6% versus conventional prognostic models.</p>
+          <p><b>Watch item:</b> Cross-platform performance does not establish prospective clinical benefit; assay harmonization and real-world validation remain important.</p>
+          <div class="tags"><span>#ALS</span> <span>#SurvivalPrediction</span> <span>#Proteomics</span> <span>#FoundationModels</span> <span>#ClinicalAI</span></div>
         </section>
       </article>
     </section>
