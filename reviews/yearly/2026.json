@@ -1,0 +1,53 @@
+{
+  "repo_title": "AI Medicine",
+  "period": "year",
+  "label": "2026",
+  "author": "William Sun with help from OpenAI",
+  "paper_count": 717,
+  "analysis": {
+    "author": "William Sun with help from OpenAI",
+    "period": "2026",
+    "executive_summary": "The supplied 2026 paper metadata portrays an oncology-led shift in AI medicine from isolated prediction tasks toward transferable multimodal models, longitudinal treatment modeling, biologically grounded explanations, and clinical data infrastructure. Pan-cancer models combine molecular, clinical, imaging, and pathology information, while specialized systems address treatment response, toxicity, diagnosis, and registry abstraction. Several studies report external evaluation or prospective data collection, but these should not be confused with prospective evidence that AI-guided care improves patient outcomes. Important counterweights include limited incremental value beyond established biomarkers, small development cohorts, synthetic-data evaluations, and dependence on human expertise. This review is restricted to the supplied metadata, much of which contains truncated abstracts; publication status and results were not independently verified. Apparent duplicate reports are treated as single research contributions, and the Ewing sarcoma framework associated with a withdrawal notice is excluded from the progress assessment. The collection is predominantly oncology-focused and cannot represent all of AI medicine.",
+    "major_themes": [
+      "Transferable foundation models: Pan-cancer and pathology models seek reusable representations that generalize across cancer types, institutions, assays, and treatment settings.",
+      "Multimodal, biologically grounded prediction: Clinical variables, transcriptomics, imaging, pathology, and spatial measurements are increasingly integrated through immune concepts, anatomical constraints, and knowledge graphs.",
+      "Longitudinal treatment modeling: Imaging trajectories, response-state models, and counterfactual survival predictions extend beyond one-time risk classification, although causal treatment selection remains unresolved.",
+      "LLMs as clinical information infrastructure: Literature mining, registry abstraction, staging, and longitudinal evaluation offer concrete applications alongside more ambitious clinical reasoning systems.",
+      "Safety and treatment burden: Pneumonitis prediction, baseline-prognosis analyses, and prostate cancer surveillance models broaden attention beyond response prediction to potential harms and overtreatment.",
+      "AI-enabled discovery: Disease-conditioned molecular generation, structure-guided design, and formula-free mass-spectral interpretation expand computational discovery workflows without yet establishing therapeutic efficacy.",
+      "Validation and deployment discipline: External cohorts, multicentre studies, compact models, local de-identification, and stronger evaluation frameworks address practical barriers, while revealing persistent evidence gaps."
+    ],
+    "notable_papers": [
+      "PanoraOnc: A pan-cancer clinico-genomic AI model for transferable outcome predictions — Pretraining on data from 84,131 patients across 66 cancer types makes this a notable example of cross-cancer transfer learning. The supplied abstract reports generalization across cohorts and modalities, but does not provide complete performance estimates or evidence of prospective clinical benefit.",
+      "Generalizable AI predicts immunotherapy outcomes across cancers and treatments — The model uses 44 biologically grounded immune concepts and was trained on 10,184 tumors across 33 cancer types. Reported evaluation against 22 baselines in 16 independent clinical cohorts makes transferability and interpretable representations central contributions; treatment-selection utility still requires separate validation.",
+      "GLOW-FDG: Generalized cancer LesiOn Whole-body segmentation model for 18F-FDG-PET/CT — An open-source lesion-segmentation model trained on 1,563 scans and evaluated on 185 external scans illustrates progress toward reusable quantitative imaging tools. The abstract reports improved lesion detection and robust tumor-burden measurements across several cancer settings.",
+      "Histological triage of early-stage mycosis fungoides using a weakly supervised deep learning-based model: a multicentre, external validation, and clinical utility study — MIMIC addresses a difficult diagnostic distinction using routine whole-slide images and expert-consensus training labels. Its external-validation and triage framing are clinically relevant, although the truncated abstract does not establish the magnitude of benefit.",
+      "Incremental Predictive Value and Representation of Transcriptomic Features for Immunotherapy Response in Advanced Urothelial Carcinoma — In 298 patients, knowledge-guided transcriptomic features improved AUPRC by 0.058 beyond clinical variables, but only by 0.011 after adding TMB and PD-L1. Unstable data-driven gene selection provides an important caution against equating molecular complexity with reliable added value.",
+      "Privacy-Preserving Large Language Model Deployment for Oncology Registry Abstraction: Structure-Aware Evaluation in a Real-World Clinical Setting — A Llama 3.3 70B-based pipeline extracted more than 50 variables from 6,700 oncology notes, with evaluation on 200 adjudicated notes. Local de-identification and explicit categorization of missing, spurious, and incorrect outputs offer a practical deployment and evaluation pattern; complete accuracy results are unavailable in the supplied excerpt.",
+      "Patient-specific rubric-based evaluation of large language models across longitudinal cancer care — NPC-RubricBench includes 405 patients, 941 patient-phase units, and 17,688 patient-specific criteria, with evaluation restricted to decision-time evidence. Its finding that strong diagnostic performance does not carry over to downstream care challenges reliance on isolated medical question-answering benchmarks.",
+      "Surprisal-based large language models reveal immunologic insights in lobular breast cancer — AutoDiscovery did not identify clinically meaningful novel findings without human input, whereas an oncologist-seeded run generated hypotheses including an immune-signature observation reported as independently validated. This is a useful, explicitly qualified example of human-AI scientific collaboration.",
+      "MARLIN: De Novo Molecular Structure Elucidation from Tandem Mass Spectra without a Ground-Truth Formula — By generating candidate structures directly from spectra without assuming a known molecular formula, MARLIN addresses an important limitation in computational metabolite identification. The supplied abstract supports methodological relevance, but does not provide enough results to judge identification reliability in routine discovery."
+    ],
+    "field_progress": [
+      "Generalization is becoming a more explicit research objective: several studies evaluate models across independent cohorts, cancer types, or institutions rather than relying solely on internal splits. Evidence remains uneven, and broad transfer should not be assumed for every model.",
+      "Clinical targets are expanding from diagnosis and response toward toxicity, residual disease burden, spatial infiltration, recurrence, and surveillance decisions. This creates opportunities to measure utility in terms of avoided harm and better care allocation.",
+      "Biological structure is increasingly built into models through immune concept bottlenecks, gene sets, patient-specific networks, and anatomical priors. Such structure can support interpretation, but does not by itself establish mechanistic truth.",
+      "Clinical data engineering is emerging as a substantive contribution: NLP-based case identification, registry abstraction, and harmonization into OMOP-CDM can make longitudinal real-world evidence more accessible and reproducible.",
+      "Evaluation is becoming more clinically contextualized through decision-time evidence restrictions, phase-specific rubrics, external validation, and comparisons against established biomarkers. Prospective biomarker collection and retrospective clinical-utility analyses remain distinct from trials of AI-guided care."
+    ],
+    "open_questions": [
+      "Do externally validated predictions improve survival, quality of life, treatment toxicity, or resource use when incorporated into prospective clinical workflows?",
+      "How reliably do multimodal foundation models retain calibration and clinical usefulness across institutions, demographic groups, assay platforms, missing-data patterns, and changing treatment standards?",
+      "Can counterfactual treatment models distinguish treatment benefit from baseline prognosis and confounding by treatment indication, especially for frail or underrepresented patients?",
+      "When do expensive molecular or spatial measurements add enough value beyond clinical variables and established biomarkers to justify their cost and operational complexity?",
+      "How should uncertainty, abstention, source provenance, and clinician oversight be implemented for LLM abstraction and decision support across longitudinal care?",
+      "Can generated molecules, inferred spatial expression, and AI-generated biological hypotheses withstand independent experimental validation rather than only computational benchmark evaluation?"
+    ],
+    "outlook": "The next consequential advances are likely to depend less on model scale alone than on credible evaluation and integration into care. Priorities include independent multicentre validation, calibration under distribution shift, comparisons with strong clinical baselines, prospective workflow studies, and trials measuring patient-relevant outcomes. Efficient pathology models, structured clinical abstraction, and reproducible imaging quantification offer concrete routes toward useful deployment. Treatment recommendation, autonomous discovery, and simulated patient trajectories require stronger causal or experimental support. For discovery systems, experimentally confirmed identity, binding, selectivity, and safety remain essential milestones. Taken together, the supplied papers support meaningful methodological progress in oncology AI during 2026, but not a general conclusion that AI-guided medicine has already demonstrated widespread clinical benefit.",
+    "model": "gpt-6.1-sol",
+    "service_tier": "ultrafast",
+    "generator": "openai"
+  },
+  "markdown_file": "2026.md",
+  "generated_at": "2027-01-02T04:32:14"
+}
